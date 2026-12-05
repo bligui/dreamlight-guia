@@ -179,7 +179,7 @@ main { flex: 1; padding-bottom: 64px; }
 
 /* ============ Hero ============ */
 .hero {
-  position: relative; isolation: isolate; z-index: 3;
+  position: relative; isolation: isolate; z-index: 1;
   color: #fff;
   background:
     radial-gradient(120% 90% at 85% 110%, color-mix(in srgb, var(--hero-3) 85%, transparent) 0%, transparent 55%),
@@ -203,6 +203,8 @@ main { flex: 1; padding-bottom: 64px; }
 }
 .hero::after { background-position: 37px 53px; opacity: .5; animation: cintilar 6s ease-in-out infinite alternate; }
 .hero > .container { position: relative; z-index: 2; }
+/* Só sobe acima dos cards enquanto a busca do topo está em uso (para a lista de resultados aparecer por cima). */
+.hero:focus-within { z-index: 5; }
 .hero__busca .busca__resultados { left: 0; right: auto; width: 100%; color: var(--ink); }
 @keyframes cintilar { from { opacity: .2; } to { opacity: .75; } }
 .hero__onda { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 56px; color: var(--bg); }
