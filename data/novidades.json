@@ -1,6 +1,15 @@
 [
   {
     "data": "2026-12-05",
+    "titulo": "Guia para iniciantes",
+    "tipo": "site",
+    "itens": [
+      "Nova página com o essencial para os primeiros dias: energia, Dreamlight e a ordem dos biomas, como ganhar moedas, amizade e o que guardar."
+    ],
+    "fonte": null
+  },
+  {
+    "data": "2026-12-05",
     "titulo": "Meu Vale, lista de compras, ranking e modo offline",
     "tipo": "site",
     "itens": [

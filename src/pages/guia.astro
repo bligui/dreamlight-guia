@@ -1,4 +1,167 @@
 ﻿---
-import EmBreve from '../components/EmBreve.astro';
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import { url } from '../lib/config.js';
+import { biomas, receitas, itens, itemPorId, numero, LUZ } from '../lib/dados.js';
+
+// Biomas na ordem de custo, com o valor que está nos dados do site.
+const ordemBiomas = [...biomas].sort((a, b) => a.ordem - b.ordem);
+
+// Receitas que dão mais lucro usando só ingredientes à venda (mesma conta do ranking).
+const precoItem = (it) => {
+  const p = (it?.compras || []).map((c) => c.preco).filter((x) => x != null);
+  return p.length ? Math.min(...p) : null;
+};
+const precoGen = {};
+for (const it of itens) {
+  const p = precoItem(it);
+  if (p != null && it.categoria && (precoGen[it.categoria] == null || p < precoGen[it.categoria])) precoGen[it.categoria] = p;
+}
+const lucrativas = receitas
+  .map((r) => {
+    let custo = 0;
+    for (const i of r.ingredientes) {
+      const p = i.tipo === 'item' ? precoItem(itemPorId[i.ref]) : precoGen[i.ref] ?? null;
+      if (p == null) return null;
+      custo += p * i.qtd;
+    }
+    return r.precoVenda != null ? { r, lucro: r.precoVenda - custo } : null;
+  })
+  .filter(Boolean)
+  .sort((a, b) => b.lucro - a.lucro)
+  .slice(0, 3);
+
+const secoes = [
+  ['comeco', 'Os primeiros dias'],
+  ['energia', 'Energia'],
+  ['dreamlight', 'Dreamlight e biomas'],
+  ['moedas', 'Como ganhar moedas'],
+  ['amizade', 'Amizade com os moradores'],
+  ['guardar', 'O que guardar e o que vender'],
+  ['ferramentas', 'Ferramentas do site'],
+];
 ---
-<EmBreve titulo="Guia para iniciantes" icone="livro" texto="Ordem de desbloqueio de biomas e personagens, como ganhar moedas no começo e o que vale a pena guardar. Esta página entra na próxima etapa." />
+<Base titulo="Guia para iniciantes" descricao="Como começar bem em Disney Dreamlight Valley: energia, Dreamlight, ordem dos biomas, moedas, amizade e o que guardar.">
+  <div class="container" style="max-width:860px">
+    <header class="cabecalho-pagina">
+      <h1>Guia para iniciantes</h1>
+      <p>Acabou de chegar ao Vale? Aqui está o essencial para os primeiros dias, sem spoiler da história. Vale para o jogo base em qualquer plataforma.</p>
+    </header>
+
+    <nav class="bloco indice" aria-label="Nesta página">
+      <strong>Nesta página</strong>
+      <ol>{secoes.map(([id, t]) => <li><a href={`#${id}`}>{t}</a></li>)}</ol>
+    </nav>
+
+    <section class="bloco" id="comeco">
+      <h2><Icone nome="brilho" /> Os primeiros dias</h2>
+      <p>O começo é guiado pelas missões do Merlin. Siga essas missões primeiro: são elas que liberam as ferramentas reais (picareta, pá, vara de pesca e regador) e abrem os primeiros moradores.</p>
+      <ul class="passos">
+        <li><strong>Faça as missões em ordem.</strong> A lista de missões mostra qual é a próxima. As da história principal destravam quase tudo o resto.</li>
+        <li><strong>Limpe os espinhos da noite com a picareta.</strong> Eles bloqueiam caminhos e áreas. Alguns só saem quando a missão certa pede.</li>
+        <li><strong>Plante logo.</strong> As plantas crescem enquanto você faz outras coisas. Compre sementes na barraca do Pateta, plante perto de casa e regue.</li>
+        <li><strong>Converse com todo mundo todo dia.</strong> É de graça, aumenta a amizade e às vezes rende missões.</li>
+        <li><strong>Abra o livro de receitas do Remy.</strong> Toda receita nova que você cozinhar fica salva, e cozinhar é a melhor fonte de energia e de moedas no começo.</li>
+      </ul>
+    </section>
+
+    <section class="bloco" id="energia">
+      <h2><Icone nome="sol" /> Energia</h2>
+      <p>Quase toda ação gasta energia: minerar, cavar, pescar, cortar árvores, tirar ervas daninhas. A barra fica no canto da tela.</p>
+      <ul class="passos">
+        <li><strong>Comer recupera energia.</strong> Frutas e vegetais crus dão pouco. Pratos cozidos dão muito mais, por isso vale cozinhar mesmo receitas simples.</li>
+        <li><strong>Não desperdice comida boa.</strong> Comer com a barra quase cheia joga energia fora. Coma quando ela estiver baixa.</li>
+        <li><strong>Para saber quanto cada prato recupera,</strong> veja o <a href={url('receitas/ranking/')}>ranking por energia</a>.</li>
+      </ul>
+    </section>
+
+    <section class="bloco" id="dreamlight">
+      <h2><Icone nome="lua" /> {LUZ.pt} e biomas</h2>
+      <p>{LUZ.pt} é a moeda usada para abrir novos biomas no Vale e novos reinos no castelo. Você ganha {LUZ.pt} cumprindo as tarefas {LUZ.pt}, uma lista de pequenos objetivos (cozinhar, pescar, plantar, conversar) que vai se renovando. Muitas são concluídas sem querer, só jogando.</p>
+      <p>Ordem e custo dos biomas no jogo base:</p>
+      <ol class="biomas-ordem">
+        {ordemBiomas.map((b) => (
+          <li style={`--tom:${b.cor}`}>
+            <a href={url(`biomas/${b.id}/`)}><i></i>{b.nome.pt}</a>
+            <span>{b.desbloqueio.luzDosSonhos ? `${numero(b.desbloqueio.luzDosSonhos)} de ${LUZ.pt}` : 'aberto pela história'}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="nota-conferir">Os custos foram reduzidos na versão 1.25 do jogo. Os valores acima já são os novos. As Terras Esquecidas também pedem que você avance na história.</p>
+      <p><strong>Dica:</strong> no começo, gaste {LUZ.pt} primeiro com biomas e reinos que trazem moradores novos. Cada morador abre missões, lojas e mais formas de ganhar moedas.</p>
+    </section>
+
+    <section class="bloco" id="moedas">
+      <h2><Icone nome="loja" /> Como ganhar moedas</h2>
+      <ul class="passos">
+        <li><strong>Venda na barraca do Pateta.</strong> Tudo que você coleta pode ser vendido ali. Os preços de cada item estão na página <a href={url('itens/')}>Itens</a>.</li>
+        <li><strong>Cozinhe antes de vender.</strong> Um prato quase sempre vale mais que a soma dos ingredientes. Pratos com mais estrelas valem mais.</li>
+        <li><strong>Pesque nos círculos de pesca.</strong> Peixes vendem bem e servem para receitas valiosas. Cada bioma tem peixes diferentes.</li>
+        <li><strong>Plante em quantidade.</strong> Uma horta grande regada todo dia vira renda constante, e as plantas também entram nas receitas.</li>
+        <li><strong>Minere.</strong> Gemas e minérios vendem bem e são usados em criações e missões.</li>
+      </ul>
+      {lucrativas.length > 0 && (
+        <div class="aviso aviso--info">
+          <Icone nome="panela" />
+          <div>
+            <strong>Receitas que dão lucro só com ingredientes de loja:</strong>
+            <ul>
+              {lucrativas.map(({ r, lucro }) => <li><a href={url(`receitas/${r.id}/`)}>{r.nome.pt}</a>: cerca de {numero(lucro)} moedas de lucro por prato</li>)}
+            </ul>
+            <a href={url('receitas/ranking/')}>Ver o ranking completo →</a>
+          </div>
+        </div>
+      )}
+    </section>
+
+    <section class="bloco" id="amizade">
+      <h2><Icone nome="coracao" /> Amizade com os moradores</h2>
+      <p>Cada morador tem um nível de amizade. Subir de nível libera missões, recompensas e conversas novas.</p>
+      <ul class="passos">
+        <li><strong>Converse todo dia</strong> e <strong>dê presentes.</strong> Cada morador tem gostos próprios, e o jogo mostra quando um presente agrada muito.</li>
+        <li><strong>Faça as missões de amizade.</strong> Veja a lista de cada personagem na página <a href={url('personagens/')}>Personagens</a>.</li>
+        <li><strong>Chame um morador para te acompanhar.</strong> Ele ganha amizade enquanto você faz atividades, e cada morador pode ajudar em uma atividade (mineração, pesca, jardinagem, coleta e outras). Qualquer morador pode ter qualquer papel; escolha o que combina com o que você vai fazer.</li>
+      </ul>
+    </section>
+
+    <section class="bloco" id="guardar">
+      <h2><Icone nome="folha" /> O que guardar e o que vender</h2>
+      <ul class="passos">
+        <li><strong>Guarde os materiais básicos.</strong> Madeira macia, madeira de lei, pedra, areia, argila e minérios aparecem o tempo todo em missões e criações. Venda só o excesso.</li>
+        <li><strong>Guarde alguns de cada peixe e de cada planta.</strong> Missões costumam pedir itens específicos, e é chato ter que ir buscar de novo.</li>
+        <li><strong>Venda o que sobra em grande quantidade</strong>, de preferência depois de transformar em prato.</li>
+        <li><strong>Use o baú de casa.</strong> A mochila enche rápido no começo. Deixe o que não vai usar agora guardado em casa.</li>
+      </ul>
+    </section>
+
+    <section class="bloco" id="ferramentas">
+      <h2><Icone nome="livro" /> Ferramentas do site para o dia a dia</h2>
+      <ul class="ferramentas">
+        <li><a href={url('receitas/cozinhar/')}><strong>O que dá para cozinhar</strong><span>Marque o que tem no baú e veja as receitas possíveis.</span></a></li>
+        <li><a href={url('receitas/ranking/')}><strong>Ranking de receitas</strong><span>As que mais dão moedas, lucro e energia.</span></a></li>
+        <li><a href={url('lista-de-compras/')}><strong>Lista de compras</strong><span>Some os ingredientes das receitas que vai fazer.</span></a></li>
+        <li><a href={url('bichinhos/')}><strong>Bichinhos</strong><span>Comida favorita e horário de cada um para domar.</span></a></li>
+        <li><a href={url('meu-vale/')}><strong>Meu Vale</strong><span>Seus favoritos e seu progresso.</span></a></li>
+      </ul>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .bloco { margin-bottom: 18px; scroll-margin-top: 80px; }
+  .indice ol { margin: 8px 0 0; padding-left: 20px; columns: 2; column-gap: 24px; }
+  .indice li { margin: 2px 0; }
+  .passos { padding-left: 20px; display: grid; gap: 8px; }
+  .biomas-ordem { list-style: none; padding: 0; display: grid; gap: 6px; counter-reset: b; }
+  .biomas-ordem li { counter-increment: b; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; padding: 8px 12px; border-radius: 12px; background: var(--surface-2); }
+  .biomas-ordem li::before { content: counter(b); font-weight: 800; color: var(--ink-3); width: 18px; }
+  .biomas-ordem a { flex: 1 1 140px; min-width: 0; display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); text-decoration: none; }
+  .biomas-ordem i { width: 10px; height: 10px; border-radius: 50%; background: var(--tom); }
+  .biomas-ordem span { color: var(--ink-2); font-size: .9rem; }
+  .aviso ul { margin: 6px 0; padding-left: 18px; }
+  .ferramentas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+  .ferramentas a { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); text-decoration: none; height: 100%; }
+  .ferramentas a:hover { border-color: var(--accent); }
+  .ferramentas span { font-size: .88rem; color: var(--ink-2); }
+  @media (max-width: 560px) { .indice ol { columns: 1; } }
+</style>
