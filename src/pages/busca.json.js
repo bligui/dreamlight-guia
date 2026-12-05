@@ -24,7 +24,7 @@ export function GET() {
     })),
     ...biomas.map((b) => ({
       tipo: 'Bioma', nome: b.nome.pt, nomeEn: b.nomeEn, url: url(`biomas/${b.id}/`), img: null,
-      resumo: b.desbloqueio.luzDosSonhos ? `Desbloqueio: ${numero(b.desbloqueio.luzDosSonhos)} de Luz dos Sonhos` : 'Disponível desde o início',
+      resumo: b.desbloqueio.luzDosSonhos ? `Desbloqueio: ${numero(b.desbloqueio.luzDosSonhos)} de Dreamlight` : 'Disponível desde o início',
     })),
   ];
   return new Response(JSON.stringify(indice), { headers: { 'Content-Type': 'application/json' } });

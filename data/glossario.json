@@ -1471,25 +1471,25 @@
       "revisado": false
     },
     "Dreamlight": {
-      "pt": "Luz dos Sonhos",
-      "oficial": false,
-      "fonte": "tradução não oficial",
-      "revisado": false
+      "pt": "Dreamlight",
+      "oficial": true,
+      "fonte": "nome usado na versão brasileira do jogo, informado pela pessoa responsável pelo site",
+      "revisado": true
     },
     "Dreamlight Day": {
-      "pt": "Dia da Luz dos Sonhos",
+      "pt": "Dia Dreamlight",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
     },
     "Dreamlight Fruit": {
-      "pt": "Fruta da Luz dos Sonhos",
+      "pt": "Fruta Dreamlight",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
     },
     "Dreamlight Gastronomy": {
-      "pt": "Gastronomia da Luz dos Sonhos",
+      "pt": "Gastronomia Dreamlight",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -2719,7 +2719,7 @@
       "revisado": false
     },
     "Olaf Presents...\"Dreamlight Valley\"": {
-      "pt": "Olaf apresenta... \"Vale da Luz dos Sonhos\"",
+      "pt": "Olaf apresenta... \"Dreamlight Valley\"",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -4105,13 +4105,13 @@
       "revisado": false
     },
     "The Dreamlight Fountain": {
-      "pt": "A fonte da Luz dos Sonhos",
+      "pt": "A fonte Dreamlight",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
     },
     "The Dreamlight Grove": {
-      "pt": "O bosque da Luz dos Sonhos",
+      "pt": "O bosque Dreamlight",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false

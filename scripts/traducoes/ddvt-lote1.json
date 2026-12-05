@@ -6,7 +6,7 @@
   "Mushroom": "Cogumelo",
   "Seaweed": "Alga",
   "Coconut": "Coco",
-  "Dreamlight Fruit": "Fruta da Luz dos Sonhos",
+  "Dreamlight Fruit": "Fruta Dreamlight",
   "Oregano": "Orégano",
   "Garlic": "Alho",
   "Ginger": "Gengibre",
@@ -43,7 +43,6 @@
   "Spring V-EGG-etable": "Legume de Páscoa",
   "Egg-cellent Fruit": "Fruta Ovo-cional",
   "Wild Spring Egg": "Ovo de primavera selvagem",
-
   "Arendellian Pickled Herring": "Arenque em conserva de Arendelle",
   "Bell Pepper Puffs": "Folhados de pimentão",
   "Buñuelos": "Buñuelos",
@@ -87,7 +86,6 @@
   "Tomato Soup": "Sopa de tomate",
   "Vegetable Soup": "Sopa de legumes",
   "Zucchini Puffs": "Folhados de abobrinha",
-
   "Apple-Cider-Glazed Salmon": "Salmão glaceado com sidra de maçã",
   "Baked Carp": "Carpa assada",
   "Basil Omelet": "Omelete de manjericão",
@@ -175,7 +173,6 @@
   "Wheat Porridge": "Mingau de trigo",
   "Wheat Porridge with Fruit": "Mingau de trigo com frutas",
   "Wonton Soup": "Sopa de wonton",
-
   "\"My Hero\" Cookie": "Biscoito \"Meu Herói\"",
   "Apple Sorbet": "Sorbet de maçã",
   "Aurora's Cake": "Bolo da Aurora",
@@ -255,13 +252,11 @@
   "Whimsical Pie": "Torta extravagante",
   "Wonderland Cookies": "Biscoitos do País das Maravilhas",
   "Yule Log": "Tronco de Natal",
-
   "Any Spice": "Qualquer especiaria",
   "Any Grain": "Qualquer grão",
   "Any Sweet": "Qualquer adoçante",
   "Any Dairy or Oil": "Qualquer laticínio ou óleo",
   "Any Ice": "Qualquer gelo",
-
   "Sunbird": "Pássaro-sol",
   "Squirrel": "Esquilo",
   "Crocodile": "Crocodilo",
