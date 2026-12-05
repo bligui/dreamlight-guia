@@ -16,6 +16,7 @@ const cat = categoriaPt(item.categoria);
 const tom = biomaPorId[item.biomas[0]]?.cor;
 const { diretas, genericas } = receitasComItem(item);
 const generico = genericoPorId[item.categoria];
+const conferir = (campo) => (item.aConferir?.includes(campo) ? ' *' : '');
 const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Remy', 'barraca-gemas-aladdin': 'Barraca de gemas do Aladdin' };
 ---
 <Base titulo={item.nome.pt} descricao={`${item.nome.pt} em Disney Dreamlight Valley: onde encontrar, preço de venda, energia e receitas.`}>
@@ -26,13 +27,15 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
           {item.imagem && <img src={urlImagem(item.imagem)} alt={item.nome.pt} width="128" height="128" />}
         </div>
         <dl class="detalhe__fatos">
-          <div class="fato"><dt>Venda</dt><dd><Valor tipo="moeda" valor={item.precoVenda} />{item.precoVenda == null && '—'}</dd></div>
-          <div class="fato"><dt>Energia</dt><dd>{item.energia != null ? <Valor tipo="energia" valor={item.energia} /> : <span title="Não pode ser comido">não comestível</span>}</dd></div>
+          <div class="fato"><dt>Venda{conferir('precoVenda')}</dt><dd><Valor tipo="moeda" valor={item.precoVenda} />{item.precoVenda == null && '—'}</dd></div>
+          <div class="fato"><dt>Energia{conferir('energia')}</dt><dd>{item.energia != null ? <Valor tipo="energia" valor={item.energia} /> : item.incompleto ? '—' : <span title="Não pode ser comido">não comestível</span>}</dd></div>
           {item.tempoCrescimentoMin != null && <div class="fato"><dt>Crescimento</dt><dd>{formatarTempo(item.tempoCrescimentoMin)}</dd></div>}
           {item.tempoReaparecimentoMin != null && <div class="fato"><dt>Reaparece em</dt><dd>{formatarTempo(item.tempoReaparecimentoMin)}</dd></div>}
           {item.lagos.length > 0 && <div class="fato"><dt>Círculo de pesca</dt><dd>{item.lagos.map(lagoPt).join(' ou ')}</dd></div>}
           {item.horario && <div class="fato"><dt>Horário</dt><dd>{item.horario}</dd></div>}
         </dl>
+        {item.aConferir?.length > 0 && <p class="nota-conferir">* Valor ainda não conferido no jogo. Se souber o número certo, use “Reportar erro”.</p>}
+        {item.incompleto && <p class="nota-conferir">Ficha incompleta: por enquanto só sabemos em quais receitas este item entra.</p>}
         <div class="detalhe__rodape">
           <SeloVerificado data={item.verificadoEm} fonte={item.fonte} />
           <BotaoReportar tipo="item" id={item.id} nome={item.nome.pt} />
@@ -45,7 +48,7 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
           <h1>{item.nome.pt}</h1>
           {item.nome.en !== item.nome.pt && <p class="nome-en">Em inglês: {item.nome.en}</p>}
           <div class="detalhe__selos">
-            <span class="selo">{cat.pt}</span>
+            {cat.pt && <span class="selo">{cat.pt}</span>}
             <SeloTraducao nome={item.nome} />
             {item.biomas.map((b) => <a class="selo selo-bioma" style={`--tom:${biomaPorId[b].cor}`} href={url(`biomas/${b}/`)}><i></i>{biomaPorId[b].nome.pt}</a>)}
           </div>
@@ -130,7 +133,7 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
         </section>
 
         <p style="font-size:.85rem;color:var(--ink-3)">
-          Fonte: <a href={item.fonte.url} target="_blank" rel="noopener">{item.fonte.nome}</a> ({item.fonte.licenca}){item.fonte.revisao && `, revisão ${item.fonte.revisao}`}.
+          Fonte: <a href={item.fonte.url} target="_blank" rel="noopener">{item.fonte.nome}</a>{item.fonte.licenca && ` (${item.fonte.licenca})`}{item.fonte.revisao && `, revisão ${item.fonte.revisao}`}.
           {item.corrigido && ' Este item tem correções manuais.'}
         </p>
       </div>

@@ -1,0 +1,782 @@
+[
+  {
+    "id": "crocodile",
+    "nomeEn": "Crocodile",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "comidaFavorita": {
+      "ref": "lobster",
+      "nomeEn": "Lobster"
+    },
+    "comidaAceitaEn": "Fish and Seafood from Glade of Trust",
+    "alimentacoesMin": null,
+    "imagem": "bichinhos/blue-crocodile.webp",
+    "variantes": [
+      {
+        "id": "blue-crocodile",
+        "nomeEn": "Blue Crocodile",
+        "comidaFavoritaEn": "Lobster",
+        "imagem": "bichinhos/blue-crocodile.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-crocodile",
+        "nomeEn": "Classic Crocodile",
+        "comidaFavoritaEn": "Lobster",
+        "imagem": "bichinhos/classic-crocodile.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "golden-crocodile",
+        "nomeEn": "Golden Crocodile",
+        "comidaFavoritaEn": "Lobster",
+        "imagem": "bichinhos/golden-crocodile.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "pink-crocodile",
+        "nomeEn": "Pink Crocodile",
+        "comidaFavoritaEn": "Lobster",
+        "imagem": "bichinhos/pink-crocodile.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": "6h–12h"
+        }
+      },
+      {
+        "id": "red-crocodile",
+        "nomeEn": "Red Crocodile",
+        "comidaFavoritaEn": "Lobster",
+        "imagem": "bichinhos/red-crocodile.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "white-crocodile",
+        "nomeEn": "White Crocodile",
+        "comidaFavoritaEn": "Lobster",
+        "imagem": "bichinhos/white-crocodile.webp",
+        "agenda": {
+          "dom": "18h–0h",
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      }
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fox",
+    "nomeEn": "Fox",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "comidaFavorita": {
+      "ref": "white-sturgeon",
+      "nomeEn": "White Sturgeon"
+    },
+    "comidaAceitaEn": "Fish and Seafood from Frosted Heights",
+    "alimentacoesMin": null,
+    "imagem": "bichinhos/black-fox.webp",
+    "variantes": [
+      {
+        "id": "black-fox",
+        "nomeEn": "Black Fox",
+        "comidaFavoritaEn": "White Sturgeon",
+        "imagem": "bichinhos/black-fox.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "blue-fox",
+        "nomeEn": "Blue Fox",
+        "comidaFavoritaEn": "White Sturgeon",
+        "imagem": "bichinhos/blue-fox.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-fox",
+        "nomeEn": "Classic Fox",
+        "comidaFavoritaEn": "White Sturgeon",
+        "imagem": "bichinhos/classic-fox.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "red-fox",
+        "nomeEn": "Red Fox",
+        "comidaFavoritaEn": "White Sturgeon",
+        "imagem": "bichinhos/red-fox.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": "16h–22h"
+        }
+      },
+      {
+        "id": "white-fox",
+        "nomeEn": "White Fox",
+        "comidaFavoritaEn": "White Sturgeon",
+        "imagem": "bichinhos/white-fox.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      }
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "rabbit",
+    "nomeEn": "Rabbit",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "comidaFavorita": {
+      "ref": "carrot",
+      "nomeEn": "Carrot"
+    },
+    "comidaAceitaEn": "Grains, Spices & Herbs, Vegetables, grown Fruit",
+    "alimentacoesMin": null,
+    "imagem": "bichinhos/black-rabbit.webp",
+    "variantes": [
+      {
+        "id": "black-rabbit",
+        "nomeEn": "Black Rabbit",
+        "comidaFavoritaEn": "Carrot",
+        "imagem": "bichinhos/black-rabbit.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "brown-rabbit",
+        "nomeEn": "Brown Rabbit",
+        "comidaFavoritaEn": "Carrot",
+        "imagem": "bichinhos/brown-rabbit.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "calico-rabbit",
+        "nomeEn": "Calico Rabbit",
+        "comidaFavoritaEn": "Carrot",
+        "imagem": "bichinhos/calico-rabbit.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": "8h–14h",
+          "sex": null,
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-rabbit",
+        "nomeEn": "Classic Rabbit",
+        "comidaFavoritaEn": "Carrot",
+        "imagem": "bichinhos/classic-rabbit.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "white-rabbit",
+        "nomeEn": "White Rabbit",
+        "comidaFavoritaEn": "Carrot",
+        "imagem": "bichinhos/white-rabbit.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      }
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "raccoon",
+    "nomeEn": "Raccoon",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "comidaFavorita": {
+      "ref": "blueberry",
+      "nomeEn": "Blueberry"
+    },
+    "comidaAceitaEn": "Gooseberry, Raspberry, Strawberry",
+    "alimentacoesMin": null,
+    "imagem": "bichinhos/black-raccoon.webp",
+    "variantes": [
+      {
+        "id": "black-raccoon",
+        "nomeEn": "Black Raccoon",
+        "comidaFavoritaEn": "Blueberry",
+        "imagem": "bichinhos/black-raccoon.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "blue-raccoon",
+        "nomeEn": "Blue Raccoon",
+        "comidaFavoritaEn": "Blueberry",
+        "imagem": "bichinhos/blue-raccoon.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": "16h–22h",
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-raccoon",
+        "nomeEn": "Classic Raccoon",
+        "comidaFavoritaEn": "Blueberry",
+        "imagem": "bichinhos/classic-raccoon.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "red-raccoon",
+        "nomeEn": "Red Raccoon",
+        "comidaFavoritaEn": "Blueberry",
+        "imagem": "bichinhos/red-raccoon.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "white-raccoon",
+        "nomeEn": "White Raccoon",
+        "comidaFavoritaEn": "Blueberry",
+        "imagem": "bichinhos/white-raccoon.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      }
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "raven",
+    "nomeEn": "Raven",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "comidaFavorita": {
+      "ref": "5-star-meals",
+      "nomeEn": "5-Star Meals"
+    },
+    "comidaAceitaEn": "3-Star and 4-Star Meals",
+    "alimentacoesMin": null,
+    "imagem": "bichinhos/blue-raven.webp",
+    "variantes": [
+      {
+        "id": "blue-raven",
+        "nomeEn": "Blue Raven",
+        "comidaFavoritaEn": "5-Star Meals",
+        "imagem": "bichinhos/blue-raven.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "brown-raven",
+        "nomeEn": "Brown Raven",
+        "comidaFavoritaEn": "5-Star Meals",
+        "imagem": "bichinhos/brown-raven.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": "18h–0h",
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-raven",
+        "nomeEn": "Classic Raven",
+        "comidaFavoritaEn": "5-Star Meals",
+        "imagem": "bichinhos/classic-raven.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "red-raven",
+        "nomeEn": "Red Raven",
+        "comidaFavoritaEn": "5-Star Meals",
+        "imagem": "bichinhos/red-raven.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "white-raven",
+        "nomeEn": "White Raven",
+        "comidaFavoritaEn": "5-Star Meals",
+        "imagem": "bichinhos/white-raven.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      }
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sea-turtle",
+    "nomeEn": "Sea Turtle",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "comidaFavorita": {
+      "ref": "seaweed",
+      "nomeEn": "Seaweed"
+    },
+    "comidaAceitaEn": "Seafood",
+    "alimentacoesMin": null,
+    "imagem": "bichinhos/black-sea-turtle.webp",
+    "variantes": [
+      {
+        "id": "black-sea-turtle",
+        "nomeEn": "Black Sea Turtle",
+        "comidaFavoritaEn": "Seaweed",
+        "imagem": "bichinhos/black-sea-turtle.webp",
+        "agenda": {
+          "dom": null,
+          "seg": "10h–16h",
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      },
+      {
+        "id": "brown-sea-turtle",
+        "nomeEn": "Brown Sea Turtle",
+        "comidaFavoritaEn": "Seaweed",
+        "imagem": "bichinhos/brown-sea-turtle.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-sea-turtle",
+        "nomeEn": "Classic Sea Turtle",
+        "comidaFavoritaEn": "Seaweed",
+        "imagem": "bichinhos/classic-sea-turtle.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "purple-sea-turtle",
+        "nomeEn": "Purple Sea Turtle",
+        "comidaFavoritaEn": "Seaweed",
+        "imagem": "bichinhos/purple-sea-turtle.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "white-sea-turtle",
+        "nomeEn": "White Sea Turtle",
+        "comidaFavoritaEn": "Seaweed",
+        "imagem": "bichinhos/white-sea-turtle.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      }
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "squirrel",
+    "nomeEn": "Squirrel",
+    "biomas": [
+      "praca"
+    ],
+    "comidaFavorita": {
+      "ref": "peanut",
+      "nomeEn": "Peanut"
+    },
+    "comidaAceitaEn": "Fruit foraged from bushes and trees",
+    "alimentacoesMin": null,
+    "imagem": "bichinhos/black-squirrel.webp",
+    "variantes": [
+      {
+        "id": "black-squirrel",
+        "nomeEn": "Black Squirrel",
+        "comidaFavoritaEn": "Peanut",
+        "imagem": "bichinhos/black-squirrel.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-squirrel",
+        "nomeEn": "Classic Squirrel",
+        "comidaFavoritaEn": "Peanut",
+        "imagem": "bichinhos/classic-squirrel.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "gray-squirrel",
+        "nomeEn": "Gray Squirrel",
+        "comidaFavoritaEn": "Peanut",
+        "imagem": "bichinhos/gray-squirrel.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "red-squirrel",
+        "nomeEn": "Red Squirrel",
+        "comidaFavoritaEn": "Peanut",
+        "imagem": "bichinhos/red-squirrel.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "white-squirrel",
+        "nomeEn": "White Squirrel",
+        "comidaFavoritaEn": "Peanut",
+        "imagem": "bichinhos/white-squirrel.webp",
+        "agenda": {
+          "dom": "10h–16h",
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      }
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sunbird",
+    "nomeEn": "Sunbird",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "comidaFavorita": null,
+    "comidaAceitaEn": "All other flowers",
+    "alimentacoesMin": null,
+    "imagem": "bichinhos/emerald-sunbird.webp",
+    "variantes": [
+      {
+        "id": "emerald-sunbird",
+        "nomeEn": "Emerald Sunbird",
+        "comidaFavoritaEn": "Green and Yellow Flowers",
+        "imagem": "bichinhos/emerald-sunbird.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "golden-sunbird",
+        "nomeEn": "Golden Sunbird",
+        "comidaFavoritaEn": "Orange and Yellow Flowers",
+        "imagem": "bichinhos/golden-sunbird.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "orchid-sunbird",
+        "nomeEn": "Orchid Sunbird",
+        "comidaFavoritaEn": "Pink and Purple Flowers",
+        "imagem": "bichinhos/orchid-sunbird.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": "9h–15h",
+          "sab": null
+        }
+      },
+      {
+        "id": "red-sunbird",
+        "nomeEn": "Red Sunbird",
+        "comidaFavoritaEn": "Blue and Red Flowers",
+        "imagem": "bichinhos/red-sunbird.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "turquoise-sunbird",
+        "nomeEn": "Turquoise Sunbird",
+        "comidaFavoritaEn": "Green and Pink Flowers",
+        "imagem": "bichinhos/turquoise-sunbird.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      }
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/"
+    },
+    "verificadoEm": "2026-12-05"
+  }
+]

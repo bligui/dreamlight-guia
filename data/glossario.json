@@ -1,5 +1,29 @@
 {
   "termos": {
+    "\"My Hero\" Cookie": {
+      "pt": "Biscoito \"Meu Herói\"",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "5-Star Meals": {
+      "pt": "Refeições de 5 estrelas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Anglerfish": {
+      "pt": "Peixe-pescador",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Any Dairy or Oil": {
+      "pt": "Qualquer laticínio ou óleo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Any Fish": {
       "pt": "Qualquer peixe",
       "oficial": false,
@@ -12,8 +36,32 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Any Grain": {
+      "pt": "Qualquer grão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Any Ice": {
+      "pt": "Qualquer gelo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Any Seafood": {
       "pt": "Qualquer fruto do mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Any Spice": {
+      "pt": "Qualquer especiaria",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Any Sweet": {
+      "pt": "Qualquer adoçante",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -36,6 +84,24 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Apple Sorbet": {
+      "pt": "Sorbet de maçã",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Apple-Cider-Glazed Salmon": {
+      "pt": "Salmão glaceado com sidra de maçã",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Arendellian Pickled Herring": {
+      "pt": "Arenque em conserva de Arendelle",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Asparagus": {
       "pt": "Aspargo",
       "oficial": false,
@@ -48,8 +114,38 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Aurora's Cake": {
+      "pt": "Bolo da Aurora",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Baked Carp": {
+      "pt": "Carpa assada",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Banana": {
       "pt": "Banana",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Banana Ice Cream": {
+      "pt": "Sorvete de banana",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Banana Pie": {
+      "pt": "Torta de banana",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Banana Split": {
+      "pt": "Banana split",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -60,8 +156,32 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Basil Omelet": {
+      "pt": "Omelete de manjericão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Bass": {
+      "pt": "Robalo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Beignets": {
+      "pt": "Beignets",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Bell Pepper": {
       "pt": "Pimentão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Bell Pepper Puffs": {
+      "pt": "Folhados de pimentão",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -72,8 +192,104 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Berry Salad": {
+      "pt": "Salada de frutas vermelhas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Birthday Cake": {
+      "pt": "Bolo de aniversário",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Biscuits": {
+      "pt": "Biscoitos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Black Fox": {
+      "pt": "Raposa preta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Black Rabbit": {
+      "pt": "Coelho preto",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Black Raccoon": {
+      "pt": "Guaxinim preto",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Black Sea Turtle": {
+      "pt": "Tartaruga-marinha preta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Black Squirrel": {
+      "pt": "Esquilo preto",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Blue and Red Flowers": {
+      "pt": "Flores azuis e vermelhas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Blue Crocodile": {
+      "pt": "Crocodilo azul",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Blue Fox": {
+      "pt": "Raposa azul",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Blue Marshmallow": {
+      "pt": "Marshmallow azul",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Blue Raccoon": {
+      "pt": "Guaxinim azul",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Blue Raven": {
+      "pt": "Corvo azul",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Blueberry": {
       "pt": "Mirtilo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Blueberry Pie": {
+      "pt": "Torta de mirtilo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Boba Tea": {
+      "pt": "Chá de boba",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -84,8 +300,62 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Brandade de Morue": {
+      "pt": "Brandade de bacalhau",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Bream": {
+      "pt": "Dourada",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Brown Rabbit": {
+      "pt": "Coelho marrom",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Brown Raven": {
+      "pt": "Corvo marrom",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Brown Sea Turtle": {
+      "pt": "Tartaruga-marinha marrom",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Buñuelos": {
+      "pt": "Buñuelos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Butter": {
       "pt": "Manteiga",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Calico Rabbit": {
+      "pt": "Coelho malhado",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Candy": {
+      "pt": "Bala",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cannoli": {
+      "pt": "Cannoli",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -102,8 +372,32 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Caramel Apples": {
+      "pt": "Maçãs carameladas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Carp": {
+      "pt": "Carpa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Carp Salad": {
+      "pt": "Salada de carpa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Carrot": {
       "pt": "Cenoura",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Carrot Cake": {
+      "pt": "Bolo de cenoura",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -126,8 +420,32 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Cheesecake": {
+      "pt": "Cheesecake",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cheesy Crispy Baked Cod": {
+      "pt": "Bacalhau assado crocante com queijo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Cherry": {
       "pt": "Cereja",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cherry Pie": {
+      "pt": "Torta de cereja",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cheshire Cat Tail": {
+      "pt": "Rabo do Gato de Cheshire",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -138,14 +456,134 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Chili Pepper Puffs": {
+      "pt": "Folhados de pimenta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Chili Pepper Seed": {
       "pt": "Semente de Pimenta",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Chocolate Chip Cookies": {
+      "pt": "Cookies com gotas de chocolate",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Chocolate Ice Cream": {
+      "pt": "Sorvete de chocolate",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Chocolate Waffles": {
+      "pt": "Waffles de chocolate",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Chowder": {
+      "pt": "Sopa cremosa de frutos do mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Chrysanthemum Tea": {
+      "pt": "Chá de crisântemo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Chrysanthemum Tea Leaves": {
+      "pt": "Folhas de chá de crisântemo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Clam": {
+      "pt": "Marisco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Classic Crocodile": {
+      "pt": "Crocodilo clássico",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Classic Fox": {
+      "pt": "Raposa clássica",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Classic Rabbit": {
+      "pt": "Coelho clássico",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Classic Raccoon": {
+      "pt": "Guaxinim clássico",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Classic Raven": {
+      "pt": "Corvo clássico",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Classic Sea Turtle": {
+      "pt": "Tartaruga-marinha clássica",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Classic Squirrel": {
+      "pt": "Esquilo clássico",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Cocoa Bean": {
       "pt": "Grão de Cacau",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Coconut": {
+      "pt": "Coco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Coconut Boba Tea": {
+      "pt": "Chá de boba de coco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Coconut Cake": {
+      "pt": "Bolo de coco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Coconut Ice Cream": {
+      "pt": "Sorvete de coco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cod": {
+      "pt": "Bacalhau",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -186,8 +624,50 @@
       "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
+    "Crackers": {
+      "pt": "Biscoitos salgados",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Creamy Garlic Scallops": {
+      "pt": "Vieiras cremosas ao alho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Creamy Soup": {
+      "pt": "Sopa cremosa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Crepe": {
+      "pt": "Crepe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Crispy Baked Cod": {
+      "pt": "Bacalhau assado crocante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Crocodile": {
+      "pt": "Crocodilo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Crocodiles": {
       "pt": "Crocodilos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Crudités": {
+      "pt": "Crudités",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -216,8 +696,38 @@
       "fonte": "nome do jogo informado no pedido original do site",
       "revisado": true
     },
+    "Dream Fizz": {
+      "pt": "Refresco dos Sonhos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Dream Ice Cream": {
+      "pt": "Sorvete dos Sonhos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Dreamlight": {
       "pt": "Luz dos Sonhos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Dreamlight Fruit": {
+      "pt": "Fruta da Luz dos Sonhos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Egg": {
+      "pt": "Ovo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Egg-cellent Fruit": {
+      "pt": "Fruta Ovo-cional",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -228,14 +738,104 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Eggplant Puffs": {
+      "pt": "Folhados de berinjela",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Eggplant Seed": {
       "pt": "Semente de Berinjela",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Emerald Sunbird": {
+      "pt": "Pássaro-sol esmeralda",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Festive Blueberry Hot Cocoa": {
+      "pt": "Chocolate quente festivo de mirtilo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Festive Cherry Hot Cocoa": {
+      "pt": "Chocolate quente festivo de cereja",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Festive Cocoa Bean": {
+      "pt": "Grão de cacau festivo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Festive Mint Hot Cocoa": {
+      "pt": "Chocolate quente festivo de hortelã",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish 'n' Chips": {
+      "pt": "Peixe com fritas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish Creole": {
+      "pt": "Peixe à crioula",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish Pasta": {
+      "pt": "Massa com peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Fish Pie": {
       "pt": "Torta de Peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish Risotto": {
+      "pt": "Risoto de peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish Salad": {
+      "pt": "Salada de peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish Sandwich": {
+      "pt": "Sanduíche de peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish Soup": {
+      "pt": "Sopa de peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish Steak": {
+      "pt": "Posta de peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish Tacos": {
+      "pt": "Tacos de peixe",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -252,8 +852,20 @@
       "fonte": "nome do jogo informado no pedido original do site",
       "revisado": true
     },
+    "Fox": {
+      "pt": "Raposa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Foxes": {
       "pt": "Raposas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "French Fries": {
+      "pt": "Batata frita",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -264,8 +876,50 @@
       "fonte": "nome do jogo informado no pedido original do site",
       "revisado": true
     },
+    "Fruit Pie": {
+      "pt": "Torta de frutas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Fruit Salad": {
       "pt": "Salada de Frutas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fruit Sorbet": {
+      "pt": "Sorbet de frutas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fruitcake": {
+      "pt": "Bolo de frutas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fugu": {
+      "pt": "Baiacu",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fugu Sushi": {
+      "pt": "Sushi de baiacu",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Garlic": {
+      "pt": "Alho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Garlic Chocolate Tart": {
+      "pt": "Torta de chocolate com alho",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -276,14 +930,86 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Gazpacho": {
+      "pt": "Gaspacho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Ghostly Fish Steak": {
+      "pt": "Posta de peixe fantasmagórica",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Ginger": {
+      "pt": "Gengibre",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Gingerbread House": {
+      "pt": "Casinha de gengibre",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Glade of Trust": {
       "pt": "Clareira da Confiança",
       "oficial": true,
       "fonte": "nome do jogo informado no pedido original do site",
       "revisado": true
     },
+    "Golden Crocodile": {
+      "pt": "Crocodilo dourado",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Golden Sunbird": {
+      "pt": "Pássaro-sol dourado",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Gooseberry": {
       "pt": "Groselha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Gooseberry Boba Tea": {
+      "pt": "Chá de boba de groselha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Gray Squirrel": {
+      "pt": "Esquilo cinza",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Gray Stuff": {
+      "pt": "Coisa cinza",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Greek Pizza": {
+      "pt": "Pizza grega",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Green and Pink Flowers": {
+      "pt": "Flores verdes e rosa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Green and Yellow Flowers": {
+      "pt": "Flores verdes e amarelas",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -300,8 +1026,152 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Grilled Fish Entree": {
+      "pt": "Prato de peixe grelhado",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Grilled Vegetables": {
+      "pt": "Legumes grelhados",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Grilled Veggie Platter": {
+      "pt": "Travessa de legumes grelhados",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Gumbo": {
+      "pt": "Gumbo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Halloween Gingerbread Cookies": {
+      "pt": "Biscoitos de gengibre de Halloween",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Hard-Boiled Eggs": {
+      "pt": "Ovos cozidos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Hearty Salad": {
+      "pt": "Salada reforçada",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Here and There Fish": {
+      "pt": "Peixe Daqui e Dali",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Herring": {
+      "pt": "Arenque",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Hors d'Oeuvres": {
+      "pt": "Canapés",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Hot Cocoa": {
+      "pt": "Chocolate quente",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Ice Cream": {
+      "pt": "Sorvete",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Iron Ore": {
       "pt": "Minério de Ferro",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Jam Waffles": {
+      "pt": "Waffles com geleia",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Jasmine Tea": {
+      "pt": "Chá de jasmim",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Jasmine Tea Leaves": {
+      "pt": "Folhas de chá de jasmim",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Joyful Meal": {
+      "pt": "Refeição alegre",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Kappa Maki": {
+      "pt": "Kappa maki",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Kingfish": {
+      "pt": "Olho-de-boi",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Kronk's Spinach Puffs": {
+      "pt": "Folhados de espinafre do Kronk",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Lancetfish": {
+      "pt": "Peixe-lanceta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Lancetfish Paella": {
+      "pt": "Paella de peixe-lanceta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Large Seafood Platter": {
+      "pt": "Travessa grande de frutos do mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Latkes": {
+      "pt": "Latkes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Latte": {
+      "pt": "Café com leite",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -318,8 +1188,26 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Leek Soup": {
+      "pt": "Sopa de alho-poró",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Lemon": {
       "pt": "Limão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Lemon Garlic Swordfish": {
+      "pt": "Peixe-espada ao limão e alho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Lemon Sorbet": {
+      "pt": "Sorbet de limão",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -336,8 +1224,140 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Lioness Feast": {
+      "pt": "Banquete da leoa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Lobster": {
+      "pt": "Lagosta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Lobster Roll": {
+      "pt": "Sanduíche de lagosta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Maguro Sushi": {
+      "pt": "Sushi de maguro",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Maki": {
+      "pt": "Maki",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Margherita Pizza": {
+      "pt": "Pizza margherita",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Marvelous Jam": {
+      "pt": "Geleia maravilhosa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mediterranean Salad": {
+      "pt": "Salada mediterrânea",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Meringue Pie": {
+      "pt": "Torta de merengue",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mermaid Cupcake": {
+      "pt": "Cupcake de sereia",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Milk": {
       "pt": "Leite",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Minnie Cupcake": {
+      "pt": "Cupcake da Minnie",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Minnie's Gingerbread Cookies": {
+      "pt": "Biscoitos de gengibre da Minnie",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mint": {
+      "pt": "Hortelã",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mint Boba Tea": {
+      "pt": "Chá de boba de hortelã",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mint Candy": {
+      "pt": "Bala de hortelã",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mint Chocolate": {
+      "pt": "Chocolate com hortelã",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mint Sorbet": {
+      "pt": "Sorbet de hortelã",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mocha": {
+      "pt": "Moca",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mushroom": {
+      "pt": "Cogumelo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mushroom Pizza": {
+      "pt": "Pizza de cogumelos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Mushu's Congee": {
+      "pt": "Mingau de arroz do Mushu",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Nachos": {
+      "pt": "Nachos",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -354,8 +1374,26 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Okra Soup": {
+      "pt": "Sopa de quiabo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Omelet": {
+      "pt": "Omelete",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Onion": {
       "pt": "Cebola",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Onion Puffs": {
+      "pt": "Folhados de cebola",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -366,8 +1404,86 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Oolong Tea": {
+      "pt": "Chá oolong",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Oolong Tea Leaves": {
+      "pt": "Folhas de chá oolong",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Orange and Yellow Flowers": {
+      "pt": "Flores laranja e amarelas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Orchid Sunbird": {
+      "pt": "Pássaro-sol orquídea",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Oregano": {
+      "pt": "Orégano",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Oyster": {
+      "pt": "Ostra",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Oyster Platter": {
+      "pt": "Travessa de ostras",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pan-Fried Angler Fish": {
+      "pt": "Peixe-pescador frito na frigideira",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pan-Seared Bass & Vegetables": {
+      "pt": "Robalo selado com legumes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Pan-Seared Tilapia & Vegetables": {
       "pt": "Tilápia Selada com Legumes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pasta": {
+      "pt": "Macarrão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pastéis de Nata": {
+      "pt": "Pastéis de nata",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pastry Cream and Fruits": {
+      "pt": "Creme de confeiteiro com frutas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pawpsicle": {
+      "pt": "Picolé de patinha",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -378,14 +1494,110 @@
       "fonte": "nome do jogo informado no pedido original do site",
       "revisado": true
     },
+    "Peanut": {
+      "pt": "Amendoim",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Peanut Butter Sandwich": {
+      "pt": "Sanduíche de pasta de amendoim",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Peanut Butter Waffles": {
+      "pt": "Waffles de pasta de amendoim",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Peanuts": {
+      "pt": "Amendoins",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Peppermint Tea": {
+      "pt": "Chá de hortelã-pimenta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Perch": {
+      "pt": "Perca",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pesto with Linguine": {
+      "pt": "Linguine ao pesto",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pickled Herring": {
+      "pt": "Arenque em conserva",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pink and Purple Flowers": {
+      "pt": "Flores rosa e roxas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pink Crocodile": {
+      "pt": "Crocodilo rosa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pink Marshmallow": {
+      "pt": "Marshmallow rosa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pizza": {
+      "pt": "Pizza",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Plain Snow Cones": {
+      "pt": "Raspadinha simples",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Plaza": {
       "pt": "Praça",
       "oficial": true,
       "fonte": "nome do jogo informado no pedido original do site",
       "revisado": true
     },
+    "Poached Basil-Butter Sturgeon": {
+      "pt": "Esturjão pochê na manteiga de manjericão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Potato": {
       "pt": "Batata",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Potato Leek Soup": {
+      "pt": "Sopa de batata e alho-poró",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Potato Puffs": {
+      "pt": "Folhados de batata",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -396,8 +1608,32 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Pottage": {
+      "pt": "Caldo de legumes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Poutine": {
+      "pt": "Poutine",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Princess Aurora Raspberry Cupcake": {
+      "pt": "Cupcake de framboesa da Princesa Aurora",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Pumpkin": {
       "pt": "Abóbora",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pumpkin Puffs": {
+      "pt": "Folhados de abóbora",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -408,8 +1644,38 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Pumpkin Soup": {
+      "pt": "Sopa de abóbora",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Purée": {
+      "pt": "Purê",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Purple Sea Turtle": {
+      "pt": "Tartaruga-marinha roxa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Rabbit": {
+      "pt": "Coelho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Rabbits": {
       "pt": "Coelhos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Raccoon": {
+      "pt": "Guaxinim",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -420,14 +1686,92 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Rainbow Trout": {
+      "pt": "Truta-arco-íris",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Ranch Salad": {
+      "pt": "Salada ranch",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Raspberry": {
       "pt": "Framboesa",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Raspberry Boba Tea": {
+      "pt": "Chá de boba de framboesa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Ratatouille": {
+      "pt": "Ratatouille",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Raven": {
+      "pt": "Corvo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Ravens": {
       "pt": "Corvos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Red Crocodile": {
+      "pt": "Crocodilo vermelho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Red Fox": {
+      "pt": "Raposa vermelha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Red Fruit Sorbet": {
+      "pt": "Sorbet de frutas vermelhas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Red Raccoon": {
+      "pt": "Guaxinim vermelho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Red Raven": {
+      "pt": "Corvo vermelho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Red Squirrel": {
+      "pt": "Esquilo vermelho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Red Sunbird": {
+      "pt": "Pássaro-sol vermelho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Red Velvet": {
+      "pt": "Red velvet",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -444,14 +1788,98 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Roasted Asparagus": {
+      "pt": "Aspargos assados",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Roasted Marshmallows": {
+      "pt": "Marshmallows tostados",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Root Beer": {
+      "pt": "Root beer",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "S'mores": {
+      "pt": "S'mores",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sake Maki": {
+      "pt": "Sake maki",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sake Sushi": {
+      "pt": "Sushi de salmão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Salad": {
+      "pt": "Salada",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Salmon": {
       "pt": "Salmão",
       "oficial": true,
       "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
+    "Sautéed Mushrooms": {
+      "pt": "Cogumelos salteados",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Savory Fish": {
+      "pt": "Peixe saboroso",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Scallop": {
+      "pt": "Vieira",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Scrambled Egg": {
+      "pt": "Ovos mexidos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sea Turtle": {
+      "pt": "Tartaruga-marinha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Sea Turtles": {
       "pt": "Tartarugas-marinhas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Seafood Appetizer": {
+      "pt": "Entrada de frutos do mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Seafood Boil": {
+      "pt": "Cozido de frutos do mar",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -462,10 +1890,106 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Seafood Pie": {
+      "pt": "Torta de frutos do mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Seafood Platter": {
+      "pt": "Travessa de frutos do mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Seafood Salad": {
+      "pt": "Salada de frutos do mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Seafood Soup": {
+      "pt": "Sopa de frutos do mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Seared Rainbow Trout": {
+      "pt": "Truta-arco-íris selada",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Seaweed": {
+      "pt": "Alga",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sesame Balls": {
+      "pt": "Bolinhas de gergelim",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shake": {
+      "pt": "Milkshake",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Shrimp": {
       "pt": "Camarão",
       "oficial": true,
       "fonte": "wiki: Names in Other Languages (Por)",
+      "revisado": false
+    },
+    "Simple Fried Perch": {
+      "pt": "Perca frita simples",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Slush Ice": {
+      "pt": "Gelo picado",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Smoked Peanuts and Anglerfish": {
+      "pt": "Peixe-pescador com amendoim defumado",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Snow White's Gooseberry Pie": {
+      "pt": "Torta de groselha da Branca de Neve",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sole": {
+      "pt": "Linguado",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sole Meunière": {
+      "pt": "Linguado à meunière",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Soufflé": {
+      "pt": "Suflê",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sour Snow Cones": {
+      "pt": "Raspadinha azedinha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
       "revisado": false
     },
     "Soya": {
@@ -476,6 +2000,24 @@
     },
     "Soya Seed": {
       "pt": "Semente de Soja",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Spaceship Earth Cupcake": {
+      "pt": "Cupcake da Spaceship Earth",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Spaghetti Arrabbiata": {
+      "pt": "Espaguete à arrabbiata",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Spicy Baked Bream": {
+      "pt": "Dourada assada picante",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -492,8 +2034,56 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Spring Chocolate": {
+      "pt": "Chocolate de primavera",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Spring Egg Bowl": {
+      "pt": "Tigela de ovos de primavera",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Spring Mimosa Eggs": {
+      "pt": "Ovos mimosa de primavera",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Spring V-EGG-etable": {
+      "pt": "Legume de Páscoa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Squid": {
+      "pt": "Lula",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Squirrel": {
+      "pt": "Esquilo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Squirrels": {
       "pt": "Esquilos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Steamed Fugu": {
+      "pt": "Baiacu no vapor",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Stitch Cupcake": {
+      "pt": "Cupcake do Stitch",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -506,6 +2096,12 @@
     },
     "Sugarcane Seed": {
       "pt": "Semente de Cana-de-açúcar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sunbird": {
+      "pt": "Pássaro-sol",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -528,6 +2124,78 @@
       "fonte": "nome do jogo informado no pedido original do site",
       "revisado": true
     },
+    "Sushi": {
+      "pt": "Sushi",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sweet & Sour Kingfish Steak": {
+      "pt": "Posta de olho-de-boi agridoce",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sweet Herring": {
+      "pt": "Arenque doce",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sweet Slush": {
+      "pt": "Raspadinha doce",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sweet Udon": {
+      "pt": "Udon doce",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Swordfish": {
+      "pt": "Peixe-espada",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Tamagoyaki": {
+      "pt": "Tamagoyaki",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Tasty Salad": {
+      "pt": "Salada saborosa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Tasty Veggies": {
+      "pt": "Legumes saborosos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Tea Sandwiches": {
+      "pt": "Sanduichinhos para o chá",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Tekka Maki": {
+      "pt": "Tekka maki",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Teriyaki Salmon": {
+      "pt": "Salmão teriyaki",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Tilapia": {
       "pt": "Tilápia",
       "oficial": true,
@@ -546,8 +2214,134 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Tomato Soup": {
+      "pt": "Sopa de tomate",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Tropical Pop": {
+      "pt": "Picolé tropical",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Tuna": {
+      "pt": "Atum",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Tuna Burger": {
+      "pt": "Hambúrguer de atum",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Turquoise Sunbird": {
+      "pt": "Pássaro-sol turquesa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Vanilla": {
+      "pt": "Baunilha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Vanilla Ice Cream": {
+      "pt": "Sorvete de baunilha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Vegetable Soup": {
+      "pt": "Sopa de legumes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Vegetarian Pizza": {
+      "pt": "Pizza vegetariana",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Vegetarian Stew": {
+      "pt": "Ensopado vegetariano",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Vegetarian Taco": {
+      "pt": "Taco vegetariano",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Veggie Casserole": {
+      "pt": "Caçarola de legumes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Veggie Pasta": {
+      "pt": "Macarrão com legumes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Veggie Pie": {
+      "pt": "Torta de legumes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Veggie Skewers": {
+      "pt": "Espetinhos de legumes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Waffles": {
+      "pt": "Waffles",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Walleye": {
+      "pt": "Lúcio-perca",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Walleye en Papillote": {
+      "pt": "Lúcio-perca en papillote",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Wedding Cake": {
+      "pt": "Bolo de casamento",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Wheat": {
       "pt": "Trigo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Wheat Porridge": {
+      "pt": "Mingau de trigo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Wheat Porridge with Fruit": {
+      "pt": "Mingau de trigo com frutas",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -558,8 +2352,92 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Whimsical Pie": {
+      "pt": "Torta extravagante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "White Crocodile": {
+      "pt": "Crocodilo branco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "White Fox": {
+      "pt": "Raposa branca",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "White Rabbit": {
+      "pt": "Coelho branco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "White Raccoon": {
+      "pt": "Guaxinim branco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "White Raven": {
+      "pt": "Corvo branco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "White Sea Turtle": {
+      "pt": "Tartaruga-marinha branca",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "White Squirrel": {
+      "pt": "Esquilo branco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "White Sturgeon": {
+      "pt": "Esturjão-branco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Wild Spring Egg": {
+      "pt": "Ovo de primavera selvagem",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Wonderland Cookies": {
+      "pt": "Biscoitos do País das Maravilhas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Wonton Soup": {
+      "pt": "Sopa de wonton",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Yule Log": {
+      "pt": "Tronco de Natal",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Zucchini": {
       "pt": "Abobrinha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Zucchini Puffs": {
+      "pt": "Folhados de abobrinha",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false

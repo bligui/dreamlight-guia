@@ -50,11 +50,12 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
           {b.variantes.length > 0 && (
             <div class="tabela-wrap" style="margin-top:14px">
               <table class="agenda">
-                <thead><tr><th>Cor</th>{DIAS.map(([, d]) => <th>{d}</th>)}</tr></thead>
+                <thead><tr><th>Cor</th>{!b.comidaFavorita && <th>Comida favorita</th>}{DIAS.map(([, d]) => <th>{d}</th>)}</tr></thead>
                 <tbody>
                   {b.variantes.map((v) => (
                     <tr>
                       <td><span class="celula-item">{v.imagem && <img src={urlImagem(v.imagem)} alt="" width="36" height="36" loading="lazy" />}{v.nome.pt}</span></td>
+                      {!b.comidaFavorita && <td>{v.comidaFavorita?.pt || '—'}</td>}
                       {DIAS.map(([k]) => <td class:list={{ off: !v.agenda[k] }}>{v.agenda[k] || '—'}</td>)}
                     </tr>
                   ))}

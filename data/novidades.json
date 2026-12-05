@@ -1,6 +1,21 @@
 [
   {
     "data": "2026-12-05",
+    "titulo": "Todas as receitas, bichinhos e nova paleta",
+    "tipo": "dados",
+    "itens": [
+      "219 receitas do jogo base, com ingredientes, estrelas, energia e preço, e as fichas de mais de 80 ingredientes.",
+      "Página de Bichinhos completa: 8 espécies e 40 cores, com dias, horários e comida favorita.",
+      "Novos dados vêm do DDV Tracker. Valores que ainda não foram conferidos no jogo aparecem com *.",
+      "Visual novo com a paleta \"céu de luar\", nos modos claro e escuro."
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/"
+    }
+  },
+  {
+    "data": "2026-12-05",
     "titulo": "O guia abriu as portas",
     "tipo": "site",
     "itens": [

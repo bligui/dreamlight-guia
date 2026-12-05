@@ -12,7 +12,7 @@ export function getStaticPaths() {
   return receitas.map((receita) => ({ params: { id: receita.id }, props: { receita } }));
 }
 const { receita } = Astro.props;
-const tons = { entrada: '#52b788', 'prato-principal': '#f4a261', sobremesa: '#f27aa0' };
+const tons = { entrada: '#7fa6e6', 'prato-principal': '#687cc8', sobremesa: '#d8a6c6' };
 const total = receita.ingredientes.reduce((s, i) => s + i.qtd, 0);
 const ondeAchar = (ing) => {
   if (ing.tipo === 'generico') {
@@ -31,7 +31,7 @@ const ondeAchar = (ing) => {
 <Base titulo={receita.nome.pt} descricao={`Como fazer ${receita.nome.pt} em Disney Dreamlight Valley: ingredientes, estrelas, energia e preço.`}>
   <div class="container">
     <div class="detalhe">
-      <aside class="detalhe__vitrine" style={`--tom:${tons[receita.categoria] || '#8b6cff'}`}>
+      <aside class="detalhe__vitrine" style={`--tom:${tons[receita.categoria] || '#aeb3e3'}`}>
         <div class="detalhe__foto">
           {receita.imagem && <img src={urlImagem(receita.imagem)} alt={receita.nome.pt} width="128" height="128" />}
         </div>
@@ -110,7 +110,7 @@ const ondeAchar = (ing) => {
         </section>
 
         <p style="font-size:.85rem;color:var(--ink-3)">
-          Fonte: <a href={receita.fonte.url} target="_blank" rel="noopener">{receita.fonte.nome}</a> ({receita.fonte.licenca}){receita.fonte.revisao && `, revisão ${receita.fonte.revisao}`}.
+          Fonte: <a href={receita.fonte.url} target="_blank" rel="noopener">{receita.fonte.nome}</a>{receita.fonte.licenca && ` (${receita.fonte.licenca})`}{receita.fonte.revisao && `, revisão ${receita.fonte.revisao}`}.
         </p>
       </div>
     </div>

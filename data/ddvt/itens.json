@@ -1,0 +1,2586 @@
+[
+  {
+    "id": "anglerfish",
+    "nomeEn": "Anglerfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pan-fried-angler-fish"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "apple",
+    "nomeEn": "Apple",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "praca",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 420,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/apple.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/apple"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "asparagus",
+    "nomeEn": "Asparagus",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 221,
+    "precoVenda": 133,
+    "precoCompra": 200,
+    "semente": "Asparagus Seed",
+    "tempoCrescimentoMin": 135,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/asparagus.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/asparagus"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "banana",
+    "nomeEn": "Banana",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "prado-pacifico",
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 350,
+    "precoVenda": 29,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/banana.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/banana"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "basil",
+    "nomeEn": "Basil",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 100,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/basil.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/basil"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "bass",
+    "nomeEn": "Bass",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pan-seared-bass-amp-vegetables"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "bell-pepper",
+    "nomeEn": "Bell Pepper",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 79,
+    "precoVenda": 33,
+    "precoCompra": 50,
+    "semente": "Bell Pepper Seed",
+    "tempoCrescimentoMin": 15,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/bell-pepper.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/bell-pepper"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "blue-marshmallow",
+    "nomeEn": "Blue Marshmallow",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/roasted-marshmallows"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "blueberry",
+    "nomeEn": "Blueberry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "floresta-da-bravura",
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 350,
+    "precoVenda": 29,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/blueberry.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/blueberry"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "bream",
+    "nomeEn": "Bream",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spicy-baked-bream"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "butter",
+    "nomeEn": "Butter",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 135,
+    "precoVenda": 47,
+    "precoCompra": 190,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/butter.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/butter"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "canola",
+    "nomeEn": "Canola",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 59,
+    "precoVenda": 109,
+    "precoCompra": 164,
+    "semente": "Canola Seed",
+    "tempoCrescimentoMin": 35,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/canola.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/canola"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "carp",
+    "nomeEn": "Carp",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/baked-carp"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "carrot",
+    "nomeEn": "Carrot",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "prado-pacifico"
+      }
+    ],
+    "lagos": [],
+    "energia": 182,
+    "precoVenda": 44,
+    "precoCompra": 66,
+    "semente": "Carrot Seed",
+    "tempoCrescimentoMin": 15,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/carrot.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/carrot"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cheese",
+    "nomeEn": "Cheese",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 150,
+    "precoVenda": 45,
+    "precoCompra": 180,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cheese.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/cheese"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cherry",
+    "nomeEn": "Cherry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "picos-gelados",
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": 42,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cherry.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/cherry"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "chili-pepper",
+    "nomeEn": "Chili Pepper",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "planalto-ensolarado"
+      }
+    ],
+    "lagos": [],
+    "energia": 140,
+    "precoVenda": 78,
+    "precoCompra": 117,
+    "semente": "Chili Pepper Seed",
+    "tempoCrescimentoMin": 45,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/chili-pepper.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/chili-pepper"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "chrysanthemum-tea-leaves",
+    "nomeEn": "Chrysanthemum Tea Leaves",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/chrysanthemum-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "clam",
+    "nomeEn": "Clam",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 120,
+    "precoVenda": 35,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/clam.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/clam"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cocoa-bean",
+    "nomeEn": "Cocoa Bean",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [
+      "planalto-ensolarado",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 450,
+    "precoVenda": 38,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cocoa-bean.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/cocoa-bean"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "coconut",
+    "nomeEn": "Coconut",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": 42,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/coconut.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/coconut"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cod",
+    "nomeEn": "Cod",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/brandade-de-morue"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "coffee-bean",
+    "nomeEn": "Coffee Bean",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/coffee-bean.webp",
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/coffee"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "corn",
+    "nomeEn": "Corn",
+    "tipo": "ingredient",
+    "categoria": "grao",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "praia-deslumbrante"
+      }
+    ],
+    "lagos": [],
+    "energia": 97,
+    "precoVenda": 16,
+    "precoCompra": 24,
+    "semente": "Corn Seed",
+    "tempoCrescimentoMin": 40,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/corn.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/corn"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "crab",
+    "nomeEn": "Crab",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1200,
+    "precoVenda": 600,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/crab.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/crab"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cucumber",
+    "nomeEn": "Cucumber",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 145,
+    "precoVenda": 159,
+    "precoCompra": 239,
+    "semente": "Cucumber Seed",
+    "tempoCrescimentoMin": 75,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cucumber.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/cucumber"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "dreamlight-fruit",
+    "nomeEn": "Dreamlight Fruit",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "planalto-ensolarado",
+      "clareira-da-confianca",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": 40,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/dreamlight-fruit.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/dreamlight-fruit"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "egg",
+    "nomeEn": "Egg",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 140,
+    "precoVenda": 55,
+    "precoCompra": 220,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/egg.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/egg"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "egg-cellent-fruit",
+    "nomeEn": "Egg-cellent Fruit",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spring-egg-bowl"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "eggplant",
+    "nomeEn": "Eggplant",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 451,
+    "precoVenda": 308,
+    "precoCompra": 462,
+    "semente": "Eggplant Seed",
+    "tempoCrescimentoMin": 180,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/eggplant.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/eggplant"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "festive-cocoa-bean",
+    "nomeEn": "Festive Cocoa Bean",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/festive-blueberry-hot-cocoa"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fugu",
+    "nomeEn": "Fugu",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fugu-sushi"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "garlic",
+    "nomeEn": "Garlic",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 135,
+    "precoVenda": 35,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/garlic.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/garlic"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "ginger",
+    "nomeEn": "Ginger",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 175,
+    "precoVenda": 100,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/ginger.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/ginger"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "gooseberry",
+    "nomeEn": "Gooseberry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 600,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/gooseberry.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/gooseberry"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "here-and-there-fish",
+    "nomeEn": "Here and There Fish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/ghostly-fish-steak"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "herring",
+    "nomeEn": "Herring",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/arendellian-pickled-herring"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "jasmine-tea-leaves",
+    "nomeEn": "Jasmine Tea Leaves",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/jasmine-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "kingfish",
+    "nomeEn": "Kingfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sweet-amp-sour-kingfish-steak"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lancetfish",
+    "nomeEn": "Lancetfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/lancetfish-paella"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "leek",
+    "nomeEn": "Leek",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "terras-esquecidas"
+      }
+    ],
+    "lagos": [],
+    "energia": 228,
+    "precoVenda": 309,
+    "precoCompra": 464,
+    "semente": "Leek Seed",
+    "tempoCrescimentoMin": 120,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/leek.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/leek"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lemon",
+    "nomeEn": "Lemon",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "floresta-da-bravura",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 400,
+    "precoVenda": 33,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/lemon.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/lemon"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lettuce",
+    "nomeEn": "Lettuce",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "prado-pacifico"
+      }
+    ],
+    "lagos": [],
+    "energia": 56,
+    "precoVenda": 8,
+    "precoCompra": 12,
+    "semente": "Lettuce Seed",
+    "tempoCrescimentoMin": 3,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/lettuce.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/lettuce"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lobster",
+    "nomeEn": "Lobster",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1600,
+    "precoVenda": 450,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/lobster.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/lobster"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "milk",
+    "nomeEn": "Milk",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 120,
+    "precoVenda": 57,
+    "precoCompra": 230,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/milk.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/milk"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mint",
+    "nomeEn": "Mint",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 155,
+    "precoVenda": 80,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/mint.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/mint"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mushroom",
+    "nomeEn": "Mushroom",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 105,
+    "precoVenda": 29,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/mushroom.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/mushroom"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "okra",
+    "nomeEn": "Okra",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "clareira-da-confianca"
+      }
+    ],
+    "lagos": [],
+    "energia": 110,
+    "precoVenda": 114,
+    "precoCompra": 171,
+    "semente": "Okra Seed",
+    "tempoCrescimentoMin": 120,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/okra.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/okra"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "onion",
+    "nomeEn": "Onion",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 146,
+    "precoVenda": 170,
+    "precoCompra": 255,
+    "semente": "Onion Seed",
+    "tempoCrescimentoMin": 75,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/onion.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/onion"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "oolong-tea-leaves",
+    "nomeEn": "Oolong Tea Leaves",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/oolong-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "oregano",
+    "nomeEn": "Oregano",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 95,
+    "precoVenda": 20,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/oregano.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/oregano"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "oyster",
+    "nomeEn": "Oyster",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 250,
+    "precoVenda": 250,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/oyster.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/oyster"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "peanut",
+    "nomeEn": "Peanut",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/peanut-butter-sandwich"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "peanuts",
+    "nomeEn": "Peanuts",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 145,
+    "precoVenda": 50,
+    "precoCompra": 200,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/peanuts.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/peanuts"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "perch",
+    "nomeEn": "Perch",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/simple-fried-perch"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pink-marshmallow",
+    "nomeEn": "Pink Marshmallow",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/roasted-marshmallows"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "potato",
+    "nomeEn": "Potato",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "terras-esquecidas"
+      }
+    ],
+    "lagos": [],
+    "energia": 113,
+    "precoVenda": 126,
+    "precoCompra": 189,
+    "semente": "Potato Seed",
+    "tempoCrescimentoMin": 35,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/potato.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/potato"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pumpkin",
+    "nomeEn": "Pumpkin",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "terras-esquecidas"
+      }
+    ],
+    "lagos": [],
+    "energia": 351,
+    "precoVenda": 664,
+    "precoCompra": 996,
+    "semente": "Pumpkin Seed",
+    "tempoCrescimentoMin": 240,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/pumpkin.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/pumpkin"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "rainbow-trout",
+    "nomeEn": "Rainbow Trout",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/seared-rainbow-trout"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "raspberry",
+    "nomeEn": "Raspberry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "praca",
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 250,
+    "precoVenda": 21,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/raspberry.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/raspberry"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "rice",
+    "nomeEn": "Rice",
+    "tipo": "ingredient",
+    "categoria": "grao",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "clareira-da-confianca"
+      }
+    ],
+    "lagos": [],
+    "energia": 105,
+    "precoVenda": 61,
+    "precoCompra": 92,
+    "semente": "Rice Seed",
+    "tempoCrescimentoMin": 50,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/rice.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/rice"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "salmon",
+    "nomeEn": "Salmon",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/salmon.webp",
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/apple-cider-glazed-salmon"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "scallop",
+    "nomeEn": "Scallop",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 125,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/scallop.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/scallop"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seaweed",
+    "nomeEn": "Seaweed",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 25,
+    "precoVenda": 20,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/seaweed.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/seaweed"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "shrimp",
+    "nomeEn": "Shrimp",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 750,
+    "precoVenda": 300,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/shrimp.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/shrimp"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "slush-ice",
+    "nomeEn": "Slush Ice",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 110,
+    "precoVenda": 37,
+    "precoCompra": 150,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/slush-ice.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/slush-ice"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sole",
+    "nomeEn": "Sole",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sole-meuni-re"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "soya",
+    "nomeEn": "Soya",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sesame-balls"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "spinach",
+    "nomeEn": "Spinach",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "clareira-da-confianca"
+      }
+    ],
+    "lagos": [],
+    "energia": 60,
+    "precoVenda": 41,
+    "precoCompra": 62,
+    "semente": "Spinach Seed",
+    "tempoCrescimentoMin": 60,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/spinach.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/spinach"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "spring-v-egg-etable",
+    "nomeEn": "Spring V-EGG-etable",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spring-chocolate"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "squid",
+    "nomeEn": "Squid",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "clareira-da-confianca",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1000,
+    "precoVenda": 500,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/squid.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/squid"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sugarcane",
+    "nomeEn": "Sugarcane",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "praia-deslumbrante"
+      }
+    ],
+    "lagos": [],
+    "energia": 46,
+    "precoVenda": 19,
+    "precoCompra": 19,
+    "semente": "Sugarcane Seed",
+    "tempoCrescimentoMin": 7,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/sugarcane.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/sugarcane"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "swordfish",
+    "nomeEn": "Swordfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/lemon-garlic-swordfish"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tilapia",
+    "nomeEn": "Tilapia",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/tilapia.webp",
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pan-seared-tilapia-amp-vegetables"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tomato",
+    "nomeEn": "Tomato",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "praia-deslumbrante"
+      }
+    ],
+    "lagos": [],
+    "energia": 83,
+    "precoVenda": 22,
+    "precoCompra": 33,
+    "semente": "Tomato Seed",
+    "tempoCrescimentoMin": 25,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/tomato.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/tomato"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tuna",
+    "nomeEn": "Tuna",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/maguro-sushi"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "vanilla",
+    "nomeEn": "Vanilla",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 135,
+    "precoVenda": 60,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/vanilla.webp",
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/vanilla"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "walleye",
+    "nomeEn": "Walleye",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/walleye-en-papillote"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "wheat",
+    "nomeEn": "Wheat",
+    "tipo": "ingredient",
+    "categoria": "grao",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "prado-pacifico"
+      }
+    ],
+    "lagos": [],
+    "energia": 19,
+    "precoVenda": 2,
+    "precoCompra": 3,
+    "semente": "Wheat Seed",
+    "tempoCrescimentoMin": 1,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/wheat.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/wheat"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "white-sturgeon",
+    "nomeEn": "White Sturgeon",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/poached-basil-butter-sturgeon"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "wild-spring-egg",
+    "nomeEn": "Wild Spring Egg",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "incompleto": true,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spring-egg-bowl"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "zucchini",
+    "nomeEn": "Zucchini",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "planalto-ensolarado"
+      }
+    ],
+    "lagos": [],
+    "energia": 48,
+    "precoVenda": 52,
+    "precoCompra": 78,
+    "semente": "Zucchini Seed",
+    "tempoCrescimentoMin": 40,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/zucchini.webp",
+    "aConferir": [
+      "energia"
+    ],
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/ingredients/zucchini"
+    },
+    "verificadoEm": "2026-12-05"
+  }
+]

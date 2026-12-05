@@ -15,18 +15,27 @@ function checar(nome, esquema, dado) {
   return r.success;
 }
 
-const itens = ler('data/wiki/itens.json');
-const receitas = ler('data/wiki/receitas.json');
-const genericos = ler('data/wiki/genericos.json');
+const lerOpc = (a) => (fs.existsSync(a) ? ler(a) : []);
+const juntar = (a, b) => [...new Map([...a, ...b].map((r) => [r.id, r])).values()];
+const itensDdvt = lerOpc('data/ddvt/itens.json');
+const receitasDdvt = lerOpc('data/ddvt/receitas.json');
+const genericosDdvt = lerOpc('data/ddvt/genericos.json');
+checar('ddvt/itens.json', z.array(E.item), itensDdvt);
+checar('ddvt/receitas.json', z.array(E.receita), receitasDdvt);
+checar('ddvt/genericos.json', z.array(E.generico), genericosDdvt);
+// O site usa a junção das fontes (wiki vence o DDV Tracker no mesmo id)
+const itens = juntar(itensDdvt, ler('data/wiki/itens.json'));
+const receitas = juntar(receitasDdvt, ler('data/wiki/receitas.json'));
+const genericos = juntar(genericosDdvt, ler('data/wiki/genericos.json'));
 const glossario = ler('data/glossario.json');
 const biomas = ler('data/biomas.json');
 const pateta = ler('data/wiki/pateta.json');
 const novidades = ler('data/novidades.json');
 const correcoes = ler('data/correcoes.json');
 
-checar('itens.json', z.array(E.item), itens);
-checar('receitas.json', z.array(E.receita), receitas);
-checar('genericos.json', z.array(E.generico), genericos);
+checar('wiki/itens.json', z.array(E.item), ler('data/wiki/itens.json'));
+checar('wiki/receitas.json', z.array(E.receita), ler('data/wiki/receitas.json'));
+checar('wiki/genericos.json', z.array(E.generico), ler('data/wiki/genericos.json'));
 checar('glossario.json', E.glossario, glossario);
 checar('biomas.json', z.array(E.biomaInfo), biomas);
 checar('pateta.json', E.pateta, pateta);

@@ -1,33 +1,45 @@
 @import '@fontsource-variable/fraunces/soft.css';
 @import '@fontsource-variable/nunito/wght.css';
 
-/* ============ Tokens ============ */
+/* ============ Paleta (céu de luar) ============ */
+/* Moonlit White #F6F2F4 · Silver Mist #D8DDE6 · Blush Lavender #D8C8D9 · Moonstone Blue #B8D4F2
+   Misty Periwinkle #AEB3E3 · Twilight Blue #687CC8 · Starlight Violet #454E93 · Midnight Indigo #2F3D7A
+   Iridescent Pearl #F9F6FF · Aurora Pink #F5D6E7 · Lavender Glow #CDBAF7 · Celestial Blue #7FA6E6
+   Cosmic Sapphire #1E2E5F · Stardust Navy #0D1533 · Galaxy Night #05071A */
 :root {
-  --bg: #fbf7f1;
-  --bg-2: #f5eefb;
+  --p-moonlit: #f6f2f4; --p-silver: #d8dde6; --p-blush: #d8c8d9; --p-moonstone: #b8d4f2;
+  --p-periwinkle: #aeb3e3; --p-twilight: #687cc8; --p-starlight: #454e93; --p-indigo: #2f3d7a;
+  --p-pearl: #f9f6ff; --p-aurora: #f5d6e7; --p-lavender: #cdbaf7; --p-celestial: #7fa6e6;
+  --p-sapphire: #1e2e5f; --p-navy: #0d1533; --p-galaxy: #05071a;
+
+  /* Tokens do tema claro */
+  --bg: var(--p-moonlit);
+  --bg-2: var(--p-pearl);
   --surface: #ffffff;
-  --surface-2: #f8f3fd;
-  --ink: #2a2140;
-  --ink-2: #625a7e;
-  --ink-3: #8f88a8;
-  --line: #ebe3f4;
-  --accent: #6f4fe0;
+  --surface-2: var(--p-pearl);
+  --ink: var(--p-sapphire);
+  --ink-2: var(--p-starlight);
+  --ink-3: #5a68ad;
+  --line: var(--p-silver);
+  --accent: var(--p-starlight);
   --accent-ink: #ffffff;
-  --accent-soft: #ede6ff;
-  --pink: #f27aa0;
-  --gold: #c98a12;
-  --gold-soft: #fff1d1;
-  --mint: #2f9e78;
-  --mint-soft: #dcf5ea;
-  --warn: #b5541c;
-  --warn-soft: #ffe9dc;
-  --shadow: 0 1px 2px rgb(42 33 64 / 6%), 0 8px 24px -12px rgb(42 33 64 / 18%);
-  --shadow-hover: 0 2px 4px rgb(42 33 64 / 8%), 0 18px 40px -16px rgb(80 50 160 / 30%);
+  --accent-soft: color-mix(in srgb, var(--p-lavender) 38%, white);
+  --pink: #b9799f;
+  --gold: #a87414;
+  --gold-soft: #fbf0d6;
+  --mint: #2b8a6c;
+  --mint-soft: #ddf2ea;
+  --warn: #a8501f;
+  --warn-soft: #fbe6dc;
+  --shadow: 0 1px 2px rgb(30 46 95 / 6%), 0 8px 24px -12px rgb(30 46 95 / 18%);
+  --shadow-hover: 0 2px 4px rgb(30 46 95 / 8%), 0 18px 40px -16px rgb(69 78 147 / 32%);
   --radius: 18px;
   --radius-sm: 12px;
-  --hero-1: #2a1f5c;
-  --hero-2: #4a2f8a;
-  --hero-3: #c0569b;
+  --hero-1: var(--p-navy);
+  --hero-2: var(--p-indigo);
+  --hero-3: var(--p-twilight);
+  --hero-4: var(--p-lavender);
+  --hero-5: var(--p-aurora);
   --font-display: 'Fraunces Variable', 'Fraunces', Georgia, serif;
   --font-body: 'Nunito Variable', 'Nunito', system-ui, sans-serif;
   color-scheme: light;
@@ -35,26 +47,26 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-tema='claro']) {
-    --bg: #14112a; --bg-2: #1b1636; --surface: #1f1a3b; --surface-2: #272149;
-    --ink: #f2edff; --ink-2: #bcb3dc; --ink-3: #8a82ad; --line: #332c5c;
-    --accent: #a78bff; --accent-ink: #1a1236; --accent-soft: #2f2760;
-    --pink: #ff9cbc; --gold: #f2c14e; --gold-soft: #3a2f1a; --mint: #5fd3a6; --mint-soft: #193b31;
-    --warn: #ffab7a; --warn-soft: #3d2618;
-    --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 10px 30px -14px rgb(0 0 0 / 60%);
-    --shadow-hover: 0 2px 6px rgb(0 0 0 / 35%), 0 20px 44px -16px rgb(120 90 255 / 35%);
-    --hero-1: #0f0b24; --hero-2: #2a1d5e; --hero-3: #7a3b78;
+    --bg: var(--p-galaxy); --bg-2: var(--p-navy); --surface: #0f1838; --surface-2: #17234c;
+    --ink: var(--p-pearl); --ink-2: var(--p-silver); --ink-3: var(--p-periwinkle); --line: #22315f;
+    --accent: var(--p-lavender); --accent-ink: var(--p-galaxy); --accent-soft: #26346a;
+    --pink: var(--p-aurora); --gold: #f0cc78; --gold-soft: #2c2716; --mint: #7fd8b4; --mint-soft: #12302a;
+    --warn: #f5b08a; --warn-soft: #34221a;
+    --shadow: 0 1px 2px rgb(0 0 0 / 35%), 0 10px 30px -14px rgb(0 0 0 / 70%);
+    --shadow-hover: 0 2px 6px rgb(0 0 0 / 40%), 0 20px 44px -16px rgb(127 166 230 / 35%);
+    --hero-1: var(--p-galaxy); --hero-2: var(--p-sapphire); --hero-3: var(--p-starlight); --hero-4: var(--p-twilight); --hero-5: #8a6f9e;
     color-scheme: dark;
   }
 }
 :root[data-tema='escuro'] {
-  --bg: #14112a; --bg-2: #1b1636; --surface: #1f1a3b; --surface-2: #272149;
-  --ink: #f2edff; --ink-2: #bcb3dc; --ink-3: #8a82ad; --line: #332c5c;
-  --accent: #a78bff; --accent-ink: #1a1236; --accent-soft: #2f2760;
-  --pink: #ff9cbc; --gold: #f2c14e; --gold-soft: #3a2f1a; --mint: #5fd3a6; --mint-soft: #193b31;
-  --warn: #ffab7a; --warn-soft: #3d2618;
-  --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 10px 30px -14px rgb(0 0 0 / 60%);
-  --shadow-hover: 0 2px 6px rgb(0 0 0 / 35%), 0 20px 44px -16px rgb(120 90 255 / 35%);
-  --hero-1: #0f0b24; --hero-2: #2a1d5e; --hero-3: #7a3b78;
+  --bg: var(--p-galaxy); --bg-2: var(--p-navy); --surface: #0f1838; --surface-2: #17234c;
+  --ink: var(--p-pearl); --ink-2: var(--p-silver); --ink-3: var(--p-periwinkle); --line: #22315f;
+  --accent: var(--p-lavender); --accent-ink: var(--p-galaxy); --accent-soft: #26346a;
+  --pink: var(--p-aurora); --gold: #f0cc78; --gold-soft: #2c2716; --mint: #7fd8b4; --mint-soft: #12302a;
+  --warn: #f5b08a; --warn-soft: #34221a;
+  --shadow: 0 1px 2px rgb(0 0 0 / 35%), 0 10px 30px -14px rgb(0 0 0 / 70%);
+  --shadow-hover: 0 2px 6px rgb(0 0 0 / 40%), 0 20px 44px -16px rgb(127 166 230 / 35%);
+  --hero-1: var(--p-galaxy); --hero-2: var(--p-sapphire); --hero-3: var(--p-starlight); --hero-4: var(--p-twilight); --hero-5: #8a6f9e;
   color-scheme: dark;
 }
 
@@ -182,7 +194,9 @@ main { flex: 1; padding-bottom: 64px; }
   position: relative; isolation: isolate; z-index: 1;
   color: #fff;
   background:
-    radial-gradient(120% 90% at 85% 110%, color-mix(in srgb, var(--hero-3) 85%, transparent) 0%, transparent 55%),
+    radial-gradient(60% 70% at 92% 105%, color-mix(in srgb, var(--hero-5) 70%, transparent) 0%, transparent 60%),
+    radial-gradient(70% 80% at 75% 120%, color-mix(in srgb, var(--hero-4) 75%, transparent) 0%, transparent 62%),
+    radial-gradient(110% 90% at 60% 115%, color-mix(in srgb, var(--hero-3) 85%, transparent) 0%, transparent 65%),
     radial-gradient(90% 80% at 10% 0%, var(--hero-2) 0%, transparent 70%),
     linear-gradient(160deg, var(--hero-1), var(--hero-2));
   padding: clamp(48px, 8vw, 96px) 0 clamp(64px, 9vw, 112px);
@@ -192,10 +206,10 @@ main { flex: 1; padding-bottom: 64px; }
   background-image:
     radial-gradient(1.5px 1.5px at 12% 22%, #fff 50%, transparent 51%),
     radial-gradient(1px 1px at 28% 68%, #fff 50%, transparent 51%),
-    radial-gradient(2px 2px at 44% 30%, #ffe7a8 50%, transparent 51%),
+    radial-gradient(2px 2px at 44% 30%, #b8d4f2 50%, transparent 51%),
     radial-gradient(1px 1px at 63% 14%, #fff 50%, transparent 51%),
     radial-gradient(1.5px 1.5px at 76% 52%, #fff 50%, transparent 51%),
-    radial-gradient(1px 1px at 88% 26%, #ffe7a8 50%, transparent 51%),
+    radial-gradient(1px 1px at 88% 26%, #f5d6e7 50%, transparent 51%),
     radial-gradient(1.5px 1.5px at 92% 78%, #fff 50%, transparent 51%),
     radial-gradient(1px 1px at 6% 84%, #fff 50%, transparent 51%),
     radial-gradient(2px 2px at 56% 82%, #fff 50%, transparent 51%);
@@ -209,7 +223,7 @@ main { flex: 1; padding-bottom: 64px; }
 @keyframes cintilar { from { opacity: .2; } to { opacity: .75; } }
 .hero__onda { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 56px; color: var(--bg); }
 .hero h1 { color: #fff; max-width: 16ch; }
-.hero h1 em { font-style: italic; font-variation-settings: 'SOFT' 100; color: #ffd98a; }
+.hero h1 em { font-style: italic; font-variation-settings: 'SOFT' 100; color: var(--p-aurora); }
 .hero p { font-size: 1.15rem; max-width: 52ch; color: rgb(255 255 255 / 85%); }
 .hero__selo {
   display: inline-flex; align-items: center; gap: 8px; margin-bottom: 18px;
@@ -221,7 +235,7 @@ main { flex: 1; padding-bottom: 64px; }
 .hero__busca .busca input { height: 54px; font-size: 1.05rem; padding-left: 48px; border-color: transparent; box-shadow: 0 10px 40px -10px rgb(0 0 0 / 45%); }
 .hero__busca .busca > svg { left: 17px; top: 17px; width: 20px; height: 20px; }
 .hero__dica { font-size: .88rem !important; margin-top: 10px; color: rgb(255 255 255 / 70%) !important; }
-.hero__brilho { position: absolute; width: 18px; height: 18px; color: #ffe39a; animation: flutuar 5s ease-in-out infinite; }
+.hero__brilho { position: absolute; width: 18px; height: 18px; color: var(--p-pearl); animation: flutuar 5s ease-in-out infinite; }
 @keyframes flutuar { 0%, 100% { transform: translateY(0) rotate(0); opacity: .9; } 50% { transform: translateY(-10px) rotate(20deg); opacity: .5; } }
 
 /* ============ Cabeçalho de página ============ */
@@ -459,3 +473,6 @@ a.celula-item:hover { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Valor ainda não conferido no jogo */
+.nota-conferir { font-size: .82rem; color: var(--ink-3); margin: 10px 0 0; line-height: 1.45; }

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "especiaria",
+    "nomeEn": "Spices",
+    "termo": "Any Spice",
+    "imagem": null,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "grao",
+    "nomeEn": "Grains",
+    "termo": "Any Grain",
+    "imagem": null,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "adocante",
+    "nomeEn": "Sweet",
+    "termo": "Any Sweet",
+    "imagem": null,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "laticinio",
+    "nomeEn": "Dairy and Oil",
+    "termo": "Any Dairy or Oil",
+    "imagem": null,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "gelo",
+    "nomeEn": "Ice",
+    "termo": "Any Ice",
+    "imagem": null,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes"
+    },
+    "verificadoEm": "2026-12-05"
+  }
+]

@@ -25,7 +25,7 @@ const ativo = (href) => caminho.startsWith(url(href));
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{tituloCompleto}</title>
   <meta name="description" content={descricao} />
-  <meta name="theme-color" content="#2a1f5c" />
+  <meta name="theme-color" content="#0d1533" />
   <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
   <link rel="canonical" href={new URL(caminho, Astro.site)} />
   <meta property="og:title" content={tituloCompleto} />
@@ -42,10 +42,10 @@ const ativo = (href) => caminho.startsWith(url(href));
     <div class="container topo__linha">
       <a class="marca" href={url()}>
         <svg class="marca__icone" viewBox="0 0 40 40" aria-hidden="true">
-          <defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b6cff"/><stop offset="1" stop-color="#f27aa0"/></linearGradient></defs>
+          <defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f3d7a"/><stop offset=".6" stop-color="#687cc8"/><stop offset="1" stop-color="#cdbaf7"/></linearGradient></defs>
           <rect width="40" height="40" rx="12" fill="url(#gm)"/>
           <path d="M20 8c.9 6 4 9.1 10 10-6 .9-9.1 4-10 10-.9-6-4-9.1-10-10 6-.9 9.1-4 10-10z" fill="#fff"/>
-          <circle cx="30" cy="10" r="1.6" fill="#ffe39a"/>
+          <circle cx="30" cy="10" r="1.6" fill="#f5d6e7"/>
         </svg>
         <span class="marca__nome">{SITE_NOME}<small>guia de fã · jogo base</small></span>
       </a>
@@ -93,7 +93,7 @@ const ativo = (href) => caminho.startsWith(url(href));
       </div>
       <div class="rodape__aviso">
         <p><strong>Site de fã, sem vínculo com a Disney ou a Gameloft.</strong> Disney Dreamlight Valley, seus personagens, nomes e imagens pertencem à Disney e à Gameloft. Os ícones de itens, receitas, bichinhos e personagens são imagens do jogo, usados aqui apenas para identificação, sem fins comerciais.</p>
-        <p>Dados e textos baseados na <a href="https://dreamlightvalleywiki.com/" target="_blank" rel="noopener">Dreamlight Valley Wiki</a>, sob a licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Os textos deste site seguem a mesma licença. Novidades conferidas nas notas de atualização oficiais da Gameloft.</p>
+        <p>Dados reunidos da <a href="https://dreamlightvalleywiki.com/" target="_blank" rel="noopener">Dreamlight Valley Wiki</a> (licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>) e do <a href="https://ddvtracker.com/" target="_blank" rel="noopener">DDV Tracker</a>; cada página indica a sua fonte. Os textos deste site seguem a licença CC BY-NC-SA 4.0. Novidades conferidas nas notas de atualização oficiais da Gameloft.</p>
       </div>
     </div>
   </footer>

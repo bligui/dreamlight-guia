@@ -37,6 +37,10 @@ export const item = z.object({
   horario: z.string().nullable(),
   plataformas,
   imagem,
+  /** Campos que vieram de fonte com erros conhecidos e ainda não foram conferidos. */
+  aConferir: z.array(z.enum(['energia', 'precoVenda', 'precoCompra'])).optional(),
+  /** Só sabemos o nome (aparece em receitas); o resto da ficha ainda falta. */
+  incompleto: z.boolean().optional(),
   fonte,
   verificadoEm: data,
   removidoDaFonte: data.optional(),

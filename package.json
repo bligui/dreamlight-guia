@@ -10,7 +10,8 @@
     "preview": "astro preview",
     "validar": "node scripts/validar.mjs",
     "coletar": "node scripts/coletar-wiki.mjs",
-    "coletar:amostra": "node scripts/coletar-wiki.mjs --amostra"
+    "coletar:amostra": "node scripts/coletar-wiki.mjs --amostra",
+    "importar:ddvt": "node scripts/importar-ddvt.mjs"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.6",

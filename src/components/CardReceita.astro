@@ -4,9 +4,9 @@ import SeloTraducao from './SeloTraducao.astro';
 import { url, urlImagem } from '../lib/config.js';
 import { categoriaReceitaPt } from '../lib/dados.js';
 const { receita } = Astro.props;
-const tons = { entrada: '#52b788', 'prato-principal': '#f4a261', sobremesa: '#f27aa0' };
+const tons = { entrada: '#7fa6e6', 'prato-principal': '#687cc8', sobremesa: '#d8a6c6' };
 ---
-<a class="card entrar" href={url(`receitas/${receita.id}/`)} style={`--tom:${tons[receita.categoria] || '#8b6cff'}`}
+<a class="card entrar" href={url(`receitas/${receita.id}/`)} style={`--tom:${tons[receita.categoria] || '#aeb3e3'}`}
   data-filtravel data-categoria={receita.categoria} data-estrelas={receita.estrelas}
   data-nome={receita.nome.pt} data-venda={receita.precoVenda} data-energia={receita.energia}>
   <div class="card__foto">

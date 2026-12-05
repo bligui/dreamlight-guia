@@ -1,10 +1,19 @@
 // Camada única de acesso aos dados. Junta, nesta ordem:
-//   1. dados da wiki (data/wiki/*.json)
-//   2. suas correções manuais (data/correcoes.json) — sempre vencem
-//   3. nomes em PT-BR do glossário (data/glossario.json)
-import itensWiki from '../../data/wiki/itens.json';
-import receitasWiki from '../../data/wiki/receitas.json';
-import genericosWiki from '../../data/wiki/genericos.json';
+//   1. dados do DDV Tracker (data/ddvt/*.json)
+//   2. dados da wiki (data/wiki/*.json) — vencem o DDV Tracker quando o id é o mesmo
+//   3. suas correções manuais (data/correcoes.json) — sempre vencem
+//   4. nomes em PT-BR do glossário (data/glossario.json)
+import itensWikiSo from '../../data/wiki/itens.json';
+import receitasWikiSo from '../../data/wiki/receitas.json';
+import genericosWikiSo from '../../data/wiki/genericos.json';
+
+const ddvt = import.meta.glob('../../data/ddvt/*.json', { eager: true, import: 'default' });
+const deDdvt = (n) => ddvt[`../../data/ddvt/${n}.json`] || [];
+/** Junta duas fontes por id; a segunda vence. */
+const juntar = (a, b) => [...new Map([...a, ...b].map((r) => [r.id, r])).values()];
+const itensWiki = juntar(deDdvt('itens'), itensWikiSo);
+const receitasWiki = juntar(deDdvt('receitas'), receitasWikiSo);
+const genericosWiki = juntar(deDdvt('genericos'), genericosWikiSo);
 import patetaWiki from '../../data/wiki/pateta.json';
 import biomasBase from '../../data/biomas.json';
 import glossario from '../../data/glossario.json';
@@ -98,12 +107,12 @@ export const itensDoGenerico = (gid) => itens.filter((i) => i.categoria === gid)
 
 /** Bichinhos e personagens (arquivos opcionais até a coleta rodar). */
 const opcional = import.meta.glob('../../data/wiki/{bichinhos,personagens}.json', { eager: true, import: 'default' });
-export const bichinhos = (opcional['../../data/wiki/bichinhos.json'] || [])
+export const bichinhos = juntar(deDdvt('bichinhos'), opcional['../../data/wiki/bichinhos.json'] || [])
   .map((b) => ({
     ...b,
     nome: nome(b.nomeEn),
     comidaFavorita: b.comidaFavorita ? { ...b.comidaFavorita, nome: nome(b.comidaFavorita.nomeEn) } : null,
-    variantes: b.variantes.map((v) => ({ ...v, nome: nome(v.nomeEn) })),
+    variantes: b.variantes.map((v) => ({ ...v, nome: nome(v.nomeEn), comidaFavorita: v.comidaFavoritaEn ? nome(v.comidaFavoritaEn) : null })),
   }))
   .sort((a, b) => (biomaPorId[a.biomas[0]]?.ordem ?? 99) - (biomaPorId[b.biomas[0]]?.ordem ?? 99));
 export const personagensWiki = opcional['../../data/wiki/personagens.json'] || [];

@@ -1,0 +1,8763 @@
+[
+  {
+    "id": "apple-cider-glazed-salmon",
+    "nomeEn": "Apple-Cider-Glazed Salmon",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1572,
+    "precoVenda": 271,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "salmon",
+        "nomeEn": "Salmon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/apple-cider-glazed-salmon.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/apple-cider-glazed-salmon"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "apple-pie",
+    "nomeEn": "Apple Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1137,
+    "precoVenda": 303,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/apple-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/apple-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "apple-sorbet",
+    "nomeEn": "Apple Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1077,
+    "precoVenda": 271,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/apple-sorbet.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/apple-sorbet"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "arendellian-pickled-herring",
+    "nomeEn": "Arendellian Pickled Herring",
+    "categoria": "entrada",
+    "estrelas": 5,
+    "energia": 1962,
+    "precoVenda": 532,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "herring",
+        "nomeEn": "Herring",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/arendellian-pickled-herring.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/arendellian-pickled-herring"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "auroras-cake",
+    "nomeEn": "Aurora's Cake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1572,
+    "precoVenda": 767,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/auroras-cake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/aurora-s-cake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "baked-carp",
+    "nomeEn": "Baked Carp",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 1894,
+    "precoVenda": 767,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "carp",
+        "nomeEn": "Carp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/baked-carp.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/baked-carp"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "banana-ice-cream",
+    "nomeEn": "Banana Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1884,
+    "precoVenda": 641,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "banana",
+        "nomeEn": "Banana",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/banana-ice-cream.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/banana-ice-cream"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "banana-pie",
+    "nomeEn": "Banana Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1227,
+    "precoVenda": 308,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "banana",
+        "nomeEn": "Banana",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/banana-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/banana-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "banana-split",
+    "nomeEn": "Banana Split",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2074,
+    "precoVenda": 714,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "banana",
+        "nomeEn": "Banana",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Any Sweet",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/banana-split.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/banana-split"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "basil-omelet",
+    "nomeEn": "Basil Omelet",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 2035,
+    "precoVenda": 1020,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/basil-omelet.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/basil-omelet"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "beignets",
+    "nomeEn": "Beignets",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 912,
+    "precoVenda": 524,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/beignets.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/beignets"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "bell-pepper-puffs",
+    "nomeEn": "Bell Pepper Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1272,
+    "precoVenda": 606,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "bell-pepper",
+        "nomeEn": "Bell Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/bell-pepper-puffs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/bell-pepper-puffs"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "berry-salad",
+    "nomeEn": "Berry Salad",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 2255,
+    "precoVenda": 139,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "gooseberry",
+        "nomeEn": "Gooseberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/berry-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/berry-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "birthday-cake",
+    "nomeEn": "Birthday Cake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2310,
+    "precoVenda": 749,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/birthday-cake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/birthday-cake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "biscuits",
+    "nomeEn": "Biscuits",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 679,
+    "precoVenda": 294,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/biscuits.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/biscuits"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "blueberry-pie",
+    "nomeEn": "Blueberry Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1227,
+    "precoVenda": 308,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/blueberry-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/blueberry-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "boba-tea",
+    "nomeEn": "Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 714,
+    "precoVenda": 323,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/boba-tea.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/boba-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "bouillabaisse",
+    "nomeEn": "Bouillabaisse",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 2114,
+    "precoVenda": 529,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 2
+      },
+      {
+        "tipo": "item",
+        "ref": "shrimp",
+        "nomeEn": "Shrimp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/bouillabaisse.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/bouillabaisse"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "brandade-de-morue",
+    "nomeEn": "Brandade de Morue",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 2336,
+    "precoVenda": 757,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cod",
+        "nomeEn": "Cod",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/brandade-de-morue.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/brandade-de-morue"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "bunuelos",
+    "nomeEn": "Buñuelos",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1881,
+    "precoVenda": 948,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/bunuelos.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/bu-uelos"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "candy",
+    "nomeEn": "Candy",
+    "categoria": "sobremesa",
+    "estrelas": 1,
+    "energia": 123,
+    "precoVenda": 22,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Any Sweet",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/candy.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/candy"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cannoli",
+    "nomeEn": "Cannoli",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1482,
+    "precoVenda": 678,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cannoli.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/cannoli"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "caramel-apples",
+    "nomeEn": "Caramel Apples",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 638,
+    "precoVenda": 56,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/caramel-apples.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/caramel-apples"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "carp-salad",
+    "nomeEn": "Carp Salad",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 2310,
+    "precoVenda": 617,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "carp",
+        "nomeEn": "Carp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/carp-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/carp-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "carrot-cake",
+    "nomeEn": "Carrot Cake",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 908,
+    "precoVenda": 427,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "carrot",
+        "nomeEn": "Carrot",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/carrot-cake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/carrot-cake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cheese-platter",
+    "nomeEn": "Cheese Platter",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 482,
+    "precoVenda": 216,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cheese-platter.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/cheese-platter"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cheesecake",
+    "nomeEn": "Cheesecake",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 725,
+    "precoVenda": 314,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cheesecake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/cheesecake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cheesy-crispy-baked-cod",
+    "nomeEn": "Cheesy Crispy Baked Cod",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 840,
+    "precoVenda": 303,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cod",
+        "nomeEn": "Cod",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cheesy-crispy-baked-cod.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/cheesy-crispy-baked-cod"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cherry-pie",
+    "nomeEn": "Cherry Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1497,
+    "precoVenda": 326,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cherry",
+        "nomeEn": "Cherry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cherry-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/cherry-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cheshire-cat-tail",
+    "nomeEn": "Cheshire Cat Tail",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1655,
+    "precoVenda": 418,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cheshire-cat-tail.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/cheshire-cat-tail"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "chili-pepper-puffs",
+    "nomeEn": "Chili Pepper Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1382,
+    "precoVenda": 669,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chili-pepper-puffs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/chili-pepper-puffs"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "chocolate-chip-cookies",
+    "nomeEn": "Chocolate Chip Cookies",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1569,
+    "precoVenda": 373,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chocolate-chip-cookies.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/chocolate-chip-cookies"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "chocolate-ice-cream",
+    "nomeEn": "Chocolate Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2074,
+    "precoVenda": 655,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chocolate-ice-cream.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/chocolate-ice-cream"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "chocolate-waffles",
+    "nomeEn": "Chocolate Waffles",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2223,
+    "precoVenda": 735,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chocolate-waffles.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/chocolate-waffles"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "chowder",
+    "nomeEn": "Chowder",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1186,
+    "precoVenda": 547,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chowder.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/chowder"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "chrysanthemum-tea",
+    "nomeEn": "Chrysanthemum Tea",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 687,
+    "precoVenda": 69,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "chrysanthemum-tea-leaves",
+        "nomeEn": "Chrysanthemum Tea Leaves",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chrysanthemum-tea.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/chrysanthemum-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "coconut-boba-tea",
+    "nomeEn": "Coconut Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1653,
+    "precoVenda": 406,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/coconut-boba-tea.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/coconut-boba-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "coconut-cake",
+    "nomeEn": "Coconut Cake",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1750,
+    "precoVenda": 424,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/coconut-cake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/coconut-cake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "coconut-ice-cream",
+    "nomeEn": "Coconut Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2169,
+    "precoVenda": 661,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/coconut-ice-cream.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/coconut-ice-cream"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "coffee",
+    "nomeEn": "Coffee",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 730,
+    "precoVenda": 43,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "coffee-bean",
+        "nomeEn": "Coffee Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/coffee.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/coffee"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "crackers",
+    "nomeEn": "Crackers",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 80,
+    "precoVenda": 2,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "grao",
+        "nomeEn": "Any Grain",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/crackers.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/crackers"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "creamy-garlic-scallops",
+    "nomeEn": "Creamy Garlic Scallops",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1844,
+    "precoVenda": 484,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "scallop",
+        "nomeEn": "Scallop",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/creamy-garlic-scallops.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/creamy-garlic-scallops"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "creamy-soup",
+    "nomeEn": "Creamy Soup",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1005,
+    "precoVenda": 568,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/creamy-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/creamy-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "crepe",
+    "nomeEn": "Crepe",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1624,
+    "precoVenda": 753,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/crepe.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/crepe"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "crispy-baked-cod",
+    "nomeEn": "Crispy Baked Cod",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 337,
+    "precoVenda": 47,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cod",
+        "nomeEn": "Cod",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/crispy-baked-cod.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/crispy-baked-cod"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "crudites",
+    "nomeEn": "Crudités",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 83,
+    "precoVenda": 26,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/crudites.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/crudit-s"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "dream-fizz",
+    "nomeEn": "Dream Fizz",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1550,
+    "precoVenda": 316,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/dream-fizz.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/dream-fizz"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "dream-ice-cream",
+    "nomeEn": "Dream Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1976,
+    "precoVenda": 588,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/dream-ice-cream.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/dream-ice-cream"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "eggplant-puffs",
+    "nomeEn": "Eggplant Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1941,
+    "precoVenda": 991,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "eggplant",
+        "nomeEn": "Eggplant",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/eggplant-puffs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/eggplant-puffs"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "festive-blueberry-hot-cocoa",
+    "nomeEn": "Festive Blueberry Hot Cocoa",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1647,
+    "precoVenda": 491,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "festive-cocoa-bean",
+        "nomeEn": "Festive Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/festive-blueberry-hot-cocoa.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/festive-blueberry-hot-cocoa"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "festive-cherry-hot-cocoa",
+    "nomeEn": "Festive Cherry Hot Cocoa",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1932,
+    "precoVenda": 511,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "festive-cocoa-bean",
+        "nomeEn": "Festive Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cherry",
+        "nomeEn": "Cherry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/festive-cherry-hot-cocoa.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/festive-cherry-hot-cocoa"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "festive-mint-hot-cocoa",
+    "nomeEn": "Festive Mint Hot Cocoa",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1276,
+    "precoVenda": 523,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "festive-cocoa-bean",
+        "nomeEn": "Festive Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/festive-mint-hot-cocoa.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/festive-mint-hot-cocoa"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-creole",
+    "nomeEn": "Fish Creole",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 822,
+    "precoVenda": 225,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-creole.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-creole"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-n-chips",
+    "nomeEn": "Fish 'n' Chips",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 697,
+    "precoVenda": 356,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-n-chips.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-n-chips"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-pasta",
+    "nomeEn": "Fish Pasta",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1282,
+    "precoVenda": 424,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-pasta.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-pasta"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-pie",
+    "nomeEn": "Fish Pie",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 867,
+    "precoVenda": 269,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-risotto",
+    "nomeEn": "Fish Risotto",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 939,
+    "precoVenda": 352,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-risotto.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-risotto"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-salad",
+    "nomeEn": "Fish Salad",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1140,
+    "precoVenda": 58,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-sandwich",
+    "nomeEn": "Fish Sandwich",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 337,
+    "precoVenda": 3,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-sandwich.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-sandwich"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-soup",
+    "nomeEn": "Fish Soup",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 978,
+    "precoVenda": 334,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-steak",
+    "nomeEn": "Fish Steak",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 537,
+    "precoVenda": 101,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-steak.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-steak"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-tacos",
+    "nomeEn": "Fish Tacos",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1171,
+    "precoVenda": 412,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-tacos.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fish-tacos"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "french-fries",
+    "nomeEn": "French Fries",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 342,
+    "precoVenda": 304,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/french-fries.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/french-fries"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fruit-pie",
+    "nomeEn": "Fruit Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 634,
+    "precoVenda": 280,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fruit-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fruit-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fruit-salad",
+    "nomeEn": "Fruit Salad",
+    "categoria": "sobremesa",
+    "estrelas": 1,
+    "energia": 83,
+    "precoVenda": 10,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fruit-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fruit-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fruit-sorbet",
+    "nomeEn": "Fruit Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 467,
+    "precoVenda": 206,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fruit-sorbet.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fruit-sorbet"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fruitcake",
+    "nomeEn": "Fruitcake",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 203,
+    "precoVenda": 42,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 3
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fruitcake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fruitcake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fugu-sushi",
+    "nomeEn": "Fugu Sushi",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 3261,
+    "precoVenda": 1373,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "fugu",
+        "nomeEn": "Fugu",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fugu-sushi.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/fugu-sushi"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "garlic-chocolate-tart",
+    "nomeEn": "Garlic Chocolate Tart",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2458,
+    "precoVenda": 783,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/garlic-chocolate-tart.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/garlic-chocolate-tart"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "gazpacho",
+    "nomeEn": "Gazpacho",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 688,
+    "precoVenda": 548,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cucumber",
+        "nomeEn": "Cucumber",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gazpacho.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/gazpacho"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "ghostly-fish-steak",
+    "nomeEn": "Ghostly Fish Steak",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 3282,
+    "precoVenda": 3596,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "here-and-there-fish",
+        "nomeEn": "Here and There Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "asparagus",
+        "nomeEn": "Asparagus",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "bell-pepper",
+        "nomeEn": "Bell Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "oregano",
+        "nomeEn": "Oregano",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/ghostly-fish-steak.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/ghostly-fish-steak"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "gingerbread-house",
+    "nomeEn": "Gingerbread House",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1460,
+    "precoVenda": 545,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gingerbread-house.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/gingerbread-house"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "gooseberry-boba-tea",
+    "nomeEn": "Gooseberry Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1833,
+    "precoVenda": 418,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "gooseberry",
+        "nomeEn": "Gooseberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gooseberry-boba-tea.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/gooseberry-boba-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "gray-stuff",
+    "nomeEn": "Gray Stuff",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 976,
+    "precoVenda": 87,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "laticinio",
+        "nomeEn": "Any Dairy or Oil",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gray-stuff.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/gray-stuff"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "greek-pizza",
+    "nomeEn": "Greek Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1012,
+    "precoVenda": 622,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/greek-pizza.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/greek-pizza"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "green-salad",
+    "nomeEn": "Green Salad",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 180,
+    "precoVenda": 20,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/green-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/green-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "grilled-fish",
+    "nomeEn": "Grilled Fish",
+    "categoria": "prato-principal",
+    "estrelas": 1,
+    "energia": 290,
+    "precoVenda": 1,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/grilled-fish.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/grilled-fish"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "grilled-fish-entree",
+    "nomeEn": "Grilled Fish Entree",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 340,
+    "precoVenda": 11,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/grilled-fish-entree.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/grilled-fish-entree"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "grilled-vegetables",
+    "nomeEn": "Grilled Vegetables",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 83,
+    "precoVenda": 9,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/grilled-vegetables.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/grilled-vegetables"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "grilled-veggie-platter",
+    "nomeEn": "Grilled Veggie Platter",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 161,
+    "precoVenda": 33,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 3
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/grilled-veggie-platter.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/grilled-veggie-platter"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "gumbo",
+    "nomeEn": "Gumbo",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 2226,
+    "precoVenda": 1093,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "okra",
+        "nomeEn": "Okra",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "shrimp",
+        "nomeEn": "Shrimp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gumbo.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/gumbo"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "halloween-gingerbread-cookies",
+    "nomeEn": "Halloween Gingerbread Cookies",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 735,
+    "precoVenda": 1001,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "pumpkin",
+        "nomeEn": "Pumpkin",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/halloween-gingerbread-cookies.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/halloween-gingerbread-cookies"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "hard-boiled-eggs",
+    "nomeEn": "Hard-Boiled Eggs",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 578,
+    "precoVenda": 264,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/hard-boiled-eggs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/hard-boiled-eggs"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "hearty-salad",
+    "nomeEn": "Hearty Salad",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 224,
+    "precoVenda": 33,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 2
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/hearty-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/hearty-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "hors-doeuvres",
+    "nomeEn": "Hors d'Oeuvres",
+    "categoria": "prato-principal",
+    "estrelas": 1,
+    "energia": 90,
+    "precoVenda": 18,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/hors-doeuvres.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/hors-d-oeuvres"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "hot-cocoa",
+    "nomeEn": "Hot Cocoa",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1563,
+    "precoVenda": 401,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/hot-cocoa.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/hot-cocoa"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "ice-cream",
+    "nomeEn": "Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1158,
+    "precoVenda": 558,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/ice-cream.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/ice-cream"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "jam-waffles",
+    "nomeEn": "Jam Waffles",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1407,
+    "precoVenda": 691,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/jam-waffles.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/jam-waffles"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "jasmine-tea",
+    "nomeEn": "Jasmine Tea",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 170,
+    "precoVenda": 56,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "jasmine-tea-leaves",
+        "nomeEn": "Jasmine Tea Leaves",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/jasmine-tea.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/jasmine-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "joyful-meal",
+    "nomeEn": "Joyful Meal",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1938,
+    "precoVenda": 120,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "banana",
+        "nomeEn": "Banana",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/joyful-meal.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/joyful-meal"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "kappa-maki",
+    "nomeEn": "Kappa Maki",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 462,
+    "precoVenda": 335,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cucumber",
+        "nomeEn": "Cucumber",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/kappa-maki.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/kappa-maki"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "kronks-spinach-puffs",
+    "nomeEn": "Kronk's Spinach Puffs",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 750,
+    "precoVenda": 461,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "spinach",
+        "nomeEn": "Spinach",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/kronks-spinach-puffs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/kronk-s-spinach-puffs"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lancetfish-paella",
+    "nomeEn": "Lancetfish Paella",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 4550,
+    "precoVenda": 1653,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lancetfish",
+        "nomeEn": "Lancetfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "shrimp",
+        "nomeEn": "Shrimp",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/lancetfish-paella.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/lancetfish-paella"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "large-seafood-platter",
+    "nomeEn": "Large Seafood Platter",
+    "categoria": "entrada",
+    "estrelas": 5,
+    "energia": 1810,
+    "precoVenda": 56,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 4
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/large-seafood-platter.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/large-seafood-platter"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "latkes",
+    "nomeEn": "Latkes",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1280,
+    "precoVenda": 937,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/latkes.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/latkes"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "latte",
+    "nomeEn": "Latte",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 1358,
+    "precoVenda": 345,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "coffee-bean",
+        "nomeEn": "Coffee Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/latte.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/latte"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "leek-soup",
+    "nomeEn": "Leek Soup",
+    "categoria": "prato-principal",
+    "estrelas": 1,
+    "energia": 414,
+    "precoVenda": 370,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "leek",
+        "nomeEn": "Leek",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/leek-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/leek-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lemon-garlic-swordfish",
+    "nomeEn": "Lemon Garlic Swordfish",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 3713,
+    "precoVenda": 1096,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "swordfish",
+        "nomeEn": "Swordfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/lemon-garlic-swordfish.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/lemon-garlic-swordfish"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lemon-sorbet",
+    "nomeEn": "Lemon Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 1112,
+    "precoVenda": 237,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/lemon-sorbet.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/lemon-sorbet"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lioness-feast",
+    "nomeEn": "Lioness Feast",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 2368,
+    "precoVenda": 3153,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "oregano",
+        "nomeEn": "Oregano",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "here-and-there-fish",
+        "nomeEn": "Here and There Fish",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/lioness-feast.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/lioness-feast"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lobster-roll",
+    "nomeEn": "Lobster Roll",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 4928,
+    "precoVenda": 1959,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lobster",
+        "nomeEn": "Lobster",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/lobster-roll.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/lobster-roll"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "maguro-sushi",
+    "nomeEn": "Maguro Sushi",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1206,
+    "precoVenda": 338,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tuna",
+        "nomeEn": "Tuna",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/maguro-sushi.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/maguro-sushi"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "maki",
+    "nomeEn": "Maki",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 471,
+    "precoVenda": 114,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/maki.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/maki"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "margherita-pizza",
+    "nomeEn": "Margherita Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 685,
+    "precoVenda": 328,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/margherita-pizza.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/margherita-pizza"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "marvelous-jam",
+    "nomeEn": "Marvelous Jam",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 932,
+    "precoVenda": 54,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/marvelous-jam.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/marvelous-jam"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mediterranean-salad",
+    "nomeEn": "Mediterranean Salad",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 836,
+    "precoVenda": 597,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cucumber",
+        "nomeEn": "Cucumber",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mediterranean-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/mediterranean-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "meringue-pie",
+    "nomeEn": "Meringue Pie",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2014,
+    "precoVenda": 667,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/meringue-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/meringue-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mermaid-cupcake",
+    "nomeEn": "Mermaid Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1690,
+    "precoVenda": 785,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "scallop",
+        "nomeEn": "Scallop",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mermaid-cupcake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/mermaid-cupcake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "minnie-cupcake",
+    "nomeEn": "Minnie Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2040,
+    "precoVenda": 745,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/minnie-cupcake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/minnie-cupcake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "minnies-gingerbread-cookies",
+    "nomeEn": "Minnie's Gingerbread Cookies",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 379,
+    "precoVenda": 67,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/minnies-gingerbread-cookies.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/minnie-s-gingerbread-cookies"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mint-boba-tea",
+    "nomeEn": "Mint Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1032,
+    "precoVenda": 418,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mint-boba-tea.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/mint-boba-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mint-candy",
+    "nomeEn": "Mint Candy",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 391,
+    "precoVenda": 89,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mint-candy.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/mint-candy"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mint-chocolate",
+    "nomeEn": "Mint Chocolate",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1827,
+    "precoVenda": 445,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mint-chocolate.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/mint-chocolate"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mint-sorbet",
+    "nomeEn": "Mint Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 695,
+    "precoVenda": 260,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mint-sorbet.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/mint-sorbet"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mocha",
+    "nomeEn": "Mocha",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 2246,
+    "precoVenda": 425,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "coffee-bean",
+        "nomeEn": "Coffee Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mocha.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/mocha"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mushroom-pizza",
+    "nomeEn": "Mushroom Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 837,
+    "precoVenda": 351,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mushroom-pizza.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/mushroom-pizza"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mushus-congee",
+    "nomeEn": "Mushu's Congee",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1658,
+    "precoVenda": 657,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mushus-congee.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/mushu-s-congee"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "my-hero-cookie",
+    "nomeEn": "\"My Hero\" Cookie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 679,
+    "precoVenda": 294,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Any Sweet",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/my-hero-cookie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "nachos",
+    "nomeEn": "Nachos",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 842,
+    "precoVenda": 383,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/nachos.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/nachos"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "okra-soup",
+    "nomeEn": "Okra Soup",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 99,
+    "precoVenda": 136,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "okra",
+        "nomeEn": "Okra",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/okra-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/okra-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "omelet",
+    "nomeEn": "Omelet",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1751,
+    "precoVenda": 882,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/omelet.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/omelet"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "onion-puffs",
+    "nomeEn": "Onion Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1392,
+    "precoVenda": 798,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/onion-puffs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/onion-puffs"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "oolong-tea",
+    "nomeEn": "Oolong Tea",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 559,
+    "precoVenda": 59,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "oolong-tea-leaves",
+        "nomeEn": "Oolong Tea Leaves",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/oolong-tea.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/oolong-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "oyster-platter",
+    "nomeEn": "Oyster Platter",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 1155,
+    "precoVenda": 107,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "oyster",
+        "nomeEn": "Oyster",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/oyster-platter.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/oyster-platter"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pan-fried-angler-fish",
+    "nomeEn": "Pan-Fried Angler Fish",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 4194,
+    "precoVenda": 2550,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "anglerfish",
+        "nomeEn": "Anglerfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "zucchini",
+        "nomeEn": "Zucchini",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pan-fried-angler-fish.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pan-fried-angler-fish"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pan-seared-bass-and-vegetables",
+    "nomeEn": "Pan-Seared Bass & Vegetables",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 394,
+    "precoVenda": 57,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "bass",
+        "nomeEn": "Bass",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pan-seared-bass-and-vegetables.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pan-seared-bass-amp-vegetables"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pan-seared-tilapia-and-vegetables",
+    "nomeEn": "Pan-Seared Tilapia & Vegetables",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 2194,
+    "precoVenda": 862,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tilapia",
+        "nomeEn": "Tilapia",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pan-seared-tilapia-and-vegetables.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pan-seared-tilapia-amp-vegetables"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pasta",
+    "nomeEn": "Pasta",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 117,
+    "precoVenda": 30,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pasta.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pasta"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pasteis-de-nata",
+    "nomeEn": "Pastéis de Nata",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1645,
+    "precoVenda": 774,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pasteis-de-nata.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/past-is-de-nata"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pastry-cream-and-fruits",
+    "nomeEn": "Pastry Cream and Fruits",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 958,
+    "precoVenda": 440,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 3
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pastry-cream-and-fruits.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pastry-cream-and-fruits"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pawpsicle",
+    "nomeEn": "Pawpsicle",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 574,
+    "precoVenda": 248,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pawpsicle.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pawpsicle"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "peanut-butter-sandwich",
+    "nomeEn": "Peanut Butter Sandwich",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 592,
+    "precoVenda": 262,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "peanut",
+        "nomeEn": "Peanut",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/peanut-butter-sandwich.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/peanut-butter-sandwich"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "peanut-butter-waffles",
+    "nomeEn": "Peanut Butter Waffles",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1938,
+    "precoVenda": 978,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "peanut",
+        "nomeEn": "Peanut",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/peanut-butter-waffles.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/peanut-butter-waffles"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "peppermint-tea",
+    "nomeEn": "Peppermint Tea",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 993,
+    "precoVenda": 107,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/peppermint-tea.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/peppermint-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pesto-with-linguine",
+    "nomeEn": "Pesto with Linguine",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1063,
+    "precoVenda": 438,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "oregano",
+        "nomeEn": "Oregano",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pesto-with-linguine.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pesto-with-linguine"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pickled-herring",
+    "nomeEn": "Pickled Herring",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1609,
+    "precoVenda": 423,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "herring",
+        "nomeEn": "Herring",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pickled-herring.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pickled-herring"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pizza",
+    "nomeEn": "Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 607,
+    "precoVenda": 284,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pizza.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pizza"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "plain-snow-cones",
+    "nomeEn": "Plain Snow Cones",
+    "categoria": "sobremesa",
+    "estrelas": 1,
+    "energia": 410,
+    "precoVenda": 180,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "gelo",
+        "nomeEn": "Any Ice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/plain-snow-cones.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/plain-snow-cones"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "poached-basil-butter-sturgeon",
+    "nomeEn": "Poached Basil-Butter Sturgeon",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 4961,
+    "precoVenda": 2284,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "white-sturgeon",
+        "nomeEn": "White Sturgeon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/poached-basil-butter-sturgeon.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/poached-basil-butter-sturgeon"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "potato-leek-soup",
+    "nomeEn": "Potato Leek Soup",
+    "categoria": "entrada",
+    "estrelas": 5,
+    "energia": 1984,
+    "precoVenda": 1415,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "leek",
+        "nomeEn": "Leek",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/potato-leek-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/potato-leek-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "potato-puffs",
+    "nomeEn": "Potato Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1333,
+    "precoVenda": 736,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/potato-puffs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/potato-puffs"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pottage",
+    "nomeEn": "Pottage",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 335,
+    "precoVenda": 208,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pottage.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pottage"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "poutine",
+    "nomeEn": "Poutine",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 845,
+    "precoVenda": 580,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/poutine.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/poutine"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "princess-aurora-raspberry-cupcake",
+    "nomeEn": "Princess Aurora Raspberry Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1990,
+    "precoVenda": 738,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/princess-aurora-raspberry-cupcake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/princess-aurora-raspberry-cupcake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pumpkin-puffs",
+    "nomeEn": "Pumpkin Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1466,
+    "precoVenda": 1489,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "pumpkin",
+        "nomeEn": "Pumpkin",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pumpkin-puffs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pumpkin-puffs"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pumpkin-soup",
+    "nomeEn": "Pumpkin Soup",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1431,
+    "precoVenda": 1428,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "pumpkin",
+        "nomeEn": "Pumpkin",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pumpkin-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pumpkin-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "puree",
+    "nomeEn": "Purée",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 230,
+    "precoVenda": 151,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/puree.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/pur-e"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "ranch-salad",
+    "nomeEn": "Ranch Salad",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 714,
+    "precoVenda": 396,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "bell-pepper",
+        "nomeEn": "Bell Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/ranch-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/ranch-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "raspberry-boba-tea",
+    "nomeEn": "Raspberry Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1248,
+    "precoVenda": 377,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/raspberry-boba-tea.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/raspberry-boba-tea"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "ratatouille",
+    "nomeEn": "Ratatouille",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1432,
+    "precoVenda": 906,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "eggplant",
+        "nomeEn": "Eggplant",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "zucchini",
+        "nomeEn": "Zucchini",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/ratatouille.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/ratatouille"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "red-fruit-sorbet",
+    "nomeEn": "Red Fruit Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2226,
+    "precoVenda": 359,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "gooseberry",
+        "nomeEn": "Gooseberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/red-fruit-sorbet.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/red-fruit-sorbet"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "red-velvet",
+    "nomeEn": "Red Velvet",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2458,
+    "precoVenda": 783,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/red-velvet.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/red-velvet"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "roasted-asparagus",
+    "nomeEn": "Roasted Asparagus",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 221,
+    "precoVenda": 313,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "asparagus",
+        "nomeEn": "Asparagus",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/roasted-asparagus.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/roasted-asparagus"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "roasted-marshmallows",
+    "nomeEn": "Roasted Marshmallows",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 3470,
+    "precoVenda": 300,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "pink-marshmallow",
+        "nomeEn": "Pink Marshmallow",
+        "qtd": 2
+      },
+      {
+        "tipo": "item",
+        "ref": "blue-marshmallow",
+        "nomeEn": "Blue Marshmallow",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/roasted-marshmallows.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/roasted-marshmallows"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "root-beer",
+    "nomeEn": "Root Beer",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 690,
+    "precoVenda": 166,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/root-beer.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/root-beer"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sake-maki",
+    "nomeEn": "Sake Maki",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1101,
+    "precoVenda": 323,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "salmon",
+        "nomeEn": "Salmon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sake-maki.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sake-maki"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sake-sushi",
+    "nomeEn": "Sake Sushi",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 1000,
+    "precoVenda": 274,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "salmon",
+        "nomeEn": "Salmon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sake-sushi.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sake-sushi"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "salad",
+    "nomeEn": "Salad",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 139,
+    "precoVenda": 9,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sauteed-mushrooms",
+    "nomeEn": "Sautéed Mushrooms",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 712,
+    "precoVenda": 286,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sauteed-mushrooms.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/saut-ed-mushrooms"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "savory-fish",
+    "nomeEn": "Savory Fish",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 985,
+    "precoVenda": 43,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/savory-fish.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/savory-fish"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "scrambled-egg",
+    "nomeEn": "Scrambled Egg",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 1070,
+    "precoVenda": 520,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/scrambled-egg.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/scrambled-egg"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seafood-appetizer",
+    "nomeEn": "Seafood Appetizer",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 242,
+    "precoVenda": 1,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-appetizer.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/seafood-appetizer"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seafood-boil",
+    "nomeEn": "Seafood Boil",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 596,
+    "precoVenda": 236,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-boil.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/seafood-boil"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seafood-pasta",
+    "nomeEn": "Seafood Pasta",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 921,
+    "precoVenda": 325,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-pasta.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/seafood-pasta"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seafood-pie",
+    "nomeEn": "Seafood Pie",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 813,
+    "precoVenda": 269,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/seafood-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seafood-platter",
+    "nomeEn": "Seafood Platter",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 458,
+    "precoVenda": 2,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-platter.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/seafood-platter"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seafood-salad",
+    "nomeEn": "Seafood Salad",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 349,
+    "precoVenda": 11,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/seafood-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seafood-soup",
+    "nomeEn": "Seafood Soup",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 340,
+    "precoVenda": 23,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/seafood-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seared-rainbow-trout",
+    "nomeEn": "Seared Rainbow Trout",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 889,
+    "precoVenda": 338,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "rainbow-trout",
+        "nomeEn": "Rainbow Trout",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seared-rainbow-trout.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/seared-rainbow-trout"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sesame-balls",
+    "nomeEn": "Sesame Balls",
+    "categoria": "entrada",
+    "estrelas": 5,
+    "energia": 722,
+    "precoVenda": 322,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "soya",
+        "nomeEn": "Soya",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sesame-balls.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sesame-balls"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "shake",
+    "nomeEn": "Shake",
+    "categoria": "sobremesa",
+    "estrelas": 1,
+    "energia": 80,
+    "precoVenda": 7,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "laticinio",
+        "nomeEn": "Any Dairy or Oil",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/shake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/shake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "simple-fried-perch",
+    "nomeEn": "Simple Fried Perch",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1317,
+    "precoVenda": 380,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "perch",
+        "nomeEn": "Perch",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/simple-fried-perch.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/simple-fried-perch"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "smoked-peanuts-and-anglerfish",
+    "nomeEn": "Smoked Peanuts and Anglerfish",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 3960,
+    "precoVenda": 2210,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "anglerfish",
+        "nomeEn": "Anglerfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "peanut",
+        "nomeEn": "Peanut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/smoked-peanuts-and-anglerfish.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/smoked-peanuts-and-anglerfish"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "smores",
+    "nomeEn": "S'mores",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1832,
+    "precoVenda": 156,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "pink-marshmallow",
+        "nomeEn": "Pink Marshmallow",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blue-marshmallow",
+        "nomeEn": "Blue Marshmallow",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/smores.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/s-mores"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "snow-whites-gooseberry-pie",
+    "nomeEn": "Snow White's Gooseberry Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1677,
+    "precoVenda": 338,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "gooseberry",
+        "nomeEn": "Gooseberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/snow-whites-gooseberry-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/snow-white-s-gooseberry-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sole-meuniere",
+    "nomeEn": "Sole Meunière",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 2337,
+    "precoVenda": 637,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sole",
+        "nomeEn": "Sole",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sole-meuniere.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sole-meuni-re"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "souffle",
+    "nomeEn": "Soufflé",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 2386,
+    "precoVenda": 1230,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/souffle.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/souffl"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sour-snow-cones",
+    "nomeEn": "Sour Snow Cones",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1257,
+    "precoVenda": 282,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sour-snow-cones.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sour-snow-cones"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "spaceship-earth-cupcake",
+    "nomeEn": "Spaceship Earth Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2440,
+    "precoVenda": 772,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/spaceship-earth-cupcake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spaceship-earth-cupcake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "spaghetti-arrabbiata",
+    "nomeEn": "Spaghetti Arrabbiata",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 373,
+    "precoVenda": 141,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/spaghetti-arrabbiata.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spaghetti-arrabbiata"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "spicy-baked-bream",
+    "nomeEn": "Spicy Baked Bream",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 2075,
+    "precoVenda": 767,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "bream",
+        "nomeEn": "Bream",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/spicy-baked-bream.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spicy-baked-bream"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "spring-chocolate",
+    "nomeEn": "Spring Chocolate",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1392,
+    "precoVenda": 254,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "spring-v-egg-etable",
+        "nomeEn": "Spring V-EGG-etable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/spring-chocolate.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spring-chocolate"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "spring-egg-bowl",
+    "nomeEn": "Spring Egg Bowl",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1942,
+    "precoVenda": 370,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg-cellent-fruit",
+        "nomeEn": "Egg-cellent Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "spring-v-egg-etable",
+        "nomeEn": "Spring V-EGG-etable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wild-spring-egg",
+        "nomeEn": "Wild Spring Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/spring-egg-bowl.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spring-egg-bowl"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "spring-mimosa-eggs",
+    "nomeEn": "Spring Mimosa Eggs",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1095,
+    "precoVenda": 336,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "spring-v-egg-etable",
+        "nomeEn": "Spring V-EGG-etable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wild-spring-egg",
+        "nomeEn": "Wild Spring Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg-cellent-fruit",
+        "nomeEn": "Egg-cellent Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "especial",
+      "notaPt": "Receita de evento: alguns ingredientes só aparecem durante o evento."
+    },
+    "plataformas": null,
+    "imagem": "receitas/spring-mimosa-eggs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/spring-mimosa-eggs"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "steamed-fugu",
+    "nomeEn": "Steamed Fugu",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 3668,
+    "precoVenda": 1400,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "fugu",
+        "nomeEn": "Fugu",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/steamed-fugu.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/steamed-fugu"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "stitch-cupcake",
+    "nomeEn": "Stitch Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2140,
+    "precoVenda": 751,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/stitch-cupcake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/stitch-cupcake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sushi",
+    "nomeEn": "Sushi",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 405,
+    "precoVenda": 80,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sushi.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sushi"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sweet-and-sour-kingfish-steak",
+    "nomeEn": "Sweet & Sour Kingfish Steak",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 2292,
+    "precoVenda": 702,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "kingfish",
+        "nomeEn": "Kingfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sweet-and-sour-kingfish-steak.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sweet-amp-sour-kingfish-steak"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sweet-herring",
+    "nomeEn": "Sweet Herring",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 723,
+    "precoVenda": 305,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "herring",
+        "nomeEn": "Herring",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sweet-herring.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sweet-herring"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sweet-slush",
+    "nomeEn": "Sweet Slush",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 510,
+    "precoVenda": 219,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Any Sweet",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sweet-slush.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sweet-slush"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sweet-udon",
+    "nomeEn": "Sweet Udon",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1427,
+    "precoVenda": 180,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Any Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Any Sweet",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sweet-udon.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/sweet-udon"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tamagoyaki",
+    "nomeEn": "Tamagoyaki",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 689,
+    "precoVenda": 310,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tamagoyaki.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/tamagoyaki"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tasty-salad",
+    "nomeEn": "Tasty Salad",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 517,
+    "precoVenda": 284,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cucumber",
+        "nomeEn": "Cucumber",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tasty-salad.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/tasty-salad"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tasty-veggies",
+    "nomeEn": "Tasty Veggies",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 127,
+    "precoVenda": 29,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tasty-veggies.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/tasty-veggies"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tea-sandwiches",
+    "nomeEn": "Tea Sandwiches",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1378,
+    "precoVenda": 91,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cherry",
+        "nomeEn": "Cherry",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Any Fish",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tea-sandwiches.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/tea-sandwiches"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tekka-maki",
+    "nomeEn": "Tekka Maki",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 984,
+    "precoVenda": 366,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tuna",
+        "nomeEn": "Tuna",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "soya",
+        "nomeEn": "Soya",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tekka-maki.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/tekka-maki"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "teriyaki-salmon",
+    "nomeEn": "Teriyaki Salmon",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1726,
+    "precoVenda": 557,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "soya",
+        "nomeEn": "Soya",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "salmon",
+        "nomeEn": "Salmon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/teriyaki-salmon.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/teriyaki-salmon"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tomato-soup",
+    "nomeEn": "Tomato Soup",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 83,
+    "precoVenda": 26,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tomato-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/tomato-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tropical-pop",
+    "nomeEn": "Tropical Pop",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1553,
+    "precoVenda": 329,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tropical-pop.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/tropical-pop"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tuna-burger",
+    "nomeEn": "Tuna Burger",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1922,
+    "precoVenda": 491,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tuna",
+        "nomeEn": "Tuna",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tuna-burger.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/tuna-burger"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "vanilla-ice-cream",
+    "nomeEn": "Vanilla Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1475,
+    "precoVenda": 673,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vanilla-ice-cream.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/vanilla-ice-cream"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "vegetable-soup",
+    "nomeEn": "Vegetable Soup",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 120,
+    "precoVenda": 20,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vegetable-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/vegetable-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "vegetarian-pizza",
+    "nomeEn": "Vegetarian Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 754,
+    "precoVenda": 350,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 2
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vegetarian-pizza.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/vegetarian-pizza"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "vegetarian-stew",
+    "nomeEn": "Vegetarian Stew",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 617,
+    "precoVenda": 475,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "carrot",
+        "nomeEn": "Carrot",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vegetarian-stew.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/vegetarian-stew"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "vegetarian-taco",
+    "nomeEn": "Vegetarian Taco",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 925,
+    "precoVenda": 423,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vegetarian-taco.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/vegetarian-taco"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "veggie-casserole",
+    "nomeEn": "Veggie Casserole",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 688,
+    "precoVenda": 316,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 2
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Any Spice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/veggie-casserole.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/veggie-casserole"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "veggie-pasta",
+    "nomeEn": "Veggie Pasta",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 158,
+    "precoVenda": 43,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/veggie-pasta.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/veggie-pasta"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "veggie-pie",
+    "nomeEn": "Veggie Pie",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 634,
+    "precoVenda": 279,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/veggie-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/veggie-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "veggie-skewers",
+    "nomeEn": "Veggie Skewers",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 767,
+    "precoVenda": 427,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "zucchini",
+        "nomeEn": "Zucchini",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "bell-pepper",
+        "nomeEn": "Bell Pepper",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/veggie-skewers.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/veggie-skewers"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "waffles",
+    "nomeEn": "Waffles",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1455,
+    "precoVenda": 706,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Any Sweet",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/waffles.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/waffles"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "walleye-en-papillote",
+    "nomeEn": "Walleye en Papillote",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 3689,
+    "precoVenda": 1812,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "walleye",
+        "nomeEn": "Walleye",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "oregano",
+        "nomeEn": "Oregano",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Any Vegetable",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/walleye-en-papillote.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/walleye-en-papillote"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "wedding-cake",
+    "nomeEn": "Wedding Cake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1680,
+    "precoVenda": 769,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wedding-cake.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/wedding-cake"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "wheat-porridge",
+    "nomeEn": "Wheat Porridge",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 668,
+    "precoVenda": 301,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wheat-porridge.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/wheat-porridge"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "wheat-porridge-with-fruit",
+    "nomeEn": "Wheat Porridge with Fruit",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 742,
+    "precoVenda": 336,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Any Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wheat-porridge-with-fruit.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/wheat-porridge-with-fruit"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "whimsical-pie",
+    "nomeEn": "Whimsical Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1497,
+    "precoVenda": 324,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/whimsical-pie.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/whimsical-pie"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "wonderland-cookies",
+    "nomeEn": "Wonderland Cookies",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 970,
+    "precoVenda": 391,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wonderland-cookies.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/wonderland-cookies"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "wonton-soup",
+    "nomeEn": "Wonton Soup",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 2415,
+    "precoVenda": 1038,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "shrimp",
+        "nomeEn": "Shrimp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wonton-soup.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/wonton-soup"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "yule-log",
+    "nomeEn": "Yule Log",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2147,
+    "precoVenda": 198,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cherry",
+        "nomeEn": "Cherry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/yule-log.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/yule-log"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "zucchini-puffs",
+    "nomeEn": "Zucchini Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1216,
+    "precoVenda": 632,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "zucchini",
+        "nomeEn": "Zucchini",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/zucchini-puffs.webp",
+    "fonte": {
+      "nome": "DDV Tracker",
+      "url": "https://ddvtracker.com/recipes/zucchini-puffs"
+    },
+    "verificadoEm": "2026-12-05"
+  }
+]
