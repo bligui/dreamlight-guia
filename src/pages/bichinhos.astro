@@ -18,6 +18,12 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
       <span>Os horários seguem o relógio do jogo, que acompanha a hora real do seu aparelho (PC, Mac, Xbox, PlayStation ou Switch).</span>
     </div>
 
+    {bichinhos.length === 0 && (
+      <div class="bloco" style="text-align:center;color:var(--ink-2)">
+        <span class="selo selo--ouro">Em breve</span>
+        <p style="margin-top:10px">A lista de bichinhos com horários e comida favorita entra na próxima atualização do guia.</p>
+      </div>
+    )}
     {bichinhos.map((b) => {
       const fav = b.comidaFavorita && (itemPorId[b.comidaFavorita.ref] || null);
       const tom = biomaPorId[b.biomas[0]]?.cor;
