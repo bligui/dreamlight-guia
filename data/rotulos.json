@@ -1,22 +1,70 @@
 {
   "_sobre": "Rótulos da interface (categorias, origens etc.). Pode editar à vontade: o robô diário nunca altera este arquivo. 'oficial': false = tradução não oficial.",
   "categorias": {
-    "peixe": { "pt": "Peixe", "oficial": false },
-    "fruto-do-mar": { "pt": "Fruto do mar", "oficial": false },
-    "fruta": { "pt": "Fruta", "oficial": false },
-    "vegetal": { "pt": "Vegetal", "oficial": false },
-    "especiaria": { "pt": "Especiaria", "oficial": false },
-    "grao": { "pt": "Grão", "oficial": false },
-    "laticinio": { "pt": "Laticínio e óleo", "oficial": false },
-    "adocante": { "pt": "Adoçante", "oficial": false },
-    "carne": { "pt": "Carne", "oficial": false },
-    "gelo": { "pt": "Gelo", "oficial": false },
-    "noz": { "pt": "Noz", "oficial": false },
-    "flor": { "pt": "Flor", "oficial": false },
-    "gema": { "pt": "Gema", "oficial": false },
-    "mineral": { "pt": "Mineral", "oficial": false },
-    "material": { "pt": "Material de criação", "oficial": false },
-    "forrageavel": { "pt": "Forrageável", "oficial": false }
+    "peixe": {
+      "pt": "Peixe",
+      "oficial": false
+    },
+    "fruto-do-mar": {
+      "pt": "Fruto do mar",
+      "oficial": false
+    },
+    "fruta": {
+      "pt": "Fruta",
+      "oficial": false
+    },
+    "vegetal": {
+      "pt": "Vegetal",
+      "oficial": false
+    },
+    "especiaria": {
+      "pt": "Especiaria",
+      "oficial": false
+    },
+    "grao": {
+      "pt": "Grão",
+      "oficial": false
+    },
+    "laticinio": {
+      "pt": "Laticínio e óleo",
+      "oficial": false
+    },
+    "adocante": {
+      "pt": "Adoçante",
+      "oficial": false
+    },
+    "carne": {
+      "pt": "Carne",
+      "oficial": false
+    },
+    "gelo": {
+      "pt": "Gelo",
+      "oficial": false
+    },
+    "noz": {
+      "pt": "Noz",
+      "oficial": false
+    },
+    "flor": {
+      "pt": "Flor",
+      "oficial": false
+    },
+    "gema": {
+      "pt": "Gema",
+      "oficial": false
+    },
+    "mineral": {
+      "pt": "Mineral",
+      "oficial": false
+    },
+    "material": {
+      "pt": "Material de criação",
+      "oficial": false
+    },
+    "forrageavel": {
+      "pt": "Forrageável",
+      "oficial": false
+    }
   },
   "origens": {
     "pesca": "Pesca",
@@ -27,7 +75,9 @@
     "barraca-pateta": "Barraca do Pateta",
     "caravana-pateta": "Caravana do Pateta",
     "chez-remy": "Chez Remy",
-    "barraca-gemas-aladdin": "Barraca de gemas do Aladdin"
+    "barraca-gemas-aladdin": "Barraca de gemas do Aladdin",
+    "barraca-cha-mulan": "Barraca de chá da Mulan",
+    "barraca-kristoff": "Barraca do Kristoff"
   },
   "lagos": {
     "branco": "Branco",
@@ -35,12 +85,22 @@
     "verde": "Verde",
     "dourado": "Dourado",
     "roxo": "Roxo",
-    "arco-iris": "Arco-íris"
+    "arco-iris": "Arco-íris",
+    "sem-circulo": "Sem círculo (água aberta)"
   },
   "categoriasReceita": {
-    "entrada": { "pt": "Entrada", "oficial": false },
-    "prato-principal": { "pt": "Prato principal", "oficial": false },
-    "sobremesa": { "pt": "Sobremesa", "oficial": false }
+    "entrada": {
+      "pt": "Entrada",
+      "oficial": false
+    },
+    "prato-principal": {
+      "pt": "Prato principal",
+      "oficial": false
+    },
+    "sobremesa": {
+      "pt": "Sobremesa",
+      "oficial": false
+    }
   },
   "etapasBarraca": {
     "Initial Repair": "Reparo inicial",

@@ -18,13 +18,15 @@ function checar(nome, esquema, dado) {
 const lerOpc = (a) => (fs.existsSync(a) ? ler(a) : []);
 const juntar = (a, b) => [...new Map([...a, ...b].map((r) => [r.id, r])).values()];
 const itensDdvt = lerOpc('data/ddvt/itens.json');
+const itensDvt = lerOpc('data/dvt/itens.json');
+checar('dvt/itens.json', z.array(E.item), itensDvt);
 const receitasDdvt = lerOpc('data/ddvt/receitas.json');
 const genericosDdvt = lerOpc('data/ddvt/genericos.json');
 checar('ddvt/itens.json', z.array(E.item), itensDdvt);
 checar('ddvt/receitas.json', z.array(E.receita), receitasDdvt);
 checar('ddvt/genericos.json', z.array(E.generico), genericosDdvt);
 // O site usa a junção das fontes (wiki vence o DDV Tracker no mesmo id)
-const itens = juntar(itensDdvt, ler('data/wiki/itens.json'));
+const itens = juntar(juntar(itensDdvt, itensDvt), ler('data/wiki/itens.json'));
 const receitas = juntar(receitasDdvt, ler('data/wiki/receitas.json'));
 const genericos = juntar(genericosDdvt, ler('data/wiki/genericos.json'));
 const glossario = ler('data/glossario.json');

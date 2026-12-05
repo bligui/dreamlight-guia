@@ -54,7 +54,7 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
                 <tbody>
                   {b.variantes.map((v) => (
                     <tr>
-                      <td><span class="celula-item">{v.imagem && <img src={urlImagem(v.imagem)} alt="" width="36" height="36" loading="lazy" />}{v.nome.pt}</span></td>
+                      <td><span class="celula-item">{v.imagem && <img src={urlImagem(v.imagem)} alt="" width="36" height="36" loading="lazy" />}{v.nome.pt}{v.nota && <span class="marca-divergencia" title={v.nota}> *</span>}</span></td>
                       {!b.comidaFavorita && <td>{v.comidaFavorita?.pt || '—'}</td>}
                       {DIAS.map(([k]) => <td class:list={{ off: !v.agenda[k] }}>{v.agenda[k] || '—'}</td>)}
                     </tr>
@@ -62,6 +62,11 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
                 </tbody>
               </table>
             </div>
+          )}
+          {b.variantes.some((v) => v.nota) && (
+            <ul class="divergencias">
+              {b.variantes.filter((v) => v.nota).map((v) => <li><strong>{v.nome.pt}:</strong> as fontes divergem. A tabela segue o DDV Tracker; {v.nota.replace(/^Outra fonte indica/, 'o Dreamlight Valley Tracker (GitHub) indica')}. Se você confirmar no jogo, use “Reportar erro”.</li>)}
+            </ul>
           )}
           <div style="display:flex;justify-content:space-between;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center">
             <span style="font-size:.85rem;color:var(--ink-3)">Fonte: <a href={b.fonte.url} target="_blank" rel="noopener">{b.fonte.nome}</a></span>
@@ -82,4 +87,6 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
   .favorita small { display: block; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); }
   .agenda td { font-size: .82rem; white-space: nowrap; }
   .agenda td.off { color: var(--ink-3); }
+  .marca-divergencia { color: var(--warn); font-weight: 800; cursor: help; }
+  .divergencias { margin: 10px 0 0; padding-left: 18px; font-size: .85rem; color: var(--ink-2); }
 </style>

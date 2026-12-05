@@ -1,4 +1,112 @@
 ﻿---
-import EmBreve from '../components/EmBreve.astro';
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import SeloTraducao from '../components/SeloTraducao.astro';
+import SeloVerificado from '../components/SeloVerificado.astro';
+import BotaoReportar from '../components/BotaoReportar.astro';
+import { personagens } from '../lib/dados.js';
+
+// Títulos dos filmes no Brasil
+const FILMES = {
+  'The Sword in the Stone': 'A Espada era a Lei', 'Mickey & Friends': 'Mickey e seus amigos', 'Moana': 'Moana', 'WALL·E': 'WALL·E',
+  'Ratatouille': 'Ratatouille', 'Frozen': 'Frozen', 'Tangled': 'Enrolados', 'Encanto': 'Encanto', 'Wreck-It Ralph': 'Detona Ralph',
+  'The Little Mermaid': 'A Pequena Sereia', 'Toy Story': 'Toy Story', 'Hercules': 'Hércules', 'Inside Out': 'Divertida Mente',
+  'Lilo & Stitch': 'Lilo & Stitch', 'The Lion King': 'O Rei Leão', 'Beauty and the Beast': 'A Bela e a Fera', 'Monsters, Inc.': 'Monstros S.A.',
+  'Mulan': 'Mulan', 'Aladdin': 'Aladdin', 'Alice in Wonderland': 'Alice no País das Maravilhas', 'Peter Pan': 'Peter Pan',
+  'The Nightmare Before Christmas': 'O Estranho Mundo de Jack', 'Cinderella': 'Cinderela', 'The Princess and the Frog': 'A Princesa e o Sapo',
+  'Pocahontas': 'Pocahontas', 'Lady and the Tramp': 'A Dama e o Vagabundo', 'Dreamlight Valley': 'Disney Dreamlight Valley',
+};
+const filme = (en) => FILMES[en] || en;
+const inicial = (n) => n.replace(/^(O|A|Os|As|Pato|Tio|Príncipe|Mamãe|Fada)\s+/, '').charAt(0);
 ---
-<EmBreve titulo="Personagens" icone="coracao" texto="Moradores do Vale com presentes favoritos, melhor papel (pesca, mineração, jardinagem...) e missões de amizade com os itens que cada personagem pede. Esta página entra na próxima etapa." />
+<Base titulo="Personagens" descricao="Moradores do jogo base de Disney Dreamlight Valley e as missões de amizade de cada um.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Personagens</h1>
+      <p>Os {personagens.length} moradores do jogo base e das atualizações gratuitas, com as missões de amizade de cada um, na ordem em que aparecem.</p>
+    </header>
+    <div class="aviso aviso--info" style="margin-bottom:22px"><Icone nome="info" />
+      <span>Os presentes favoritos mudam todo dia no jogo, por isso não aparecem aqui. Qualquer morador pode assumir qualquer papel (pesca, mineração, jardinagem…).</span>
+    </div>
+
+    <div class="busca-local">
+      <Icone nome="busca" />
+      <input type="search" id="filtro-personagem" placeholder="Buscar personagem ou filme…" aria-label="Buscar personagem ou filme" autocomplete="off" />
+    </div>
+
+    <div class="grade-personagens" id="lista-personagens">
+      {personagens.map((p) => (
+        <details class="bloco personagem" id={p.id} data-busca={`${p.nome.pt} ${p.nomeEn} ${filme(p.filmeEn)} ${p.filmeEn}`.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')}>
+          <summary>
+            <span class="personagem__avatar" aria-hidden="true">{inicial(p.nome.pt)}</span>
+            <span class="personagem__nome">
+              <strong>{p.nome.pt}</strong>
+              <small>{filme(p.filmeEn)} · {p.missoes.length} {p.missoes.length === 1 ? 'missão' : 'missões'}</small>
+            </span>
+            <Icone nome="seta" class="personagem__seta" />
+          </summary>
+          <div class="personagem__corpo">
+            <div class="detalhe__selos" style="margin-bottom:10px">
+              <SeloTraducao nome={p.nome} />
+              <SeloVerificado data={p.verificadoEm} fonte={p.fonte} />
+            </div>
+            {p.nome.en !== p.nome.pt && <p class="nome-en">Em inglês: {p.nome.en}</p>}
+            <h3>Missões de amizade</h3>
+            <ol class="missoes">
+              {p.missoes.map((m) => <li><span>{m.nome.pt}</span>{!m.nome.oficial && m.nome.pt !== m.nome.en && <small class="nome-en"> ({m.nome.en})</small>}</li>)}
+            </ol>
+            {p.itensMissao.length > 0 && (
+              <>
+                <h3>Itens que as missões pedem</h3>
+                <ul class="missoes">
+                  {p.itensMissao.map((i) => <li><strong>{i.nome.pt}</strong>: {i.ingredientes.map((x) => x.pt).join(', ')}</li>)}
+                </ul>
+              </>
+            )}
+            <div style="display:flex;justify-content:space-between;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center">
+              <span style="font-size:.85rem;color:var(--ink-3)">Fonte: <a href={p.fonte.url} target="_blank" rel="noopener">{p.fonte.nome}</a>{p.fonte.licenca && ` (${p.fonte.licenca})`}</span>
+              <BotaoReportar tipo="personagem" id={p.id} nome={p.nome.pt} />
+            </div>
+          </div>
+        </details>
+      ))}
+    </div>
+    <p id="sem-personagem" class="bloco" hidden style="text-align:center;color:var(--ink-2)">Nenhum personagem encontrado.</p>
+  </div>
+</Base>
+
+<script>
+  const campo = document.getElementById('filtro-personagem') as HTMLInputElement | null;
+  const itens = [...document.querySelectorAll<HTMLElement>('#lista-personagens .personagem')];
+  const vazio = document.getElementById('sem-personagem');
+  const norm = (t: string) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  campo?.addEventListener('input', () => {
+    const q = norm(campo.value.trim());
+    let n = 0;
+    for (const el of itens) { const ok = !q || (el.dataset.busca || '').includes(q); el.hidden = !ok; if (ok) n++; }
+    if (vazio) vazio.hidden = n > 0;
+  });
+  if (location.hash) document.querySelector<HTMLDetailsElement>(location.hash)?.setAttribute('open', '');
+</script>
+
+<style>
+  .busca-local { position: relative; max-width: 420px; margin-bottom: 18px; }
+  .busca-local svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; color: var(--ink-3); }
+  .busca-local input { width: 100%; height: 46px; padding: 0 14px 0 42px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; }
+  .busca-local input:focus { outline: 3px solid var(--accent-soft); border-color: var(--accent); }
+  .grade-personagens { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; align-items: start; }
+  .personagem { padding: 0; overflow: hidden; }
+  .personagem summary { display: flex; align-items: center; gap: 14px; padding: 14px 16px; cursor: pointer; list-style: none; }
+  .personagem summary::-webkit-details-marker { display: none; }
+  .personagem__avatar { width: 48px; height: 48px; flex-shrink: 0; display: grid; place-items: center; border-radius: 16px;
+    font-family: var(--font-display); font-size: 1.4rem; font-weight: 650; color: #fff;
+    background: linear-gradient(135deg, var(--p-indigo), var(--p-twilight) 60%, var(--p-lavender)); }
+  .personagem__nome { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
+  .personagem__nome small { color: var(--ink-3); font-size: .85rem; }
+  .personagem__seta { width: 18px; height: 18px; color: var(--ink-3); transition: transform .2s; }
+  .personagem[open] .personagem__seta { transform: rotate(90deg); }
+  .personagem__corpo { padding: 0 16px 16px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .personagem__corpo h3 { font-size: 1rem; margin: 14px 0 8px; }
+  .missoes { margin: 0; padding-left: 22px; display: grid; gap: 4px; font-size: .95rem; }
+  .missoes small { color: var(--ink-3); }
+</style>

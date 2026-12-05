@@ -41,6 +41,8 @@ export const item = z.object({
   aConferir: z.array(z.enum(['energia', 'precoVenda', 'precoCompra'])).optional(),
   /** Só sabemos o nome (aparece em receitas); o resto da ficha ainda falta. */
   incompleto: z.boolean().optional(),
+  /** Números como vieram da fonte, antes de juntar com outras (usado pelo relatório de conferência). */
+  valoresDaFonte: z.record(z.string(), z.number().nullable()).optional(),
   fonte,
   verificadoEm: data,
   removidoDaFonte: data.optional(),

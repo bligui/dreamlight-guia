@@ -1,0 +1,917 @@
+{
+  "Chrysanthemum Tea": {
+    "estrelas": 2,
+    "precoVenda": 69,
+    "energia": 687
+  },
+  "Coffee": {
+    "estrelas": 1,
+    "precoVenda": 43,
+    "energia": 730
+  },
+  "Crab Rangoon": {
+    "estrelas": 3,
+    "precoVenda": 420,
+    "energia": 690
+  },
+  "Crackers": {
+    "estrelas": 1,
+    "precoVenda": 2,
+    "energia": 80
+  },
+  "Creamy Soup": {
+    "estrelas": 4,
+    "precoVenda": 576,
+    "energia": 1138
+  },
+  "Crudités": {
+    "estrelas": 1,
+    "precoVenda": 26,
+    "energia": 83
+  },
+  "Eggplant Puffs": {
+    "estrelas": 3,
+    "precoVenda": 991,
+    "energia": 1941
+  },
+  "French Fries": {
+    "estrelas": 2,
+    "precoVenda": 304,
+    "energia": 342
+  },
+  "Gazpacho": {
+    "estrelas": 4,
+    "precoVenda": 556,
+    "energia": 821
+  },
+  "Green Salad": {
+    "estrelas": 2,
+    "precoVenda": 20,
+    "energia": 180
+  },
+  "Grilled Vegetables": {
+    "estrelas": 1,
+    "precoVenda": 9,
+    "energia": 83
+  },
+  "Grilled Veggie Platter": {
+    "estrelas": 3,
+    "precoVenda": 33,
+    "energia": 161
+  },
+  "Hard-Boiled Eggs": {
+    "estrelas": 1,
+    "precoVenda": 264,
+    "energia": 578
+  },
+  "Large Seafood Platter": {
+    "estrelas": 5,
+    "precoVenda": 340,
+    "energia": 1810
+  },
+  "Latte": {
+    "estrelas": 2,
+    "precoVenda": 345,
+    "energia": 1358
+  },
+  "Sweet Herring": {
+    "estrelas": 2,
+    "precoVenda": 305,
+    "energia": 723
+  },
+  "Mocha": {
+    "estrelas": 3,
+    "precoVenda": 425,
+    "energia": 2246
+  },
+  "Okra Soup": {
+    "estrelas": 1,
+    "precoVenda": 136,
+    "energia": 99
+  },
+  "Onion Puffs": {
+    "estrelas": 3,
+    "precoVenda": 798,
+    "energia": 1392
+  },
+  "Oyster Platter": {
+    "estrelas": 2,
+    "precoVenda": 367,
+    "energia": 1155
+  },
+  "Pickled Herring": {
+    "estrelas": 4,
+    "precoVenda": 431,
+    "energia": 1742
+  },
+  "Potato Leek Soup": {
+    "estrelas": 5,
+    "precoVenda": 1400,
+    "energia": 1984
+  },
+  "Potato Puffs": {
+    "estrelas": 3,
+    "precoVenda": 736,
+    "energia": 1333
+  },
+  "Pottage": {
+    "estrelas": 3,
+    "precoVenda": 215,
+    "energia": 461
+  },
+  "Pumpkin Puffs": {
+    "estrelas": 3,
+    "precoVenda": 1400,
+    "energia": 1466
+  },
+  "Pumpkin Soup": {
+    "estrelas": 4,
+    "precoVenda": 1500,
+    "energia": 1431
+  },
+  "Purée": {
+    "estrelas": 1,
+    "precoVenda": 151,
+    "energia": 230
+  },
+  "Roasted Asparagus": {
+    "estrelas": 2,
+    "precoVenda": 313,
+    "energia": 221
+  },
+  "Salad": {
+    "estrelas": 1,
+    "precoVenda": 9,
+    "energia": 139
+  },
+  "Sautéed Mushrooms": {
+    "estrelas": 2,
+    "precoVenda": 286,
+    "energia": 712
+  },
+  "Seafood Appetizer": {
+    "estrelas": 1,
+    "precoVenda": 54,
+    "energia": 242
+  },
+  "Seafood Platter": {
+    "estrelas": 2,
+    "precoVenda": 116,
+    "energia": 458
+  },
+  "Soufflé": {
+    "estrelas": 4,
+    "precoVenda": 1200,
+    "energia": 2386
+  },
+  "Tomato Soup": {
+    "estrelas": 1,
+    "precoVenda": 26,
+    "energia": 83
+  },
+  "Vegetable Soup": {
+    "estrelas": 2,
+    "precoVenda": 20,
+    "energia": 120
+  },
+  "Zucchini Puffs": {
+    "estrelas": 3,
+    "precoVenda": 632,
+    "energia": 1216
+  },
+  "Cheesy Crispy Baked Cod": {
+    "estrelas": 3,
+    "precoVenda": 303,
+    "energia": 840
+  },
+  "Chowder": {
+    "estrelas": 4,
+    "precoVenda": 613,
+    "energia": 1186
+  },
+  "Creamy Garlic Scallops": {
+    "estrelas": 4,
+    "precoVenda": 499,
+    "energia": 1844
+  },
+  "Crispy Baked Cod": {
+    "estrelas": 2,
+    "precoVenda": 47,
+    "energia": 337
+  },
+  "Fish Creole": {
+    "estrelas": 5,
+    "precoVenda": 280,
+    "energia": 822
+  },
+  "Fish n Chips": {
+    "estrelas": 4,
+    "precoVenda": 392,
+    "energia": 697
+  },
+  "Fugu Sushi": {
+    "estrelas": 3,
+    "precoVenda": 1300,
+    "energia": 3261
+  },
+  "Greek Pizza": {
+    "estrelas": 5,
+    "precoVenda": 630,
+    "energia": 1152
+  },
+  "Grilled Fish": {
+    "estrelas": 1,
+    "precoVenda": 30,
+    "energia": 290
+  },
+  "Grilled Fish Entrée": {
+    "estrelas": 2,
+    "precoVenda": 42,
+    "energia": 340
+  },
+  "Gumbo": {
+    "estrelas": 5,
+    "precoVenda": 1000,
+    "energia": 2226
+  },
+  "Hors d'Oeuvres": {
+    "estrelas": 1,
+    "precoVenda": 24,
+    "energia": 202
+  },
+  "Kappa Maki": {
+    "estrelas": 3,
+    "precoVenda": 335,
+    "energia": 462
+  },
+  "Kronk's Spinach Puffs": {
+    "estrelas": 3,
+    "precoVenda": 461,
+    "energia": 750
+  },
+  "Lancetfish Paella": {
+    "estrelas": 5,
+    "precoVenda": 1700,
+    "energia": 4550
+  },
+  "Leek Soup": {
+    "estrelas": 1,
+    "precoVenda": 370,
+    "energia": 414
+  },
+  "Lemon Garlic Swordfish": {
+    "estrelas": 3,
+    "precoVenda": 1100,
+    "energia": 3713
+  },
+  "Lobster Roll": {
+    "estrelas": 5,
+    "precoVenda": 1900,
+    "energia": 4928
+  },
+  "Maguro Sushi": {
+    "estrelas": 4,
+    "precoVenda": 413,
+    "energia": 1206
+  },
+  "Maki": {
+    "estrelas": 3,
+    "precoVenda": 148,
+    "energia": 471
+  },
+  "Margherita Pizza": {
+    "estrelas": 4,
+    "precoVenda": 336,
+    "energia": 818
+  },
+  "Mediterranean Salad": {
+    "estrelas": 5,
+    "precoVenda": 605,
+    "energia": 976
+  },
+  "Mushroom Pizza": {
+    "estrelas": 4,
+    "precoVenda": 351,
+    "energia": 837
+  },
+  "Mushu's Congee": {
+    "estrelas": 5,
+    "precoVenda": 753,
+    "energia": 1658
+  },
+  "Omelet": {
+    "estrelas": 3,
+    "precoVenda": 882,
+    "energia": 1751
+  },
+  "Pan-Fried Anglerfish": {
+    "estrelas": 4,
+    "precoVenda": 2500,
+    "energia": 4194
+  },
+  "Pan-Fried Bass & Vegetables": {
+    "estrelas": 3,
+    "precoVenda": 57,
+    "energia": 394
+  },
+  "Pan-Fried Tilapia & Vegetables": {
+    "estrelas": 3,
+    "precoVenda": 862,
+    "energia": 2194
+  },
+  "Pasta": {
+    "estrelas": 2,
+    "precoVenda": 30,
+    "energia": 117
+  },
+  "Peanut Butter Sandwich": {
+    "estrelas": 2,
+    "precoVenda": 262,
+    "energia": 592
+  },
+  "Pizza": {
+    "estrelas": 3,
+    "precoVenda": 284,
+    "energia": 607
+  },
+  "Poached Basil Butter Sturgeon": {
+    "estrelas": 4,
+    "precoVenda": 2200,
+    "energia": 4961
+  },
+  "Porridge": {
+    "estrelas": 2,
+    "precoVenda": 301,
+    "energia": 668
+  },
+  "Porridge with Fruits": {
+    "estrelas": 3,
+    "precoVenda": 353,
+    "energia": 1155
+  },
+  "Ranch Salad": {
+    "estrelas": 5,
+    "precoVenda": 396,
+    "energia": 714
+  },
+  "Ratatouille": {
+    "estrelas": 5,
+    "precoVenda": 914,
+    "energia": 1572
+  },
+  "Sake Maki": {
+    "estrelas": 3,
+    "precoVenda": 323,
+    "energia": 1101
+  },
+  "Sake Sushi": {
+    "estrelas": 2,
+    "precoVenda": 274,
+    "energia": 1000
+  },
+  "Savory Fish": {
+    "estrelas": 2,
+    "precoVenda": 74,
+    "energia": 985
+  },
+  "Scrambled Egg": {
+    "estrelas": 2,
+    "precoVenda": 520,
+    "energia": 1070
+  },
+  "Seafood Pasta": {
+    "estrelas": 3,
+    "precoVenda": 387,
+    "energia": 921
+  },
+  "Seafood Pie": {
+    "estrelas": 3,
+    "precoVenda": 331,
+    "energia": 813
+  },
+  "Seafood Salad": {
+    "estrelas": 2,
+    "precoVenda": 68,
+    "energia": 349
+  },
+  "Seafood Soup": {
+    "estrelas": 3,
+    "precoVenda": 85,
+    "energia": 340
+  },
+  "Seared Rainbow Trout": {
+    "estrelas": 3,
+    "precoVenda": 338,
+    "energia": 889
+  },
+  "Simple Fried Perch": {
+    "estrelas": 3,
+    "precoVenda": 380,
+    "energia": 1317
+  },
+  "Smoked Peanuts & Anglerfish": {
+    "estrelas": 2,
+    "precoVenda": 2200,
+    "energia": 3960
+  },
+  "Sole Meunière": {
+    "estrelas": 4,
+    "precoVenda": 637,
+    "energia": 2337
+  },
+  "Spaghetti Arrabbiata": {
+    "estrelas": 3,
+    "precoVenda": 141,
+    "energia": 373
+  },
+  "Spicy Baked Bream": {
+    "estrelas": 3,
+    "precoVenda": 1200,
+    "energia": 2075
+  },
+  "Steamed Fugu": {
+    "estrelas": 3,
+    "precoVenda": 1400,
+    "energia": 3668
+  },
+  "Sushi": {
+    "estrelas": 2,
+    "precoVenda": 111,
+    "energia": 405
+  },
+  "Sweet & Sour Kingfish Steak": {
+    "estrelas": 3,
+    "precoVenda": 702,
+    "energia": 2992
+  },
+  "Tamagoyaki": {
+    "estrelas": 2,
+    "precoVenda": 310,
+    "energia": 689
+  },
+  "Tasty Salad": {
+    "estrelas": 4,
+    "precoVenda": 292,
+    "energia": 650
+  },
+  "Tasty Soup": {
+    "estrelas": 3,
+    "precoVenda": 420,
+    "energia": 690
+  },
+  "Tasty Veggies": {
+    "estrelas": 2,
+    "precoVenda": 36,
+    "energia": 246
+  },
+  "Tekka Maki": {
+    "estrelas": 4,
+    "precoVenda": 366,
+    "energia": 984
+  },
+  "Teriyaki Salmon": {
+    "estrelas": 5,
+    "precoVenda": 637,
+    "energia": 1726
+  },
+  "Tuna Burger": {
+    "estrelas": 5,
+    "precoVenda": 491,
+    "energia": 1922
+  },
+  "Vegetarian Pizza": {
+    "estrelas": 5,
+    "precoVenda": 350,
+    "energia": 754
+  },
+  "Vegetarian Stew": {
+    "estrelas": 3,
+    "precoVenda": 475,
+    "energia": 617
+  },
+  "Vegetarian Taco": {
+    "estrelas": 4,
+    "precoVenda": 423,
+    "energia": 925
+  },
+  "Veggie Casserole": {
+    "estrelas": 4,
+    "precoVenda": 324,
+    "energia": 821
+  },
+  "Veggie Pasta": {
+    "estrelas": 3,
+    "precoVenda": 43,
+    "energia": 158
+  },
+  "Veggie Pie": {
+    "estrelas": 3,
+    "precoVenda": 279,
+    "energia": 634
+  },
+  "Veggie Skewers": {
+    "estrelas": 4,
+    "precoVenda": 427,
+    "energia": 767
+  },
+  "Walleye en Papillote": {
+    "estrelas": 4,
+    "precoVenda": 1700,
+    "energia": 3689
+  },
+  "Banana Pie": {
+    "estrelas": 3,
+    "precoVenda": 308,
+    "energia": 1227
+  },
+  "Banana Split": {
+    "estrelas": 5,
+    "precoVenda": 714,
+    "energia": 2074
+  },
+  "Beignets": {
+    "estrelas": 4,
+    "precoVenda": 524,
+    "energia": 912
+  },
+  "Berry Salad": {
+    "estrelas": 3,
+    "precoVenda": 139,
+    "energia": 2210
+  },
+  "Birthday Cake": {
+    "estrelas": 5,
+    "precoVenda": 749,
+    "energia": 2310
+  },
+  "Biscuits": {
+    "estrelas": 3,
+    "precoVenda": 294,
+    "energia": 679
+  },
+  "Blueberry Pie": {
+    "estrelas": 3,
+    "precoVenda": 308,
+    "energia": 1227
+  },
+  "Boba Tea": {
+    "estrelas": 2,
+    "precoVenda": 323,
+    "energia": 714
+  },
+  "Candy": {
+    "estrelas": 1,
+    "precoVenda": 22,
+    "energia": 123
+  },
+  "Caramel Apples": {
+    "estrelas": 2,
+    "precoVenda": 56,
+    "energia": 638
+  },
+  "Carrot Cake": {
+    "estrelas": 4,
+    "precoVenda": 427,
+    "energia": 908
+  },
+  "Cheesecake": {
+    "estrelas": 4,
+    "precoVenda": 332,
+    "energia": 1161
+  },
+  "Cherry Pie": {
+    "estrelas": 3,
+    "precoVenda": 326,
+    "energia": 1497
+  },
+  "Chocolate Chip Cookies": {
+    "estrelas": 4,
+    "precoVenda": 373,
+    "energia": 1569
+  },
+  "Chocolate Ice Cream": {
+    "estrelas": 4,
+    "precoVenda": 655,
+    "energia": 2074
+  },
+  "Chocolate Waffles": {
+    "estrelas": 4,
+    "precoVenda": 735,
+    "energia": 2223
+  },
+  "Coconut Boba Tea": {
+    "estrelas": 3,
+    "precoVenda": 406,
+    "energia": 1653
+  },
+  "Coconut Cake": {
+    "estrelas": 4,
+    "precoVenda": 424,
+    "energia": 1750
+  },
+  "Coconut Ice Cream": {
+    "estrelas": 4,
+    "precoVenda": 661,
+    "energia": 2169
+  },
+  "Crème Brûlée": {
+    "estrelas": 4,
+    "precoVenda": 690,
+    "energia": 420
+  },
+  "Crêpe": {
+    "estrelas": 4,
+    "precoVenda": 768,
+    "energia": 1624
+  },
+  "Fruit Salad": {
+    "estrelas": 1,
+    "precoVenda": 25,
+    "energia": 450
+  },
+  "Fruit Sorbet": {
+    "estrelas": 2,
+    "precoVenda": 222,
+    "energia": 857
+  },
+  "Fruitcake": {
+    "estrelas": 4,
+    "precoVenda": 96,
+    "energia": 1511
+  },
+  "Gingerbread House": {
+    "estrelas": 5,
+    "precoVenda": 641,
+    "energia": 1460
+  },
+  "Gooseberry Boba Tea": {
+    "estrelas": 3,
+    "precoVenda": 418,
+    "energia": 1833
+  },
+  "Grey Stuff": {
+    "estrelas": 3,
+    "precoVenda": 175,
+    "energia": 1046
+  },
+  "Hot Cocoa": {
+    "estrelas": 3,
+    "precoVenda": 401,
+    "energia": 1563
+  },
+  "Ice Cream": {
+    "estrelas": 3,
+    "precoVenda": 558,
+    "energia": 1158
+  },
+  "Jam Waffles": {
+    "estrelas": 4,
+    "precoVenda": 709,
+    "energia": 1843
+  },
+  "Lemon Sorbet": {
+    "estrelas": 2,
+    "precoVenda": 237,
+    "energia": 1112
+  },
+  "Meringue Pie": {
+    "estrelas": 4,
+    "precoVenda": 667,
+    "energia": 2014
+  },
+  "Minnie's Gingerbread Cookies": {
+    "estrelas": 2,
+    "precoVenda": 132,
+    "energia": 379
+  },
+  "Mint Boba Tea": {
+    "estrelas": 3,
+    "precoVenda": 460,
+    "energia": 1032
+  },
+  "Mint Candy": {
+    "estrelas": 2,
+    "precoVenda": 128,
+    "energia": 391
+  },
+  "Mint Chocolate": {
+    "estrelas": 4,
+    "precoVenda": 490,
+    "energia": 1827
+  },
+  "Mint Sorbet": {
+    "estrelas": 2,
+    "precoVenda": 299,
+    "energia": 695
+  },
+  "Pastry Cream and Fruits": {
+    "estrelas": 5,
+    "precoVenda": 497,
+    "energia": 2332
+  },
+  "Pawpsicle": {
+    "estrelas": 3,
+    "precoVenda": 265,
+    "energia": 987
+  },
+  "Peanut Butter Waffles": {
+    "estrelas": 4,
+    "precoVenda": 978,
+    "energia": 1938
+  },
+  "Plain Snow Cones": {
+    "estrelas": 1,
+    "precoVenda": 180,
+    "energia": 410
+  },
+  "Raspberry Boba Tea": {
+    "estrelas": 3,
+    "precoVenda": 377,
+    "energia": 1203
+  },
+  "Red Fruit Pie": {
+    "estrelas": 3,
+    "precoVenda": 297,
+    "energia": 1047
+  },
+  "Red Fruit Sorbet": {
+    "estrelas": 4,
+    "precoVenda": 359,
+    "energia": 2179
+  },
+  "Root Beer": {
+    "estrelas": 3,
+    "precoVenda": 250,
+    "energia": 690
+  },
+  "Shake": {
+    "estrelas": 1,
+    "precoVenda": 82,
+    "energia": 142
+  },
+  "Snow White's Gooseberry Pie": {
+    "estrelas": 3,
+    "precoVenda": 338,
+    "energia": 1677
+  },
+  "Sour Snow Cones": {
+    "estrelas": 3,
+    "precoVenda": 282,
+    "energia": 1257
+  },
+  "Tropical Pop": {
+    "estrelas": 2,
+    "precoVenda": 347,
+    "energia": 510
+  },
+  "Vanilla Ice Cream": {
+    "estrelas": 4,
+    "precoVenda": 688,
+    "energia": 1475
+  },
+  "Waffles": {
+    "estrelas": 4,
+    "precoVenda": 706,
+    "energia": 1455
+  },
+  "Wedding Cake": {
+    "estrelas": 5,
+    "precoVenda": 785,
+    "energia": 1680
+  },
+  "Wonderland Cookies": {
+    "estrelas": 4,
+    "precoVenda": 406,
+    "energia": 970
+  },
+  "Yule Log": {
+    "estrelas": 4,
+    "precoVenda": 213,
+    "energia": 2147
+  },
+  "Arendellian Pickled Herring": {
+    "estrelas": 5,
+    "precoVenda": 556,
+    "energia": 2102
+  },
+  "Bell Pepper Puffs": {
+    "estrelas": 3,
+    "precoVenda": 606,
+    "energia": 1279
+  },
+  "Buñuelos": {
+    "estrelas": 4,
+    "precoVenda": 948,
+    "energia": 1881
+  },
+  "Cheese Platter": {
+    "estrelas": 1,
+    "precoVenda": 216,
+    "energia": 482
+  },
+  "Chili Pepper Puffs": {
+    "estrelas": 3,
+    "precoVenda": 669,
+    "energia": 1382
+  },
+  "Apple Cider Glazed Salmon": {
+    "estrelas": 3,
+    "precoVenda": 271,
+    "energia": 1572
+  },
+  "Baked Carp": {
+    "estrelas": 2,
+    "precoVenda": 767,
+    "energia": 1894
+  },
+  "Basil Omelet": {
+    "estrelas": 4,
+    "precoVenda": 982,
+    "energia": 2035
+  },
+  "Bouillabaisse": {
+    "estrelas": 5,
+    "precoVenda": 671,
+    "energia": 2114
+  },
+  "Brandade de Morue": {
+    "estrelas": 5,
+    "precoVenda": 757,
+    "energia": 2336
+  },
+  "Fish Pasta": {
+    "estrelas": 4,
+    "precoVenda": 475,
+    "energia": 1282
+  },
+  "Fish Pie": {
+    "estrelas": 3,
+    "precoVenda": 303,
+    "energia": 867
+  },
+  "Fish Risotto": {
+    "estrelas": 3,
+    "precoVenda": 386,
+    "energia": 939
+  },
+  "Fish Salad": {
+    "estrelas": 3,
+    "precoVenda": 92,
+    "energia": 1140
+  },
+  "Fish Sandwiches": {
+    "estrelas": 2,
+    "precoVenda": 34,
+    "energia": 337
+  },
+  "Fish Soup": {
+    "estrelas": 3,
+    "precoVenda": 368,
+    "energia": 978
+  },
+  "Fish Steak": {
+    "estrelas": 3,
+    "precoVenda": 100,
+    "energia": 537
+  },
+  "Fish Tacos": {
+    "estrelas": 4,
+    "precoVenda": 448,
+    "energia": 1171
+  },
+  "Carp Salad": {
+    "estrelas": 3,
+    "precoVenda": 617,
+    "energia": 2310
+  },
+  "Hearty Salad": {
+    "estrelas": 3,
+    "precoVenda": 33,
+    "energia": 224
+  },
+  "\"My Hero\" Cookie": {
+    "estrelas": 3,
+    "precoVenda": 294,
+    "energia": 679
+  },
+  "Apple Pie": {
+    "estrelas": 3,
+    "precoVenda": 294,
+    "energia": 1137
+  },
+  "Apple Sorbet": {
+    "estrelas": 3,
+    "precoVenda": 271,
+    "energia": 1077
+  },
+  "Aurora's Cake": {
+    "estrelas": 5,
+    "precoVenda": 786,
+    "energia": 2030
+  },
+  "Banana Ice Cream": {
+    "estrelas": 4,
+    "precoVenda": 641,
+    "energia": 1884
+  }
+}

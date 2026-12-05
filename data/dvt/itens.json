@@ -1,0 +1,5383 @@
+[
+  {
+    "id": "amethyst",
+    "nomeEn": "Amethyst",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 500,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 500,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "anglerfish",
+    "nomeEn": "Anglerfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "dourado"
+    ],
+    "energia": 2000,
+    "precoVenda": 1500,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 2000,
+      "precoVenda": 1500,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "apple",
+    "nomeEn": "Apple",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "praca",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta",
+      "barraca-pateta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "prado-pacifico"
+      }
+    ],
+    "lagos": [],
+    "energia": 420,
+    "precoVenda": 25,
+    "precoCompra": 50,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/apple.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 25,
+      "precoCompra": 50
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "aquamarine",
+    "nomeEn": "Aquamarine",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "praia-deslumbrante",
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 250,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 250,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "asparagus",
+    "nomeEn": "Asparagus",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 42,
+    "precoVenda": 113,
+    "precoCompra": 200,
+    "semente": "Asparagus Seed",
+    "tempoCrescimentoMin": 135,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/asparagus.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 42,
+      "precoVenda": 113,
+      "precoCompra": 200
+    },
+    "aConferir": [
+      "energia",
+      "precoVenda"
+    ]
+  },
+  {
+    "id": "banana",
+    "nomeEn": "Banana",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "prado-pacifico",
+      "praia-deslumbrante",
+      "praca"
+    ],
+    "origens": [
+      "coleta",
+      "barraca-pateta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "praia-deslumbrante"
+      }
+    ],
+    "lagos": [],
+    "energia": 350,
+    "precoVenda": 29,
+    "precoCompra": 58,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 23,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/banana.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 29,
+      "precoCompra": 58
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "basil",
+    "nomeEn": "Basil",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 100,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/basil.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 100,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "bass",
+    "nomeEn": "Bass",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico",
+      "floresta-da-bravura",
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "sem-circulo"
+    ],
+    "energia": 150,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 150,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "bell-pepper",
+    "nomeEn": "Bell Pepper",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 79,
+    "precoVenda": 33,
+    "precoCompra": 50,
+    "semente": "Bell Pepper Seed",
+    "tempoCrescimentoMin": 15,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/bell-pepper.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 79,
+      "precoVenda": 33,
+      "precoCompra": 50
+    }
+  },
+  {
+    "id": "black-passion-lily",
+    "nomeEn": "Black Passion Lily",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 79,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 79,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "blue-button",
+    "nomeEn": "Blue Button",
+    "tipo": "material",
+    "categoria": "material",
+    "biomas": [
+      "prado-pacifico",
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#MATERIALS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 50,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "blue-falling-penstemon",
+    "nomeEn": "Blue Falling Penstemon",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 23,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 23,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "blue-hydrangea",
+    "nomeEn": "Blue Hydrangea",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 28,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 28,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "blue-marsh-milkweed",
+    "nomeEn": "Blue Marsh Milkweed",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 48,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 48,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "blue-marshmallow",
+    "nomeEn": "Blue Marshmallow",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": null,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "blue-passion-lily",
+    "nomeEn": "Blue Passion Lily",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 56,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 56,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "blue-star-lily",
+    "nomeEn": "Blue Star Lily",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 30,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "blueberry",
+    "nomeEn": "Blueberry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "floresta-da-bravura",
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta",
+      "barraca-pateta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 350,
+    "precoVenda": 29,
+    "precoCompra": 58,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 23,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/blueberry.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 29,
+      "precoCompra": 58
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "bream",
+    "nomeEn": "Bream",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "azul"
+    ],
+    "energia": 1300,
+    "precoVenda": 280,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1300,
+      "precoVenda": 280,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "butter",
+    "nomeEn": "Butter",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 135,
+    "precoVenda": 47,
+    "precoCompra": 190,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/butter.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": null,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ]
+  },
+  {
+    "id": "canola",
+    "nomeEn": "Canola",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 59,
+    "precoVenda": 164,
+    "precoCompra": 164,
+    "semente": "Canola Seed",
+    "tempoCrescimentoMin": 35,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/canola.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 59,
+      "precoVenda": 164,
+      "precoCompra": 164
+    },
+    "aConferir": [
+      "precoVenda"
+    ]
+  },
+  {
+    "id": "carp",
+    "nomeEn": "Carp",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "floresta-da-bravura",
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 800,
+    "precoVenda": 400,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 800,
+      "precoVenda": 400,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "carrot",
+    "nomeEn": "Carrot",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "prado-pacifico",
+      "praca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "prado-pacifico"
+      }
+    ],
+    "lagos": [],
+    "energia": 57,
+    "precoVenda": 44,
+    "precoCompra": 66,
+    "semente": "Carrot Seed",
+    "tempoCrescimentoMin": 15,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/carrot.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 57,
+      "precoVenda": 44,
+      "precoCompra": 66
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "catfish",
+    "nomeEn": "Catfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "dourado"
+    ],
+    "energia": 1200,
+    "precoVenda": 550,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1200,
+      "precoVenda": 550,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "cheese",
+    "nomeEn": "Cheese",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 150,
+    "precoVenda": 45,
+    "precoCompra": 180,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cheese.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": null,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ]
+  },
+  {
+    "id": "cherry",
+    "nomeEn": "Cherry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "picos-gelados",
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta",
+      "barraca-pateta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": 42,
+    "precoCompra": 83,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 33,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cherry.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 42,
+      "precoCompra": 83
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "chili-pepper",
+    "nomeEn": "Chili Pepper",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "planalto-ensolarado"
+      }
+    ],
+    "lagos": [],
+    "energia": 140,
+    "precoVenda": 78,
+    "precoCompra": 117,
+    "semente": "Chili Pepper Seed",
+    "tempoCrescimentoMin": 45,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/chili-pepper.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 140,
+      "precoVenda": 78,
+      "precoCompra": 117
+    }
+  },
+  {
+    "id": "chrysanthemum-tea-leaves",
+    "nomeEn": "Chrysanthemum Tea Leaves",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [],
+    "origens": [
+      "barraca-cha-mulan"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 25,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 25,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "citrine",
+    "nomeEn": "Citrine",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "clareira-da-confianca",
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 380,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 380,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "clam",
+    "nomeEn": "Clam",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 120,
+    "precoVenda": 45,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/clam.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 45,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia",
+      "precoVenda"
+    ]
+  },
+  {
+    "id": "clay",
+    "nomeEn": "Clay",
+    "tipo": "material",
+    "categoria": "material",
+    "biomas": [
+      "clareira-da-confianca",
+      "planalto-ensolarado",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-kristoff",
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 20,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#MATERIALS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 20,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "coal-ore",
+    "nomeEn": "Coal Ore",
+    "tipo": "ore",
+    "categoria": "mineral",
+    "biomas": [
+      "praca",
+      "prado-pacifico",
+      "praia-deslumbrante",
+      "floresta-da-bravura",
+      "clareira-da-confianca",
+      "planalto-ensolarado",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 5,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 5,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "cocoa-bean",
+    "nomeEn": "Cocoa Bean",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [
+      "planalto-ensolarado",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 450,
+    "precoVenda": 38,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cocoa-bean.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 38,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "coconut",
+    "nomeEn": "Coconut",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": 42,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/coconut.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 42,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "cod",
+    "nomeEn": "Cod",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante",
+      "clareira-da-confianca",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "sem-circulo"
+    ],
+    "energia": 150,
+    "precoVenda": 35,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 150,
+      "precoVenda": 35,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "coffee-bean",
+    "nomeEn": "Coffee Bean",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 36,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 40,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/coffee-bean.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 36,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "corn",
+    "nomeEn": "Corn",
+    "tipo": "ingredient",
+    "categoria": "grao",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "praia-deslumbrante"
+      }
+    ],
+    "lagos": [],
+    "energia": 30,
+    "precoVenda": 24,
+    "precoCompra": 24,
+    "semente": "Corn Seed",
+    "tempoCrescimentoMin": 12,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/corn.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 30,
+      "precoVenda": 24,
+      "precoCompra": 24
+    },
+    "aConferir": [
+      "energia",
+      "precoVenda"
+    ]
+  },
+  {
+    "id": "cotton",
+    "nomeEn": "Cotton",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "jardinagem"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 37,
+    "precoCompra": null,
+    "semente": "Cotton Seed",
+    "tempoCrescimentoMin": 25,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 37,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "crab",
+    "nomeEn": "Crab",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 1200,
+    "precoVenda": 600,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/crab.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1200,
+      "precoVenda": 600,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "crystal",
+    "nomeEn": "Crystal",
+    "tipo": "ore",
+    "categoria": "mineral",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 30,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "cucumber",
+    "nomeEn": "Cucumber",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 145,
+    "precoVenda": 159,
+    "precoCompra": 239,
+    "semente": "Cucumber Seed",
+    "tempoCrescimentoMin": 75,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cucumber.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 145,
+      "precoVenda": 159,
+      "precoCompra": 239
+    }
+  },
+  {
+    "id": "dandelion",
+    "nomeEn": "Dandelion",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 23,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/dandelion.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 23,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "dark-wood",
+    "nomeEn": "Dark Wood",
+    "tipo": "material",
+    "categoria": "material",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta",
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#MATERIALS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 50,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "diamond",
+    "nomeEn": "Diamond",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 600,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 600,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "dreamlight-fruit",
+    "nomeEn": "Dreamlight Fruit",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "planalto-ensolarado",
+      "clareira-da-confianca",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta",
+      "jardinagem"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": 40,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/dreamlight-fruit.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 500,
+      "precoVenda": 40,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "dry-wood",
+    "nomeEn": "Dry Wood",
+    "tipo": "material",
+    "categoria": "material",
+    "biomas": [
+      "planalto-ensolarado",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta",
+      "barraca-kristoff"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#MATERIALS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "egg",
+    "nomeEn": "Egg",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 140,
+    "precoVenda": 55,
+    "precoCompra": 220,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/egg.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": null,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ]
+  },
+  {
+    "id": "eggplant",
+    "nomeEn": "Eggplant",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 451,
+    "precoVenda": 308,
+    "precoCompra": 462,
+    "semente": "Eggplant Seed",
+    "tempoCrescimentoMin": 180,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/eggplant.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 451,
+      "precoVenda": 308,
+      "precoCompra": 462
+    }
+  },
+  {
+    "id": "emerald",
+    "nomeEn": "Emerald",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "floresta-da-bravura",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 325,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 325,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "festive-anglerfish",
+    "nomeEn": "Festive Anglerfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "verde"
+    ],
+    "energia": 2000,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 2000,
+      "precoVenda": null,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "festive-bass",
+    "nomeEn": "Festive Bass",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "verde"
+    ],
+    "energia": 150,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 150,
+      "precoVenda": null,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "festive-fugu",
+    "nomeEn": "Festive Fugu",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "verde"
+    ],
+    "energia": 1700,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1700,
+      "precoVenda": null,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "festive-salmon",
+    "nomeEn": "Festive Salmon",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "verde"
+    ],
+    "energia": 500,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 500,
+      "precoVenda": null,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "festive-squid",
+    "nomeEn": "Festive Squid",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "verde"
+    ],
+    "energia": 1000,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1000,
+      "precoVenda": null,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "fugu",
+    "nomeEn": "Fugu",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "dourado"
+    ],
+    "energia": 1700,
+    "precoVenda": 900,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1700,
+      "precoVenda": 900,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "garlic",
+    "nomeEn": "Garlic",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 135,
+    "precoVenda": 60,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/garlic.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 135,
+      "precoVenda": 60,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "precoVenda"
+    ]
+  },
+  {
+    "id": "garnet",
+    "nomeEn": "Garnet",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "praca",
+      "prado-pacifico"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 160,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/garnet.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 160,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "ginger",
+    "nomeEn": "Ginger",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 175,
+    "precoVenda": 100,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/ginger.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 175,
+      "precoVenda": 100,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "gold-nugget",
+    "nomeEn": "Gold Nugget",
+    "tipo": "ore",
+    "categoria": "mineral",
+    "biomas": [
+      "planalto-ensolarado",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 20,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 20,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "gooseberry",
+    "nomeEn": "Gooseberry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 600,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/gooseberry.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 600,
+      "precoVenda": 50,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "green-passion-lily",
+    "nomeEn": "Green Passion Lily",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 28,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 28,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "green-rising-penstemon",
+    "nomeEn": "Green Rising Penstemon",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 35,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 35,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "hardwood",
+    "nomeEn": "Hardwood",
+    "tipo": "material",
+    "categoria": "material",
+    "biomas": [
+      "floresta-da-bravura",
+      "clareira-da-confianca",
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-kristoff",
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 10,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#MATERIALS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 10,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "herring",
+    "nomeEn": "Herring",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco"
+    ],
+    "energia": 250,
+    "precoVenda": 65,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 250,
+      "precoVenda": 65,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "iron-ore",
+    "nomeEn": "Iron Ore",
+    "tipo": "ore",
+    "categoria": "mineral",
+    "biomas": [
+      "floresta-da-bravura",
+      "clareira-da-confianca",
+      "planalto-ensolarado",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 10,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/iron-ore.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 10,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "jasmine-tea-leaves",
+    "nomeEn": "Jasmine Tea Leaves",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [],
+    "origens": [
+      "barraca-cha-mulan"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 25,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 25,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "kingfish",
+    "nomeEn": "Kingfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "azul"
+    ],
+    "energia": 800,
+    "precoVenda": 450,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 800,
+      "precoVenda": 450,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "lancetfish",
+    "nomeEn": "Lancetfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 1300,
+    "precoVenda": 650,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1300,
+      "precoVenda": 650,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "leek",
+    "nomeEn": "Leek",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "terras-esquecidas"
+      }
+    ],
+    "lagos": [],
+    "energia": 228,
+    "precoVenda": 309,
+    "precoCompra": 464,
+    "semente": "Leek Seed",
+    "tempoCrescimentoMin": 120,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/leek.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 228,
+      "precoVenda": 309,
+      "precoCompra": 464
+    }
+  },
+  {
+    "id": "lemon",
+    "nomeEn": "Lemon",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "floresta-da-bravura",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 400,
+    "precoVenda": 33,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/lemon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 400,
+      "precoVenda": 33,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "lettuce",
+    "nomeEn": "Lettuce",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "prado-pacifico"
+      }
+    ],
+    "lagos": [],
+    "energia": 56,
+    "precoVenda": 8,
+    "precoCompra": 12,
+    "semente": "Lettuce Seed",
+    "tempoCrescimentoMin": 3,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/lettuce.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 56,
+      "precoVenda": 8,
+      "precoCompra": 12
+    }
+  },
+  {
+    "id": "lobster",
+    "nomeEn": "Lobster",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "dourado"
+    ],
+    "energia": 1600,
+    "precoVenda": 950,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/lobster.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1600,
+      "precoVenda": 950,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "precoVenda"
+    ]
+  },
+  {
+    "id": "milk",
+    "nomeEn": "Milk",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 120,
+    "precoVenda": 57,
+    "precoCompra": 230,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/milk.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": null,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ]
+  },
+  {
+    "id": "mint",
+    "nomeEn": "Mint",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 155,
+    "precoVenda": 80,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/mint.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 155,
+      "precoVenda": 80,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "mushroom",
+    "nomeEn": "Mushroom",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 105,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/mushroom.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 105,
+      "precoVenda": 30,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "precoVenda"
+    ]
+  },
+  {
+    "id": "okra",
+    "nomeEn": "Okra",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "clareira-da-confianca"
+      }
+    ],
+    "lagos": [],
+    "energia": 31,
+    "precoVenda": 114,
+    "precoCompra": 171,
+    "semente": "Okra Seed",
+    "tempoCrescimentoMin": 120,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/okra.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 31,
+      "precoVenda": 114,
+      "precoCompra": 171
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "onion",
+    "nomeEn": "Onion",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 146,
+    "precoVenda": 170,
+    "precoCompra": 255,
+    "semente": "Onion Seed",
+    "tempoCrescimentoMin": 75,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/onion.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 146,
+      "precoVenda": 170,
+      "precoCompra": 255
+    }
+  },
+  {
+    "id": "onyx",
+    "nomeEn": "Onyx",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "praca",
+      "prado-pacifico",
+      "praia-deslumbrante",
+      "floresta-da-bravura",
+      "clareira-da-confianca",
+      "planalto-ensolarado",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 300,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 300,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "oolong-tea-leaves",
+    "nomeEn": "Oolong Tea Leaves",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [],
+    "origens": [
+      "barraca-cha-mulan"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 25,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 25,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "orange-and-red-marsh-milkweed",
+    "nomeEn": "Orange & Red Marsh Milkweed",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 66,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 66,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "orange-houseleek",
+    "nomeEn": "Orange Houseleek",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 52,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 52,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "orange-marsh-milkweed",
+    "nomeEn": "Orange Marsh Milkweed",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 33,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 33,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "orange-nasturtium",
+    "nomeEn": "Orange Nasturtium",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 60,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 60,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "orange-star-lily",
+    "nomeEn": "Orange Star Lily",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 43,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 43,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "oregano",
+    "nomeEn": "Oregano",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 95,
+    "precoVenda": 20,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/oregano.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 95,
+      "precoVenda": 20,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "oyster",
+    "nomeEn": "Oyster",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 250,
+    "precoVenda": 250,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/oyster.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 250,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "peanut",
+    "nomeEn": "Peanut",
+    "tipo": "ingredient",
+    "categoria": "noz",
+    "biomas": [],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": null,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "pebbles",
+    "nomeEn": "Pebbles",
+    "tipo": "material",
+    "categoria": "material",
+    "biomas": [
+      "praia-deslumbrante",
+      "floresta-da-bravura",
+      "planalto-ensolarado",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-kristoff",
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 10,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#MATERIALS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 10,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "perch",
+    "nomeEn": "Perch",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "floresta-da-bravura",
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 400,
+    "precoVenda": 80,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 400,
+      "precoVenda": 80,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "peridot",
+    "nomeEn": "Peridot",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "prado-pacifico",
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 200,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 200,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "pike",
+    "nomeEn": "Pike",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "dourado"
+    ],
+    "energia": 1500,
+    "precoVenda": 800,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1500,
+      "precoVenda": 800,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "pink-bromeliad",
+    "nomeEn": "Pink Bromeliad",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 27,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 27,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "pink-houseleek",
+    "nomeEn": "Pink Houseleek",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 35,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 35,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "pink-hydrangea",
+    "nomeEn": "Pink Hydrangea",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 22,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 22,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "pink-marshmallow",
+    "nomeEn": "Pink Marshmallow",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": null,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "potato",
+    "nomeEn": "Potato",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "terras-esquecidas"
+      }
+    ],
+    "lagos": [],
+    "energia": 113,
+    "precoVenda": 126,
+    "precoCompra": 189,
+    "semente": "Potato Seed",
+    "tempoCrescimentoMin": 35,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/potato.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 113,
+      "precoVenda": 126,
+      "precoCompra": 189
+    }
+  },
+  {
+    "id": "pumpkin",
+    "nomeEn": "Pumpkin",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "terras-esquecidas"
+      }
+    ],
+    "lagos": [],
+    "energia": 187,
+    "precoVenda": 664,
+    "precoCompra": 996,
+    "semente": "Pumpkin Seed",
+    "tempoCrescimentoMin": 240,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/pumpkin.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 187,
+      "precoVenda": 664,
+      "precoCompra": 996
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "purple-bell-flower",
+    "nomeEn": "Purple Bell Flower",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 30,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "purple-falling-penstemon",
+    "nomeEn": "Purple Falling Penstemon",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 23,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 23,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "purple-hydrangea",
+    "nomeEn": "Purple Hydrangea",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 39,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 39,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "purple-impatiens",
+    "nomeEn": "Purple Impatiens",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 40,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 40,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "purple-marsh-milkweed",
+    "nomeEn": "Purple Marsh Milkweed",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "purple-rising-penstemon",
+    "nomeEn": "Purple Rising Penstemon",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "rainbow-trout",
+    "nomeEn": "Rainbow Trout",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico",
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco"
+    ],
+    "energia": 300,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 300,
+      "precoVenda": 50,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "raspberry",
+    "nomeEn": "Raspberry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "praca",
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 250,
+    "precoVenda": 21,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/raspberry.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 250,
+      "precoVenda": 21,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "red-bell-flower",
+    "nomeEn": "Red Bell Flower",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 23,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 23,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "red-bromeliad",
+    "nomeEn": "Red Bromeliad",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 27,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 27,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "red-daisy",
+    "nomeEn": "Red Daisy",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 48,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 48,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "red-falling-penstemon",
+    "nomeEn": "Red Falling Penstemon",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 18,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 18,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "red-nasturtium",
+    "nomeEn": "Red Nasturtium",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 40,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 40,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "red-passion-lily",
+    "nomeEn": "Red Passion Lily",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 38,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 38,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "rice",
+    "nomeEn": "Rice",
+    "tipo": "ingredient",
+    "categoria": "grao",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "clareira-da-confianca"
+      }
+    ],
+    "lagos": [],
+    "energia": 59,
+    "precoVenda": 92,
+    "precoCompra": 92,
+    "semente": "Rice Seed",
+    "tempoCrescimentoMin": 50,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/rice.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 59,
+      "precoVenda": 92,
+      "precoCompra": 92
+    },
+    "aConferir": [
+      "energia",
+      "precoVenda"
+    ]
+  },
+  {
+    "id": "salmon",
+    "nomeEn": "Salmon",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 500,
+    "precoVenda": 150,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/salmon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 500,
+      "precoVenda": 150,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "sand",
+    "nomeEn": "Sand",
+    "tipo": "material",
+    "categoria": "material",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "barraca-kristoff",
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 8,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#MATERIALS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 8,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "scallop",
+    "nomeEn": "Scallop",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 125,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/scallop.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 50,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "shrimp",
+    "nomeEn": "Shrimp",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 750,
+    "precoVenda": 300,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/shrimp.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 750,
+      "precoVenda": 300,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "slush-ice",
+    "nomeEn": "Slush Ice",
+    "tipo": "ingredient",
+    "categoria": "gelo",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 110,
+    "precoVenda": 37,
+    "precoCompra": 150,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/slush-ice.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": null,
+      "precoCompra": null
+    },
+    "aConferir": [
+      "energia",
+      "precoVenda",
+      "precoCompra"
+    ]
+  },
+  {
+    "id": "snowball",
+    "nomeEn": "Snowball",
+    "tipo": "material",
+    "categoria": "material",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-kristoff",
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#MATERIALS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "softwood",
+    "nomeEn": "Softwood",
+    "tipo": "material",
+    "categoria": "material",
+    "biomas": [
+      "praca",
+      "prado-pacifico",
+      "floresta-da-bravura",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta",
+      "barraca-kristoff",
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 5,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#MATERIALS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 5,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "sole",
+    "nomeEn": "Sole",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 500,
+    "precoVenda": 200,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 500,
+      "precoVenda": 200,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "soya",
+    "nomeEn": "Soya",
+    "tipo": "ingredient",
+    "categoria": null,
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "jardinagem",
+      "barraca-pateta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "planalto-ensolarado"
+      }
+    ],
+    "lagos": [],
+    "energia": 58,
+    "precoVenda": 104,
+    "precoCompra": 104,
+    "semente": "Soya Seed",
+    "tempoCrescimentoMin": 90,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 58,
+      "precoVenda": 104,
+      "precoCompra": 104
+    }
+  },
+  {
+    "id": "spinach",
+    "nomeEn": "Spinach",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "clareira-da-confianca"
+      }
+    ],
+    "lagos": [],
+    "energia": 60,
+    "precoVenda": 41,
+    "precoCompra": 62,
+    "semente": "Spinach Seed",
+    "tempoCrescimentoMin": 60,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/spinach.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 60,
+      "precoVenda": 41,
+      "precoCompra": 62
+    }
+  },
+  {
+    "id": "squid",
+    "nomeEn": "Squid",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "clareira-da-confianca",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 1000,
+    "precoVenda": 500,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/squid.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1000,
+      "precoVenda": 500,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "stone",
+    "nomeEn": "Stone",
+    "tipo": "ore",
+    "categoria": "mineral",
+    "biomas": [
+      "praca",
+      "prado-pacifico",
+      "praia-deslumbrante",
+      "floresta-da-bravura",
+      "clareira-da-confianca",
+      "planalto-ensolarado",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 2,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 2,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "sugarcane",
+    "nomeEn": "Sugarcane",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "praia-deslumbrante"
+      }
+    ],
+    "lagos": [],
+    "energia": 46,
+    "precoVenda": 19,
+    "precoCompra": 29,
+    "semente": "Sugarcane Seed",
+    "tempoCrescimentoMin": 7,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/sugarcane.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 46,
+      "precoVenda": 19,
+      "precoCompra": 29
+    },
+    "aConferir": [
+      "precoCompra"
+    ]
+  },
+  {
+    "id": "sunflower",
+    "nomeEn": "Sunflower",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 28,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/sunflower.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 28,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "swordfish",
+    "nomeEn": "Swordfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "dourado"
+    ],
+    "energia": 1500,
+    "precoVenda": 700,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1500,
+      "precoVenda": 700,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "tilapia",
+    "nomeEn": "Tilapia",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 1150,
+    "precoVenda": 600,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/tilapia.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1150,
+      "precoVenda": 600,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "tomato",
+    "nomeEn": "Tomato",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "praia-deslumbrante"
+      }
+    ],
+    "lagos": [],
+    "energia": 21,
+    "precoVenda": 22,
+    "precoCompra": 33,
+    "semente": "Tomato Seed",
+    "tempoCrescimentoMin": 25,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/tomato.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 21,
+      "precoVenda": 22,
+      "precoCompra": 33
+    },
+    "aConferir": [
+      "energia"
+    ]
+  },
+  {
+    "id": "topaz",
+    "nomeEn": "Topaz",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 240,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 240,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "tourmaline",
+    "nomeEn": "Tourmaline",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 420,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#GEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 420,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "tuna",
+    "nomeEn": "Tuna",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "clareira-da-confianca",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 350,
+    "precoVenda": 95,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 350,
+      "precoVenda": 95,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "vanilla",
+    "nomeEn": "Vanilla",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 135,
+    "precoVenda": 60,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/vanilla.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#ITEMS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 135,
+      "precoVenda": 60,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "walleye",
+    "nomeEn": "Walleye",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "dourado"
+    ],
+    "energia": 1700,
+    "precoVenda": 1100,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1700,
+      "precoVenda": 1100,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "wheat",
+    "nomeEn": "Wheat",
+    "tipo": "ingredient",
+    "categoria": "grao",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "prado-pacifico"
+      }
+    ],
+    "lagos": [],
+    "energia": 19,
+    "precoVenda": 3,
+    "precoCompra": 3,
+    "semente": "Wheat Seed",
+    "tempoCrescimentoMin": 1,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/wheat.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 19,
+      "precoVenda": 3,
+      "precoCompra": 3
+    },
+    "aConferir": [
+      "precoVenda"
+    ]
+  },
+  {
+    "id": "white-and-pink-falling-penstemon",
+    "nomeEn": "White & Pink Falling Penstemon",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 41,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 41,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "white-and-red-hydrangea",
+    "nomeEn": "White & Red Hydrangea",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 54,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 54,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "white-bell-flower",
+    "nomeEn": "White Bell Flower",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 60,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 60,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "white-daisy",
+    "nomeEn": "White Daisy",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 25,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "white-impatiens",
+    "nomeEn": "White Impatiens",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 30,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "white-marsh-milkweed",
+    "nomeEn": "White Marsh Milkweed",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 33,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 33,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "white-passion-lily",
+    "nomeEn": "White Passion Lily",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 38,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 38,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "white-sturgeon",
+    "nomeEn": "White Sturgeon",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "dourado"
+    ],
+    "energia": 1800,
+    "precoVenda": 1250,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FISH",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 1800,
+      "precoVenda": 1250,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "yellow-bromeliad",
+    "nomeEn": "Yellow Bromeliad",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 73,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 73,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "yellow-daisy",
+    "nomeEn": "Yellow Daisy",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 20,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 20,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "yellow-nasturtium",
+    "nomeEn": "Yellow Nasturtium",
+    "tipo": "flower",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 85,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#FLOWERS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": null,
+      "precoVenda": 85,
+      "precoCompra": null
+    }
+  },
+  {
+    "id": "zucchini",
+    "nomeEn": "Zucchini",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "planalto-ensolarado"
+      }
+    ],
+    "lagos": [],
+    "energia": 48,
+    "precoVenda": 52,
+    "precoCompra": 78,
+    "semente": "Zucchini Seed",
+    "tempoCrescimentoMin": 40,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/zucchini.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CROPS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05",
+    "valoresDaFonte": {
+      "energia": 48,
+      "precoVenda": 52,
+      "precoCompra": 78
+    }
+  }
+]

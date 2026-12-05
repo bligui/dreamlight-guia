@@ -1,0 +1,1736 @@
+[
+  {
+    "id": "aladdin",
+    "nomeEn": "Aladdin",
+    "filmeEn": "Aladdin",
+    "missoes": [
+      {
+        "nomeEn": "Good As Gold"
+      },
+      {
+        "nomeEn": "Bring Your Own Carpet"
+      },
+      {
+        "nomeEn": "All That Glitters"
+      },
+      {
+        "nomeEn": "Advanced Marketing"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "alice",
+    "nomeEn": "Alice",
+    "filmeEn": "Alice in Wonderland",
+    "missoes": [
+      {
+        "nomeEn": "Books with No Pictures"
+      },
+      {
+        "nomeEn": "Mimsy Were the Borogoves"
+      },
+      {
+        "nomeEn": "The Fractured Glass"
+      },
+      {
+        "nomeEn": "A Very Merry Unbirthday"
+      },
+      {
+        "nomeEn": "Cat Tree Catastrophe"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "anna",
+    "nomeEn": "Anna",
+    "filmeEn": "Frozen",
+    "missoes": [
+      {
+        "nomeEn": "An Icy Invitation"
+      },
+      {
+        "nomeEn": "Lost Loves and Missing Memories"
+      },
+      {
+        "nomeEn": "The Enchanted Ring"
+      },
+      {
+        "nomeEn": "Do You Wanna Build a Snowman?"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "ariel",
+    "nomeEn": "Ariel",
+    "filmeEn": "The Little Mermaid",
+    "missoes": [
+      {
+        "nomeEn": "The Lonely Island"
+      },
+      {
+        "nomeEn": "The Missing Prince"
+      },
+      {
+        "nomeEn": "Thingamabobs, Gadgets, and Gizmos"
+      },
+      {
+        "nomeEn": "The Ancient Doorway"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "belle",
+    "nomeEn": "Belle",
+    "filmeEn": "Beauty and the Beast",
+    "missoes": [
+      {
+        "nomeEn": "Book Hunt"
+      },
+      {
+        "nomeEn": "Breaking the Code"
+      },
+      {
+        "nomeEn": "The Best Mystery Solver in Dreamlight Valley"
+      },
+      {
+        "nomeEn": "The Chronicles of the Ancients"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "buzz-lightyear",
+    "nomeEn": "Buzz Lightyear",
+    "filmeEn": "Toy Story",
+    "missoes": [
+      {
+        "nomeEn": "A Space Ranger Recruit"
+      },
+      {
+        "nomeEn": "A Space Ranger Reputation"
+      },
+      {
+        "nomeEn": "The Fragmented Past"
+      },
+      {
+        "nomeEn": "The Definition of a Hero"
+      },
+      {
+        "nomeEn": "Collect 'Em All: Little Green Men!"
+      },
+      {
+        "nomeEn": "Collect 'Em All: Strangers from the Outside!"
+      },
+      {
+        "nomeEn": "Collect 'Em All: Attic Mode"
+      },
+      {
+        "nomeEn": "We Are Eternally Grateful!"
+      },
+      {
+        "nomeEn": "Training Games: The Space Ranger"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cheshire-cat",
+    "nomeEn": "Cheshire Cat",
+    "filmeEn": "Alice in Wonderland",
+    "missoes": [
+      {
+        "nomeEn": "Furniture Fluster"
+      },
+      {
+        "nomeEn": "It's All Nonsense!"
+      },
+      {
+        "nomeEn": "The Uncrafting Station"
+      },
+      {
+        "nomeEn": "On a Wild Cheshire Chase"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cinderella",
+    "nomeEn": "Cinderella",
+    "filmeEn": "Cinderella",
+    "missoes": [
+      {
+        "nomeEn": "Cinderella's Custom Creation"
+      },
+      {
+        "nomeEn": "Critter Chaos"
+      },
+      {
+        "nomeEn": "A Dream Come True"
+      },
+      {
+        "nomeEn": "The Friendship Ball"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cogsworth",
+    "nomeEn": "Cogsworth",
+    "filmeEn": "Beauty and the Beast",
+    "missoes": [
+      {
+        "nomeEn": "Running Like Clockwork"
+      },
+      {
+        "nomeEn": "On Her Majesty's Festive Service"
+      },
+      {
+        "nomeEn": "The Circle of Friendship"
+      },
+      {
+        "nomeEn": "Vote for Cogsworth!"
+      },
+      {
+        "nomeEn": "Cogsworth's Campaign: No Substitute for Hard Work"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "daisy-duck",
+    "nomeEn": "Daisy Duck",
+    "filmeEn": "Mickey & Friends",
+    "missoes": [
+      {
+        "nomeEn": "Trouble in Paradise"
+      },
+      {
+        "nomeEn": "Dots & Daisies"
+      },
+      {
+        "nomeEn": "Ask Daisy"
+      },
+      {
+        "nomeEn": "The Glittered Gala"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "donald-duck",
+    "nomeEn": "Donald Duck",
+    "filmeEn": "Mickey & Friends",
+    "missoes": [
+      {
+        "nomeEn": "A House Fit for a Duck"
+      },
+      {
+        "nomeEn": "A Fishy Dispute"
+      },
+      {
+        "nomeEn": "The Forgotten Project"
+      },
+      {
+        "nomeEn": "The Dreamlight Fountain"
+      },
+      {
+        "nomeEn": "The Mystery of the Stolen Socks"
+      },
+      {
+        "nomeEn": "The Sock-Stealing Space Alien Strikes Again!"
+      },
+      {
+        "nomeEn": "Built to Destroy!"
+      },
+      {
+        "nomeEn": "Villager of the Month: Donald"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "elsa",
+    "nomeEn": "Elsa",
+    "filmeEn": "Frozen",
+    "missoes": [
+      {
+        "nomeEn": "Breaking the Ice"
+      },
+      {
+        "nomeEn": "What Home Feels Like"
+      },
+      {
+        "nomeEn": "The Singing Ice"
+      },
+      {
+        "nomeEn": "The Ice Cavern Mystery"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fairy-godmother",
+    "nomeEn": "Fairy Godmother",
+    "filmeEn": "Cinderella",
+    "missoes": [
+      {
+        "nomeEn": "Fire Alarm"
+      },
+      {
+        "nomeEn": "A Lost Book"
+      },
+      {
+        "nomeEn": "Bibbidi-Bobbidi-Oops"
+      },
+      {
+        "nomeEn": "A Magical Moment"
+      },
+      {
+        "nomeEn": "The Pumpkin and the Princess"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "gaston",
+    "nomeEn": "Gaston",
+    "filmeEn": "Beauty and the Beast",
+    "missoes": [
+      {
+        "nomeEn": "Center of Attention"
+      },
+      {
+        "nomeEn": "Gaston the... Hero?"
+      },
+      {
+        "nomeEn": "No One Heroes Like Gaston"
+      },
+      {
+        "nomeEn": "Dreamlight Valley's Next Top LeFou"
+      },
+      {
+        "nomeEn": "Gaston's Challenge"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "goofy",
+    "nomeEn": "Goofy",
+    "filmeEn": "Mickey & Friends",
+    "missoes": [
+      {
+        "nomeEn": "A Warm Welcome"
+      },
+      {
+        "nomeEn": "Photographic Memory"
+      },
+      {
+        "nomeEn": "The Mysterious Wreck"
+      },
+      {
+        "nomeEn": "Dinner with a Friend"
+      },
+      {
+        "nomeEn": "Photo Fervor"
+      },
+      {
+        "nomeEn": "Scrapbook Blitz"
+      },
+      {
+        "nomeEn": "The Ones That Got Away"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "hercules",
+    "nomeEn": "Hercules",
+    "filmeEn": "Hercules",
+    "missoes": [
+      {
+        "nomeEn": "The Grecian Urn"
+      },
+      {
+        "nomeEn": "Aquatic Musings"
+      },
+      {
+        "nomeEn": "Medicinal Mortality"
+      },
+      {
+        "nomeEn": "Battle of the Coaches"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "jack-skellington",
+    "nomeEn": "Jack Skellington",
+    "filmeEn": "The Nightmare Before Christmas",
+    "missoes": [
+      {
+        "nomeEn": "The Pumpkin King Returns"
+      },
+      {
+        "nomeEn": "The Scientific Method"
+      },
+      {
+        "nomeEn": "The Holiday Poll"
+      },
+      {
+        "nomeEn": "Dreamlight Day"
+      },
+      {
+        "nomeEn": "The Woven Bridge"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "jasmine",
+    "nomeEn": "Jasmine",
+    "filmeEn": "Aladdin",
+    "missoes": [
+      {
+        "nomeEn": "The Enchanted Flower"
+      },
+      {
+        "nomeEn": "A Sandy Competition"
+      },
+      {
+        "nomeEn": "Hot and Cold"
+      },
+      {
+        "nomeEn": "Wild, Wild Wishes"
+      },
+      {
+        "nomeEn": "Jasmine's Campaign: Forest Beautification"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "joy",
+    "nomeEn": "Joy",
+    "filmeEn": "Inside Out",
+    "missoes": [
+      {
+        "nomeEn": "Capture the Sun"
+      },
+      {
+        "nomeEn": "Mood Swings"
+      },
+      {
+        "nomeEn": "Imagination Land"
+      },
+      {
+        "nomeEn": "Dream a Little Dream"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "kristoff",
+    "nomeEn": "Kristoff",
+    "filmeEn": "Frozen",
+    "missoes": [
+      {
+        "nomeEn": "Leaving The Woods Behind"
+      },
+      {
+        "nomeEn": "Frozen Memories"
+      },
+      {
+        "nomeEn": "Village Project: A Mountain Man's Stall"
+      },
+      {
+        "nomeEn": "A Broken Sled"
+      },
+      {
+        "nomeEn": "Kristoff: A Romantic in the Making"
+      }
+    ],
+    "itensMissao": [
+      {
+        "nomeEn": "Lye",
+        "ingredientesEn": [
+          "Ashes"
+        ]
+      }
+    ],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lady",
+    "nomeEn": "Lady",
+    "filmeEn": "Lady and the Tramp",
+    "missoes": [
+      {
+        "nomeEn": "Canine Cuisine"
+      },
+      {
+        "nomeEn": "A Little Off the Top"
+      },
+      {
+        "nomeEn": "Getting On Like Cats and Dogs"
+      },
+      {
+        "nomeEn": "Portrait of a Lady"
+      },
+      {
+        "nomeEn": "The Spaghetti Incident"
+      },
+      {
+        "nomeEn": "Life's a (Meat)Ball"
+      },
+      {
+        "nomeEn": "A Curious Dish"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "lumiere",
+    "nomeEn": "Lumiere",
+    "filmeEn": "Beauty and the Beast",
+    "missoes": [
+      {
+        "nomeEn": "At Your Service"
+      },
+      {
+        "nomeEn": "Here, There, and Everywhere"
+      },
+      {
+        "nomeEn": "Spirit Hunters"
+      },
+      {
+        "nomeEn": "Long Lost Loves"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "maui",
+    "nomeEn": "Maui",
+    "filmeEn": "Moana",
+    "missoes": [
+      {
+        "nomeEn": "Burying the Eel"
+      },
+      {
+        "nomeEn": "A Tale of Stone and Fire"
+      },
+      {
+        "nomeEn": "Demigod of the Wind and Sun"
+      },
+      {
+        "nomeEn": "The Heart of Dreamlight Valley"
+      },
+      {
+        "nomeEn": "Training Games: The Shapeshifter"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "merlin",
+    "nomeEn": "Merlin",
+    "filmeEn": "The Sword in the Stone",
+    "missoes": [
+      {
+        "nomeEn": "A New Enchantment"
+      },
+      {
+        "nomeEn": "A Lesson in Frustration"
+      },
+      {
+        "nomeEn": "Crystal Mystery"
+      },
+      {
+        "nomeEn": "A Dark Experiment"
+      },
+      {
+        "nomeEn": "The Final Trial"
+      },
+      {
+        "nomeEn": "The Golden Doorknob"
+      },
+      {
+        "nomeEn": "Secrets & Schemes"
+      },
+      {
+        "nomeEn": "Something Comes A'Knocking"
+      },
+      {
+        "nomeEn": "Village Project: Timeless Treasures"
+      },
+      {
+        "nomeEn": "Village Project: Timeless Trash"
+      },
+      {
+        "nomeEn": "Village Project: Timeless Tools"
+      },
+      {
+        "nomeEn": "A Creepy Crawly Mystery"
+      },
+      {
+        "nomeEn": "The Infestation Finale"
+      },
+      {
+        "nomeEn": "A Tangled Web"
+      },
+      {
+        "nomeEn": "The Magic of Friendship!"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mickey-mouse",
+    "nomeEn": "Mickey Mouse",
+    "filmeEn": "Mickey & Friends",
+    "missoes": [
+      {
+        "nomeEn": "Hangin' with Mickey"
+      },
+      {
+        "nomeEn": "Missing Minnie"
+      },
+      {
+        "nomeEn": "Shadows and Bows"
+      },
+      {
+        "nomeEn": "Memory Magnification"
+      },
+      {
+        "nomeEn": "The Secret Door"
+      },
+      {
+        "nomeEn": "Flower Power"
+      },
+      {
+        "nomeEn": "You Have Mail!"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mike-wazowski",
+    "nomeEn": "Mike Wazowski",
+    "filmeEn": "Monsters, Inc.",
+    "missoes": [
+      {
+        "nomeEn": "Germs Abound"
+      },
+      {
+        "nomeEn": "Monstrously Good Taste"
+      },
+      {
+        "nomeEn": "A Comedic Proposition"
+      },
+      {
+        "nomeEn": "Have Your People Talk to My People"
+      },
+      {
+        "nomeEn": "Villager of the Month: Mike"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "minnie-mouse",
+    "nomeEn": "Minnie Mouse",
+    "filmeEn": "Mickey & Friends",
+    "missoes": [
+      {
+        "nomeEn": "The Language of Flowers"
+      },
+      {
+        "nomeEn": "On the Trail of Minnie's Memory"
+      },
+      {
+        "nomeEn": "Remembering Old Times"
+      },
+      {
+        "nomeEn": "The Club Renewal"
+      },
+      {
+        "nomeEn": "Very Magical Minnie"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mirabel",
+    "nomeEn": "Mirabel",
+    "filmeEn": "Encanto",
+    "missoes": [
+      {
+        "nomeEn": "Healing House"
+      },
+      {
+        "nomeEn": "A Taste of Home"
+      },
+      {
+        "nomeEn": "Meddling Mirabel"
+      },
+      {
+        "nomeEn": "A Festival of Friendship"
+      },
+      {
+        "nomeEn": "A Letter for Antonio"
+      },
+      {
+        "nomeEn": "Dreamlight Parks Fest: Critter Snaps"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "moana",
+    "nomeEn": "Moana",
+    "filmeEn": "Moana",
+    "missoes": [
+      {
+        "nomeEn": "Fixing the Boat"
+      },
+      {
+        "nomeEn": "Peacemakers"
+      },
+      {
+        "nomeEn": "The Remembering"
+      },
+      {
+        "nomeEn": "The Search for Pua"
+      },
+      {
+        "nomeEn": "The Ceremony"
+      },
+      {
+        "nomeEn": "Whispers in the Wind"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mother-gothel",
+    "nomeEn": "Mother Gothel",
+    "filmeEn": "Tangled",
+    "missoes": [
+      {
+        "nomeEn": "My Kingdom for a Scroll"
+      },
+      {
+        "nomeEn": "Shine a Light"
+      },
+      {
+        "nomeEn": "The Sunstone Fragments"
+      },
+      {
+        "nomeEn": "Village Project: Restoring the Sunstone"
+      }
+    ],
+    "itensMissao": [
+      {
+        "nomeEn": "Gleaming Dawn Fragment",
+        "ingredientesEn": [
+          "Lemon",
+          "Oregano",
+          "Mint",
+          "Ocean Water",
+          "Dimmed Dawn Fragment"
+        ]
+      }
+    ],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mulan",
+    "nomeEn": "Mulan",
+    "filmeEn": "Mulan",
+    "missoes": [
+      {
+        "nomeEn": "A Daily Regime"
+      },
+      {
+        "nomeEn": "The Shadow Play"
+      },
+      {
+        "nomeEn": "The Art of Fun"
+      },
+      {
+        "nomeEn": "Training Games"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "mushu",
+    "nomeEn": "Mushu",
+    "filmeEn": "Mulan",
+    "missoes": [
+      {
+        "nomeEn": "A Reminder in Stone"
+      },
+      {
+        "nomeEn": "The M.U.S.H.U. Program"
+      },
+      {
+        "nomeEn": "The Guardian Party"
+      },
+      {
+        "nomeEn": "The Red Pouch Hunt"
+      },
+      {
+        "nomeEn": "Cooking Sesame Balls"
+      },
+      {
+        "nomeEn": "Mushu's Piñata Extravaganza"
+      },
+      {
+        "nomeEn": "The Tiny Villagers Society"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "nala",
+    "nomeEn": "Nala",
+    "filmeEn": "The Lion King",
+    "missoes": [
+      {
+        "nomeEn": "Staking Your Territory"
+      },
+      {
+        "nomeEn": "Fishy Business"
+      },
+      {
+        "nomeEn": "The Heart of a Lioness"
+      },
+      {
+        "nomeEn": "Here and There and Back Again"
+      },
+      {
+        "nomeEn": "Training Games: The Lioness"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "olaf",
+    "nomeEn": "Olaf",
+    "filmeEn": "Frozen",
+    "missoes": [
+      {
+        "nomeEn": "A Place for Joy"
+      },
+      {
+        "nomeEn": "A Story to Tell"
+      },
+      {
+        "nomeEn": "The Role of a Lifetime"
+      },
+      {
+        "nomeEn": "Olaf Presents...\"Dreamlight Valley\""
+      },
+      {
+        "nomeEn": "A Sticky Situation"
+      },
+      {
+        "nomeEn": "A Holiday Treat for Olaf"
+      },
+      {
+        "nomeEn": "A Hoot and a Half"
+      },
+      {
+        "nomeEn": "Olaf's Grand Exhibition"
+      },
+      {
+        "nomeEn": "Grand Exhibition: Aquarium"
+      },
+      {
+        "nomeEn": "Grand Exhibition: Diorama"
+      },
+      {
+        "nomeEn": "Grand Exhibition: Habitat"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "peter-pan",
+    "nomeEn": "Peter Pan",
+    "filmeEn": "Peter Pan",
+    "missoes": [
+      {
+        "nomeEn": "Shadow Tag"
+      },
+      {
+        "nomeEn": "A Real Hideout"
+      },
+      {
+        "nomeEn": "The New Lost Boys"
+      },
+      {
+        "nomeEn": "The Valley Pirates"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "phil",
+    "nomeEn": "Phil",
+    "filmeEn": "Hercules",
+    "missoes": [
+      {
+        "nomeEn": "Satyrical Theater"
+      },
+      {
+        "nomeEn": "An Unlikely Hero"
+      },
+      {
+        "nomeEn": "Sweet Sweet Retirement"
+      },
+      {
+        "nomeEn": "Coach's Commission"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pocahontas",
+    "nomeEn": "Pocahontas",
+    "filmeEn": "Pocahontas",
+    "missoes": [
+      {
+        "nomeEn": "The Three Sisters Garden"
+      },
+      {
+        "nomeEn": "Working Together"
+      },
+      {
+        "nomeEn": "A Little Algae Problem"
+      },
+      {
+        "nomeEn": "A Raccoon's Return"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "prince-eric",
+    "nomeEn": "Prince Eric",
+    "filmeEn": "The Little Mermaid",
+    "missoes": [
+      {
+        "nomeEn": "Poor Unfortunate Prince"
+      },
+      {
+        "nomeEn": "Part of His World"
+      },
+      {
+        "nomeEn": "Back on the Waves"
+      },
+      {
+        "nomeEn": "The Mystical Crystal"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pumbaa",
+    "nomeEn": "Pumbaa",
+    "filmeEn": "The Lion King",
+    "missoes": [
+      {
+        "nomeEn": "Something's Off"
+      },
+      {
+        "nomeEn": "Fine Arts for Warthogs"
+      },
+      {
+        "nomeEn": "Down to Earth"
+      },
+      {
+        "nomeEn": "The Infestation Part 2"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "ralph",
+    "nomeEn": "Ralph",
+    "filmeEn": "Wreck-It Ralph",
+    "missoes": [
+      {
+        "nomeEn": "Bad-Anon: Valley Chapter"
+      },
+      {
+        "nomeEn": "Mini-game Mayhem"
+      },
+      {
+        "nomeEn": "Green Monster, Inc."
+      },
+      {
+        "nomeEn": "Ralph Breaks the Valley"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "remy",
+    "nomeEn": "Remy",
+    "filmeEn": "Ratatouille",
+    "missoes": [
+      {
+        "nomeEn": "A Restaurant Makeover"
+      },
+      {
+        "nomeEn": "Remy's Recipe Book"
+      },
+      {
+        "nomeEn": "The Price of Fame"
+      },
+      {
+        "nomeEn": "The Unknown Flavor"
+      },
+      {
+        "nomeEn": "A Three-Course Thank-You"
+      },
+      {
+        "nomeEn": "Bon Appétit!"
+      },
+      {
+        "nomeEn": "A Taste for Literature"
+      },
+      {
+        "nomeEn": "Chaos in the Kitchen"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sadness",
+    "nomeEn": "Sadness",
+    "filmeEn": "Inside Out",
+    "missoes": [
+      {
+        "nomeEn": "Storm's A-Brewin'!"
+      },
+      {
+        "nomeEn": "The Fortress of Saditude"
+      },
+      {
+        "nomeEn": "The Big Worry"
+      },
+      {
+        "nomeEn": "Create a Bear"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sally",
+    "nomeEn": "Sally",
+    "filmeEn": "The Nightmare Before Christmas",
+    "missoes": [
+      {
+        "nomeEn": "Uncanny Romance"
+      },
+      {
+        "nomeEn": "Decay to Grow"
+      },
+      {
+        "nomeEn": "Patchwork Party"
+      },
+      {
+        "nomeEn": "Preposterous Premonitions"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "scar",
+    "nomeEn": "Scar",
+    "filmeEn": "The Lion King",
+    "missoes": [
+      {
+        "nomeEn": "Friends Aren't Food"
+      },
+      {
+        "nomeEn": "Breaking Bones"
+      },
+      {
+        "nomeEn": "The Circle of Life"
+      },
+      {
+        "nomeEn": "The Making of a Monarch"
+      },
+      {
+        "nomeEn": "A Holiday Treat for Scar"
+      },
+      {
+        "nomeEn": "Scar's Campaign: A Suspicious Stew"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "scrooge-mcduck",
+    "nomeEn": "Scrooge McDuck",
+    "filmeEn": "Mickey & Friends",
+    "missoes": [
+      {
+        "nomeEn": "Dreamlight Valley Economy 101"
+      },
+      {
+        "nomeEn": "The Haunting of Dreamlight Valley"
+      },
+      {
+        "nomeEn": "Customers Know Best"
+      },
+      {
+        "nomeEn": "A Forgotten Combination"
+      },
+      {
+        "nomeEn": "What's Bad for the Business"
+      },
+      {
+        "nomeEn": "The Treasure Hunt"
+      },
+      {
+        "nomeEn": "The Treasure Hunt Part 2"
+      },
+      {
+        "nomeEn": "A Garden in the Desert"
+      },
+      {
+        "nomeEn": "Village Project: Gear Loose and Fancy Free"
+      },
+      {
+        "nomeEn": "Mannequin Madness"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "simba",
+    "nomeEn": "Simba",
+    "filmeEn": "The Lion King",
+    "missoes": [
+      {
+        "nomeEn": "Hakuna Matata"
+      },
+      {
+        "nomeEn": "The Great Gathering"
+      },
+      {
+        "nomeEn": "Seed of Memories"
+      },
+      {
+        "nomeEn": "The Dreamlight Grove"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "stitch",
+    "nomeEn": "Stitch",
+    "filmeEn": "Lilo & Stitch",
+    "missoes": [
+      {
+        "nomeEn": "Goodness Level Check"
+      },
+      {
+        "nomeEn": "Very Sleepy Stitch"
+      },
+      {
+        "nomeEn": "Stitch's Hobby"
+      },
+      {
+        "nomeEn": "Making Music"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "sulley",
+    "nomeEn": "Sulley",
+    "filmeEn": "Monsters, Inc.",
+    "missoes": [
+      {
+        "nomeEn": "Monster Movie Night"
+      },
+      {
+        "nomeEn": "Villager of the Month"
+      },
+      {
+        "nomeEn": "The Power of Knowledge"
+      },
+      {
+        "nomeEn": "The Scavenger Hunt"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "the-beast",
+    "nomeEn": "The Beast",
+    "filmeEn": "Beauty and the Beast",
+    "missoes": [
+      {
+        "nomeEn": "The Beast with No Bite"
+      },
+      {
+        "nomeEn": "Be Our Friend"
+      },
+      {
+        "nomeEn": "The Crown or the Claw"
+      },
+      {
+        "nomeEn": "A Gift in Crimson"
+      },
+      {
+        "nomeEn": "Belle's Enchanted Day"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "the-forgotten",
+    "nomeEn": "The Forgotten",
+    "filmeEn": "Dreamlight Valley",
+    "missoes": [
+      {
+        "nomeEn": "The Magic in Everything"
+      },
+      {
+        "nomeEn": "Acts of Care"
+      },
+      {
+        "nomeEn": "Poetic License"
+      },
+      {
+        "nomeEn": "A Forgotten Name"
+      },
+      {
+        "nomeEn": "Continue?"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tiana",
+    "nomeEn": "Tiana",
+    "filmeEn": "The Princess and the Frog",
+    "missoes": [
+      {
+        "nomeEn": "Back from the Bayou"
+      },
+      {
+        "nomeEn": "Little Louis's Big Break"
+      },
+      {
+        "nomeEn": "Dreamlight Gastronomy"
+      },
+      {
+        "nomeEn": "Villagers on Parade"
+      },
+      {
+        "nomeEn": "Slow and Steady"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "timon",
+    "nomeEn": "Timon",
+    "filmeEn": "The Lion King",
+    "missoes": [
+      {
+        "nomeEn": "Old Enemies"
+      },
+      {
+        "nomeEn": "Curious About Critters"
+      },
+      {
+        "nomeEn": "The Timon Talk"
+      },
+      {
+        "nomeEn": "The Infestation Part 1"
+      },
+      {
+        "nomeEn": "The Infestation Part 3"
+      },
+      {
+        "nomeEn": "Drawings?"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "tramp",
+    "nomeEn": "Tramp",
+    "filmeEn": "Lady and the Tramp",
+    "missoes": [
+      {
+        "nomeEn": "Not Your Average Squeaky Toy"
+      },
+      {
+        "nomeEn": "Cleanliness Is Next to Dogliness"
+      },
+      {
+        "nomeEn": "And How Did That Make You Feel?"
+      },
+      {
+        "nomeEn": "Canine Archaeology"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "ursula",
+    "nomeEn": "Ursula",
+    "filmeEn": "The Little Mermaid",
+    "missoes": [
+      {
+        "nomeEn": "Lair Sweet Lair"
+      },
+      {
+        "nomeEn": "Magic Moments"
+      },
+      {
+        "nomeEn": "The Ritual"
+      },
+      {
+        "nomeEn": "A Deal with Ursula"
+      },
+      {
+        "nomeEn": "Villager of the Month: Ursula"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "vanellope",
+    "nomeEn": "Vanellope",
+    "filmeEn": "Wreck-It Ralph",
+    "missoes": [
+      {
+        "nomeEn": "Faith, Trust, and Pixel Dust"
+      },
+      {
+        "nomeEn": "Extreme Biome Makeover"
+      },
+      {
+        "nomeEn": "Press Start"
+      },
+      {
+        "nomeEn": "Boss Up"
+      },
+      {
+        "nomeEn": "Questination Unknown"
+      },
+      {
+        "nomeEn": "A Holiday Treat for Vanellope"
+      },
+      {
+        "nomeEn": "Valley Visits!"
+      },
+      {
+        "nomeEn": "Vanellope: The Next Level"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "wall-e",
+    "nomeEn": "WALL·E",
+    "filmeEn": "WALL·E",
+    "missoes": [
+      {
+        "nomeEn": "It's Good to Be Home!"
+      },
+      {
+        "nomeEn": "Village Project: The Garden"
+      },
+      {
+        "nomeEn": "The Compressed Garbage Incident"
+      },
+      {
+        "nomeEn": "The Broken Memory"
+      },
+      {
+        "nomeEn": "A Friendly Exchange"
+      },
+      {
+        "nomeEn": "The Astronomy Club"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "woody",
+    "nomeEn": "Woody",
+    "filmeEn": "Toy Story",
+    "missoes": [
+      {
+        "nomeEn": "Failing Better"
+      },
+      {
+        "nomeEn": "A Bit of a Fixer Upper"
+      },
+      {
+        "nomeEn": "Wanted: Aliens"
+      },
+      {
+        "nomeEn": "The Illumination"
+      }
+    ],
+    "itensMissao": [],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker/blob/19ad374/index.html#CHARS",
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-05"
+  }
+]

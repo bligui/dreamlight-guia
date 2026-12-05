@@ -1,6 +1,7 @@
 // Camada única de acesso aos dados. Junta, nesta ordem:
-//   1. dados do DDV Tracker (data/ddvt/*.json)
-//   2. dados da wiki (data/wiki/*.json) — vencem o DDV Tracker quando o id é o mesmo
+//   1. dados do DDV Tracker (data/ddvt/*.json) — receitas conferidas com a wiki
+//   2. dados abertos do Dreamlight Valley Tracker do GitHub (data/dvt/*.json) — números de itens
+//   3. dados da wiki (data/wiki/*.json) — vencem tudo acima quando o id é o mesmo
 //   3. suas correções manuais (data/correcoes.json) — sempre vencem
 //   4. nomes em PT-BR do glossário (data/glossario.json)
 import itensWikiSo from '../../data/wiki/itens.json';
@@ -9,9 +10,11 @@ import genericosWikiSo from '../../data/wiki/genericos.json';
 
 const ddvt = import.meta.glob('../../data/ddvt/*.json', { eager: true, import: 'default' });
 const deDdvt = (n) => ddvt[`../../data/ddvt/${n}.json`] || [];
+const dvt = import.meta.glob('../../data/dvt/*.json', { eager: true, import: 'default' });
+const deDvt = (n, padrao = []) => dvt[`../../data/dvt/${n}.json`] || padrao;
 /** Junta duas fontes por id; a segunda vence. */
 const juntar = (a, b) => [...new Map([...a, ...b].map((r) => [r.id, r])).values()];
-const itensWiki = juntar(deDdvt('itens'), itensWikiSo);
+const itensWiki = juntar(juntar(deDdvt('itens'), deDvt('itens')), itensWikiSo);
 const receitasWiki = juntar(deDdvt('receitas'), receitasWikiSo);
 const genericosWiki = juntar(deDdvt('genericos'), genericosWikiSo);
 import patetaWiki from '../../data/wiki/pateta.json';
@@ -106,16 +109,26 @@ export function receitasComItem(item) {
 export const itensDoGenerico = (gid) => itens.filter((i) => i.categoria === gid);
 
 /** Bichinhos e personagens (arquivos opcionais até a coleta rodar). */
+const notasBichinhos = deDvt('bichinhos-notas', {});
 const opcional = import.meta.glob('../../data/wiki/{bichinhos,personagens}.json', { eager: true, import: 'default' });
 export const bichinhos = juntar(deDdvt('bichinhos'), opcional['../../data/wiki/bichinhos.json'] || [])
   .map((b) => ({
     ...b,
     nome: nome(b.nomeEn),
     comidaFavorita: b.comidaFavorita ? { ...b.comidaFavorita, nome: nome(b.comidaFavorita.nomeEn) } : null,
-    variantes: b.variantes.map((v) => ({ ...v, nome: nome(v.nomeEn), comidaFavorita: v.comidaFavoritaEn ? nome(v.comidaFavoritaEn) : null })),
+    variantes: b.variantes.map((v) => ({ ...v, nome: nome(v.nomeEn), comidaFavorita: v.comidaFavoritaEn ? nome(v.comidaFavoritaEn) : null, nota: notasBichinhos[v.id] || null })),
   }))
   .sort((a, b) => (biomaPorId[a.biomas[0]]?.ordem ?? 99) - (biomaPorId[b.biomas[0]]?.ordem ?? 99));
-export const personagensWiki = opcional['../../data/wiki/personagens.json'] || [];
+export const personagens = juntar(deDvt('personagens'), opcional['../../data/wiki/personagens.json'] || [])
+  .filter((p) => !p.removidoDaFonte)
+  .map((p) => ({
+    ...p,
+    nome: nome(p.nomeEn),
+    missoes: p.missoes.map((m) => ({ ...m, nome: nome(m.nomeEn) })),
+    itensMissao: (p.itensMissao || []).map((i) => ({ ...i, nome: nome(i.nomeEn), ingredientes: i.ingredientesEn.map((x) => nome(x.replace(/^d+s+/, ''))) })),
+  }))
+  .sort((a, b) => a.nome.pt.localeCompare(b.nome.pt, 'pt-BR'));
+export const personagensWiki = personagens;
 
 export const novidades =[...novidadesBase].sort((a, b) => b.data.localeCompare(a.data));
 

@@ -12,10 +12,10 @@
 // o glossário nunca tem termos revisados alterados; nada é apagado (marca removidoDaFonte).
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import vm from 'node:vm';
 import sharp from 'sharp';
 import { slug } from './lib/wikitext.mjs';
 import { BIOMAS_BASE } from './lib/mapas.mjs';
+import { lerLiteral } from './lib/literal.mjs';
 
 const RAIZ = path.resolve(import.meta.dirname, '..');
 const DATA = path.join(RAIZ, 'data');
@@ -50,36 +50,18 @@ async function bundle() {
   return js;
 }
 
-function fimDoLiteral(s, ini) {
-  let prof = 0, str = null;
-  for (let i = ini; i < s.length; i++) {
-    const c = s[i];
-    if (str) { if (c === '\\') { i++; continue; } if (c === str) str = null; continue; }
-    if (c === '"' || c === "'" || c === '`') { str = c; continue; }
-    if ('[{('.includes(c)) prof++;
-    else if (']})'.includes(c)) { prof--; if (prof === 0) return i + 1; }
-  }
-  return -1;
-}
-
-/** Devolve todos os arrays de objetos {id:...} do bundle, avaliados como dados puros. */
+/** Devolve todos os arrays de objetos {id:...} do bundle, lidos como dados (nada é executado). */
 function arraysDeDados(src) {
-  const vals = {};
-  const proxy = new Proxy(vals, {
-    has: (t, k) => typeof k === 'string' && !(k in globalThis),
-    get: (t, k) => (k === Symbol.unscopables ? undefined : k in t ? t[k] : `$ref:${String(k)}`),
-  });
-  const ctx = vm.createContext({ __p: proxy });
-  const avaliar = (lit) => vm.runInContext(`with(__p){(${lit})}`, ctx, { timeout: 2000 });
-  // constantes simples usadas dentro dos arrays (horários, textos, Y=(...a)=>a)
-  const reDef = /[,{;\s]([A-Za-z_$][\w$]{0,3})=(\[\[[\d,\[\]]*\]\]|null|"(?:[^"\\]|\\.)*"|\(\.\.\.a\)=>a)(?=[,;])/g;
-  for (const m of src.matchAll(reDef)) { try { vals[m[1]] = avaliar(m[2]); } catch {} }
+  // constantes simples usadas dentro dos arrays (horários e textos)
+  const nomes = {};
+  const reDef = /[,{;\s]([A-Za-z_$][\w$]{0,3})=(?=\[\[|null[,;]|")/g;
+  for (const m of src.matchAll(reDef)) {
+    try { nomes[m[1]] = lerLiteral(src, m.index + m[0].length).valor; } catch {}
+  }
   const out = [];
   for (const m of src.matchAll(/[,{;\s]([A-Za-z_$][\w$]{0,3})=\[\{id:"/g)) {
     const ini = m.index + m[0].length - '[{id:"'.length;
-    const fim = fimDoLiteral(src, ini);
-    if (fim < 0) continue;
-    try { const a = avaliar(src.slice(ini, fim)); if (Array.isArray(a) && a.length >= 3) out.push(a); } catch {}
+    try { const a = lerLiteral(src, ini, { nomes }).valor; if (Array.isArray(a) && a.length >= 3) out.push(a); } catch {}
   }
   return out;
 }
