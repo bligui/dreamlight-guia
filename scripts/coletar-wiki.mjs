@@ -188,7 +188,7 @@ async function coletarItem(titulo) {
     horario: null,
     plataformas: null,
     imagem: imagemDe('itens', id, ib.image),
-    fonte: { nome: 'Dreamlight Valley Wiki', url: p.url, revisao: p.revid, licenca: 'CC BY-SA' },
+    fonte: { nome: 'Dreamlight Valley Wiki', url: p.url, revisao: p.revid, licenca: 'CC BY-NC-SA 4.0' },
     verificadoEm: HOJE,
   };
 }
@@ -221,7 +221,7 @@ async function coletarReceita(titulo) {
     desbloqueio: textoDesbloqueio ? { tipo: 'especial', notaEn: clean(textoDesbloqueio) } : { tipo: 'cozinhar' },
     plataformas: null,
     imagem: imagemDe('receitas', id, ib.image),
-    fonte: { nome: 'Dreamlight Valley Wiki', url: p.url, revisao: p.revid, licenca: 'CC BY-SA' },
+    fonte: { nome: 'Dreamlight Valley Wiki', url: p.url, revisao: p.revid, licenca: 'CC BY-NC-SA 4.0' },
     verificadoEm: HOJE,
   };
 }
@@ -259,7 +259,7 @@ async function coletarBarracasPateta() {
     sementes.forEach((x) => registrarTermo(x.semente, null));
     out.push({ bioma, sementes, rotativos });
   }
-  return { fonte: { nome: 'Dreamlight Valley Wiki', url: p.url, revisao: p.revid, licenca: 'CC BY-SA' }, verificadoEm: HOJE, barracas: out };
+  return { fonte: { nome: 'Dreamlight Valley Wiki', url: p.url, revisao: p.revid, licenca: 'CC BY-NC-SA 4.0' }, verificadoEm: HOJE, barracas: out };
 }
 
 // ---------- mesclagem segura ----------

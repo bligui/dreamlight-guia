@@ -4,7 +4,7 @@ Guia **de fã, não oficial**, de Disney Dreamlight Valley em português do Bras
 
 Site: https://bligui.github.io/dreamlight-guia/
 
-> Sem vínculo com a Disney ou a Gameloft. Nomes e imagens do jogo pertencem aos seus donos. Textos baseados na [Dreamlight Valley Wiki](https://dreamlightvalleywiki.com/) (CC BY-SA 4.0).
+> Sem vínculo com a Disney ou a Gameloft. Nomes e imagens do jogo pertencem aos seus donos. Textos baseados na [Dreamlight Valley Wiki](https://dreamlightvalleywiki.com/) (CC BY-NC-SA 4.0).
 
 ## Por que Astro
 

@@ -18,7 +18,7 @@ const opts = { usarCache };
 
 const lerJson = async (a, p) => { try { return JSON.parse(await fs.readFile(a, 'utf8')); } catch { return p; } };
 const gravarJson = async (a, o) => { await fs.mkdir(path.dirname(a), { recursive: true }); await fs.writeFile(a, JSON.stringify(o, null, 2) + '\n'); };
-const fonteDe = (p) => ({ nome: 'Dreamlight Valley Wiki', url: p.url, revisao: p.revid, licenca: 'CC BY-SA' });
+const fonteDe = (p) => ({ nome: 'Dreamlight Valley Wiki', url: p.url, revisao: p.revid, licenca: 'CC BY-NC-SA 4.0' });
 
 // ---------- glossário (mesma regra do coletor principal) ----------
 const glossarioArq = path.join(DATA, 'glossario.json');
