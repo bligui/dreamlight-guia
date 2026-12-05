@@ -7,7 +7,7 @@ import { biomas, receitas, itens, itemPorId, numero, LUZ } from '../lib/dados.js
 // Biomas na ordem de custo, com o valor que está nos dados do site.
 const ordemBiomas = [...biomas].sort((a, b) => a.ordem - b.ordem);
 
-// Receitas que dão mais lucro usando só ingredientes à venda (mesma conta do ranking).
+// Receitas que dão mais lucro usando só ingredientes à venda .
 const precoItem = (it) => {
   const p = (it?.compras || []).map((c) => c.preco).filter((x) => x != null);
   return p.length ? Math.min(...p) : null;
@@ -71,7 +71,7 @@ const secoes = [
       <ul class="passos">
         <li><strong>Comer recupera energia.</strong> Frutas e vegetais crus dão pouco. Pratos cozidos dão muito mais, por isso vale cozinhar mesmo receitas simples.</li>
         <li><strong>Não desperdice comida boa.</strong> Comer com a barra quase cheia joga energia fora. Coma quando ela estiver baixa.</li>
-        <li><strong>Para saber quanto cada prato recupera,</strong> veja o <a href={url('receitas/ranking/')}>ranking por energia</a>.</li>
+        <li><strong>Para saber quanto cada prato recupera,</strong> abra <a href={url('receitas/')}>Receitas</a> e ordene por “Mais energia”.</li>
       </ul>
     </section>
 
@@ -108,7 +108,7 @@ const secoes = [
             <ul>
               {lucrativas.map(({ r, lucro }) => <li><a href={url(`receitas/${r.id}/`)}>{r.nome.pt}</a>: cerca de {numero(lucro)} moedas de lucro por prato</li>)}
             </ul>
-            <a href={url('receitas/ranking/')}>Ver o ranking completo →</a>
+            <a href={url('receitas/')}>Ver todas as receitas →</a>
           </div>
         </div>
       )}
@@ -138,8 +138,7 @@ const secoes = [
       <h2><Icone nome="livro" /> Ferramentas do site para o dia a dia</h2>
       <ul class="ferramentas">
         <li><a href={url('receitas/cozinhar/')}><strong>O que dá para cozinhar</strong><span>Marque o que tem no baú e veja as receitas possíveis.</span></a></li>
-        <li><a href={url('receitas/ranking/')}><strong>Ranking de receitas</strong><span>As que mais dão moedas, lucro e energia.</span></a></li>
-        <li><a href={url('lista-de-compras/')}><strong>Lista de compras</strong><span>Some os ingredientes das receitas que vai fazer.</span></a></li>
+        <li><a href={url('receitas/')}><strong>Receitas</strong><span>Ordene por energia ou por preço de venda.</span></a></li>
         <li><a href={url('bichinhos/')}><strong>Bichinhos</strong><span>Comida favorita e horário de cada um para domar.</span></a></li>
         <li><a href={url('meu-vale/')}><strong>Meu Vale</strong><span>Seus favoritos e seu progresso.</span></a></li>
       </ul>

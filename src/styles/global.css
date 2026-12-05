@@ -494,3 +494,31 @@ a.celula-item:hover { color: var(--accent); }
 .filtro-campo { display: flex; flex-direction: column; gap: 4px; min-width: 170px; flex: 1 1 170px; max-width: 280px; }
 .filtro-campo .seletor { width: 100%; }
 .filtros__opcoes { display: flex; flex-wrap: wrap; gap: 8px 18px; flex-basis: 100%; }
+
+/* Botão redondo "Meu Vale" no topo */
+.botao-conta { text-decoration: none; background: linear-gradient(135deg, var(--p-indigo), var(--p-twilight)); color: #fff; border-color: transparent; }
+.botao-conta:hover { color: #fff; }
+.botao-conta[aria-current='page'] { box-shadow: 0 0 0 3px var(--accent-soft); }
+
+/* Abas (ingredientes / itens) */
+.abas { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); margin-bottom: 4px; }
+.aba { font: inherit; font-weight: 800; font-size: .95rem; padding: 8px 18px; border-radius: 999px; border: 0; background: transparent; color: var(--ink-2); cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.aba span { font-size: .78rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--surface); color: var(--ink-3); }
+.aba[aria-selected='true'] { background: linear-gradient(135deg, var(--p-indigo), var(--p-twilight)); color: #fff; }
+.aba[aria-selected='true'] span { background: rgba(255,255,255,.2); color: #fff; }
+
+/* Ficha de item: notas com o mesmo recuo das outras linhas */
+.detalhe__vitrine > .nota-conferir { margin: 0; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+/* Itens ainda sem ícone: inicial no lugar da foto, no mesmo tamanho */
+.sem-foto { width: 58%; max-width: 112px; aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%;
+  font-family: var(--fonte-titulo, inherit); font-size: 2.4rem; font-weight: 800; color: #fff;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--tom, var(--p-twilight)) 70%, var(--p-indigo)), var(--p-lavender)); opacity: .85; }
+.sem-foto--grande { width: 46%; max-width: 160px; font-size: 3.6rem; }
+
+/* Fotos de biomas e personagens (quando existem) */
+.card-bioma--foto { min-height: 220px; color: #fff; }
+.card-bioma--foto::before { background: linear-gradient(180deg, transparent 30%, rgb(5 7 26 / 85%)), var(--foto) center / cover; }
+.card-bioma--foto p { color: rgb(255 255 255 / 85%); }
+.card-bioma--foto .ordem { opacity: .5; }
+.cabecalho-bioma--foto { background: linear-gradient(90deg, var(--bg-2) 35%, color-mix(in srgb, var(--bg-2) 40%, transparent)), var(--foto) center / cover; }
+.personagem__avatar--foto { object-fit: cover; padding: 0; }

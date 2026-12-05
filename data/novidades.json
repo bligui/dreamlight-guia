@@ -1,6 +1,20 @@
 [
   {
     "data": "2026-12-05",
+    "titulo": "Ingredientes e itens separados, novas ordenações e menu mais limpo",
+    "tipo": "site",
+    "itens": [
+      "A página de itens agora tem duas abas, como no jogo: Ingredientes e Itens.",
+      "Itens e receitas podem ser ordenados por mais ou menos moedas, mais ou menos energia e ordem alfabética (A–Z ou Z–A).",
+      "Meu Vale virou um botão redondo no topo, ao lado do modo claro/escuro.",
+      "O guia para iniciantes saiu do menu e foi para o fim da página inicial.",
+      "Saíram a lista de compras e o ranking de receitas.",
+      "Itens ainda sem ícone mostram a inicial no lugar da foto."
+    ],
+    "fonte": null
+  },
+  {
+    "data": "2026-12-05",
     "titulo": "Guia para iniciantes",
     "tipo": "site",
     "itens": [

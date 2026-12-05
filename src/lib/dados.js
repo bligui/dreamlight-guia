@@ -150,3 +150,7 @@ export function formatarTempo(min) {
 }
 
 export const numero = (n) => (n == null ? '—' : n.toLocaleString('pt-BR'));
+
+// Como no jogo: comida (dá para cozinhar ou comer) é "ingrediente"; o resto é "item".
+const CATEGORIAS_INGREDIENTE = ['peixe', 'fruta', 'vegetal', 'especiaria', 'laticinio', 'fruto-do-mar', 'adocante', 'grao', 'noz', 'gelo', 'carne'];
+export const tipoItem = (i) => (CATEGORIAS_INGREDIENTE.includes(i.categoria) || (!i.categoria && i.energia > 0) ? 'ingrediente' : 'item');

@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { url } from '../../lib/config.js';
 import { biomas, numero, LUZ } from '../../lib/dados.js';
+import { fotoBioma } from '../../lib/fotos.js';
 ---
 <Base titulo="Biomas" descricao="Os oito biomas do jogo base de Disney Dreamlight Valley: o que coletar, pescar, minerar e comprar em cada um.">
   <div class="container">
@@ -11,7 +12,7 @@ import { biomas, numero, LUZ } from '../../lib/dados.js';
     </header>
     <div class="grade grade--larga">
       {biomas.map((b) => (
-        <a class="card card-bioma entrar" href={url(`biomas/${b.id}/`)} style={`--tom:${b.cor}`}>
+        <a class={`card card-bioma entrar${fotoBioma(b.id) ? ' card-bioma--foto' : ''}`} href={url(`biomas/${b.id}/`)} style={`--tom:${b.cor}${fotoBioma(b.id) ? `;--foto:url(${fotoBioma(b.id)})` : ''}`}>
           <span class="ordem">{b.ordem}</span>
           <h3>{b.nome.pt}</h3>
           <p>{b.desbloqueio.luzDosSonhos ? `${numero(b.desbloqueio.luzDosSonhos)} de ${LUZ.pt}` : 'Aberto desde o começo'}</p>

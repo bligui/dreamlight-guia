@@ -8,7 +8,7 @@ const tons = { entrada: '#7fa6e6', 'prato-principal': '#687cc8', sobremesa: '#d8
 ---
 <a class="card entrar" href={url(`receitas/${receita.id}/`)} style={`--tom:${tons[receita.categoria] || '#aeb3e3'}`}
   data-filtravel data-categoria={receita.categoria} data-estrelas={receita.estrelas}
-  data-nome={receita.nome.pt} data-venda={receita.precoVenda} data-energia={receita.energia}>
+  data-nome={receita.nome.pt} data-venda={receita.precoVenda ?? ''} data-energia={receita.energia ?? ''}>
   <div class="card__foto">
     {receita.imagem && <img src={urlImagem(receita.imagem)} alt="" width="112" height="112" loading="lazy" decoding="async" />}
     <div class="card__cantos"><Valor tipo="estrelas" valor={receita.estrelas} /><SeloTraducao nome={receita.nome} mini /></div>

@@ -2,7 +2,8 @@
 // Filtro genérico para grades de cards.
 // Listas: <select data-filtro="categoria"> com <option value="">Todas</option> (valor vazio = todos)
 // Campos de lista nos cards (ex.: data-biomas="a b") combinam por "contém".
-// Ordenação: <select data-ordenar> com valores "nome", "venda", "energia".
+// Ordenação: <select data-ordenar> com valores "campo:direção", ex.: "nome:az", "venda:mais", "energia:menos".
+// Cards sem o valor (campo vazio) vão sempre para o fim.
 ---
 <script>
   document.querySelectorAll('[data-grade-filtravel]').forEach((raiz) => {
@@ -33,13 +34,35 @@
       estado[sel.dataset.filtro] = sel.value;
     });
 
-    raiz.querySelector('[data-ordenar]')?.addEventListener('change', (ev) => {
-      const campo = ev.target.value;
-      const ord = [...cards].sort((a, b) => campo === 'nome'
-        ? a.dataset.nome.localeCompare(b.dataset.nome, 'pt-BR')
-        : Number(b.dataset[campo]) - Number(a.dataset[campo]));
+    const ordenar = (valor) => {
+      const [campo, dir] = valor.split(':');
+      const num = (c) => (c.dataset[campo] === '' || c.dataset[campo] == null ? null : Number(c.dataset[campo]));
+      const ord = [...cards].sort((a, b) => {
+        if (campo === 'nome') return (dir === 'za' ? -1 : 1) * a.dataset.nome.localeCompare(b.dataset.nome, 'pt-BR');
+        const va = num(a), vb = num(b);
+        if (va == null || vb == null) return (va == null) - (vb == null) || a.dataset.nome.localeCompare(b.dataset.nome, 'pt-BR');
+        return (dir === 'menos' ? va - vb : vb - va) || a.dataset.nome.localeCompare(b.dataset.nome, 'pt-BR');
+      });
       ord.forEach((c) => grade.appendChild(c));
-    });
+    };
+    // Abas (ex.: ingredientes / itens): filtram pelo campo "tipo" e escondem as opções de outra aba.
+    const abas = [...raiz.querySelectorAll('[data-aba]')];
+    const escolherAba = (aba) => {
+      estado.tipo = aba.dataset.aba;
+      abas.forEach((a) => a.setAttribute('aria-selected', String(a === aba)));
+      raiz.querySelectorAll('option[data-tipo]').forEach((o) => {
+        o.hidden = o.dataset.tipo !== estado.tipo;
+        const sel = o.parentElement;
+        if (o.hidden && sel.value === o.value) { sel.value = ''; estado[sel.dataset.filtro] = ''; }
+      });
+      aplicar();
+    };
+    abas.forEach((a) => a.addEventListener('click', () => { escolherAba(a); history.replaceState(null, '', '#' + a.dataset.aba); }));
+    if (abas.length) escolherAba(abas.find((a) => location.hash === '#' + a.dataset.aba) || abas[0]);
+
+    const seletorOrdem = raiz.querySelector('[data-ordenar]');
+    seletorOrdem?.addEventListener('change', (ev) => ordenar(ev.target.value));
+    if (seletorOrdem) ordenar(seletorOrdem.value);
     aplicar();
   });
 </script>

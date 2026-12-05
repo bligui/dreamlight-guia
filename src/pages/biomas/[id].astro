@@ -5,6 +5,7 @@ import Valor from '../../components/Valor.astro';
 import SeloTraducao from '../../components/SeloTraducao.astro';
 import SeloVerificado from '../../components/SeloVerificado.astro';
 import { url, urlImagem } from '../../lib/config.js';
+import { fotoBioma } from '../../lib/fotos.js';
 import { biomas, biomaPorId, itens, itemPorId, barracaPorBioma, fontePateta, numero, LUZ, lagoPt } from '../../lib/dados.js';
 
 export function getStaticPaths() {
@@ -19,9 +20,10 @@ const grupos = [
   { titulo: 'Para plantar', icone: 'semente', lista: aqui.filter((i) => i.origens.includes('jardinagem')) },
 ];
 const barraca = barracaPorBioma[bioma.id];
+const foto = fotoBioma(bioma.id);
 ---
 <Base titulo={bioma.nome.pt} descricao={`${bioma.nome.pt} em Disney Dreamlight Valley: o que coletar, pescar, minerar e comprar na barraca do Pateta.`}>
-  <header class="cabecalho-bioma" style={`--tom:${bioma.cor}`}>
+  <header class={`cabecalho-bioma${foto ? ' cabecalho-bioma--foto' : ''}`} style={`--tom:${bioma.cor}${foto ? `;--foto:url(${foto})` : ''}`}>
     <div class="container">
       <nav class="migalhas" aria-label="Você está em"><a href={url()}>Início</a> › <a href={url('biomas/')}>Biomas</a> › <span>{bioma.nome.pt}</span></nav>
       <h1>{bioma.nome.pt}</h1>

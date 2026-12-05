@@ -25,7 +25,7 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
     <div class="detalhe">
       <aside class="detalhe__vitrine" style={tom ? `--tom:${tom}` : undefined}>
         <div class="detalhe__foto">
-          {item.imagem && <img src={urlImagem(item.imagem)} alt={item.nome.pt} width="128" height="128" />}
+          {item.imagem ? <img src={urlImagem(item.imagem)} alt={item.nome.pt} width="128" height="128" /> : <span class="sem-foto sem-foto--grande" aria-hidden="true">{item.nome.pt.charAt(0)}</span>}
         </div>
         <dl class="detalhe__fatos">
           <div class="fato"><dt>Venda{conferir('precoVenda')}</dt><dd><Valor tipo="moeda" valor={item.precoVenda} />{item.precoVenda == null && '—'}</dd></div>

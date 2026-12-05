@@ -13,7 +13,6 @@ const menu = [
   ['biomas/', 'Biomas'],
   ['bichinhos/', 'Bichinhos'],
   ['personagens/', 'Personagens'],
-  ['guia/', 'Iniciantes'],
   ['atualizacoes/', 'Atualizações'],
 ];
 const ativo = (href) => caminho.startsWith(url(href));
@@ -56,6 +55,7 @@ const ativo = (href) => caminho.startsWith(url(href));
       </nav>
       <div class="topo__acoes">
         {!semBusca && <Busca id="busca-topo" />}
+        <a class="botao-icone botao-conta" href={url('meu-vale/')} aria-label="Meu Vale: favoritos e progresso" title="Meu Vale" aria-current={ativo('meu-vale/') ? 'page' : undefined}><Icone nome="usuario" /></a>
         <button class="botao-icone" type="button" id="tema" aria-label="Alternar modo claro/escuro" title="Modo claro/escuro">
           <Icone nome="lua" class="so-claro" /><Icone nome="sol" class="so-escuro" />
         </button>
@@ -82,8 +82,7 @@ const ativo = (href) => caminho.startsWith(url(href));
           <ul>
             {menu.slice(0, 4).map(([href, rot]) => <li><a href={url(href)}>{rot}</a></li>)}
             <li><a href={url('receitas/cozinhar/')}>O que dá para cozinhar</a></li>
-            <li><a href={url('receitas/ranking/')}>Ranking de receitas</a></li>
-            <li><a href={url('lista-de-compras/')}>Lista de compras</a></li>
+            <li><a href={url('guia/')}>Guia para iniciantes</a></li>
             <li><a href={url('meu-vale/')}>Meu Vale (favoritos e progresso)</a></li>
             <li><a href={url('novidades/')}>Novidades do site</a></li>
             <li><a href={url('sobre/')}>Sobre e créditos</a></li>

@@ -14,7 +14,8 @@
     "importar:ddvt": "node scripts/importar-ddvt.mjs",
     "importar:dvt": "node scripts/importar-dvt.mjs",
     "conferir": "node scripts/conferir-fontes.mjs",
-    "icones": "node scripts/gerar-icones.mjs"
+    "icones": "node scripts/gerar-icones.mjs",
+    "fotos": "node scripts/importar-fotos.mjs"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.6",

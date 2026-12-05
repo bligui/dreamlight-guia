@@ -1,11 +1,11 @@
-// Dados pessoais de quem usa o site (favoritos, checklist, lista de compras).
+// Dados pessoais de quem usa o site (favoritos e checklist).
 // Ficam só neste aparelho, no localStorage. Nada é enviado para lugar nenhum.
 
 export type Lista = 'fav' | 'feito';
-type Estado = { fav: Record<string, 1>; feito: Record<string, 1>; compras: Record<string, number>; marcadosCompra: Record<string, 1> };
+type Estado = { fav: Record<string, 1>; feito: Record<string, 1> };
 
 const CHAVE = 'guia:pessoal';
-const vazio = (): Estado => ({ fav: {}, feito: {}, compras: {}, marcadosCompra: {} });
+const vazio = (): Estado => ({ fav: {}, feito: {} });
 
 export function ler(): Estado {
   try { return { ...vazio(), ...JSON.parse(localStorage.getItem(CHAVE) || '{}') }; } catch { return vazio(); }
@@ -24,19 +24,6 @@ export function alternar(lista: Lista, chave: string) {
   return !!e[lista][chave];
 }
 
-export const compras = () => ler().compras;
-export function definirCompra(receita: string, qtd: number) {
-  const e = ler();
-  if (qtd > 0) e.compras[receita] = Math.min(99, Math.round(qtd)); else delete e.compras[receita];
-  gravar(e);
-}
-export function limparCompras() { const e = ler(); e.compras = {}; e.marcadosCompra = {}; gravar(e); }
-export const marcadoCompra = (k: string) => !!ler().marcadosCompra[k];
-export function alternarMarcadoCompra(k: string) {
-  const e = ler();
-  if (e.marcadosCompra[k]) delete e.marcadosCompra[k]; else e.marcadosCompra[k] = 1;
-  gravar(e);
-}
 
 /** Exporta/importa tudo como texto (backup manual). */
 export const exportar = () => JSON.stringify(ler());
