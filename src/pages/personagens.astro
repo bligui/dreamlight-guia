@@ -4,6 +4,7 @@ import Icone from '../components/Icone.astro';
 import SeloTraducao from '../components/SeloTraducao.astro';
 import SeloVerificado from '../components/SeloVerificado.astro';
 import BotaoReportar from '../components/BotaoReportar.astro';
+import BotoesPessoais from '../components/BotoesPessoais.astro';
 import { personagens } from '../lib/dados.js';
 
 // Títulos dos filmes no Brasil
@@ -53,7 +54,7 @@ const inicial = (n) => n.replace(/^(O|A|Os|As|Pato|Tio|Príncipe|Mamãe|Fada)\s+
             {p.nome.en !== p.nome.pt && <p class="nome-en">Em inglês: {p.nome.en}</p>}
             <h3>Missões de amizade</h3>
             <ol class="missoes">
-              {p.missoes.map((m) => <li><span>{m.nome.pt}</span>{!m.nome.oficial && m.nome.pt !== m.nome.en && <small class="nome-en"> ({m.nome.en})</small>}</li>)}
+              {p.missoes.map((m) => <li>{m.nome.pt}</li>)}
             </ol>
             {p.itensMissao.length > 0 && (
               <>
@@ -65,7 +66,7 @@ const inicial = (n) => n.replace(/^(O|A|Os|As|Pato|Tio|Príncipe|Mamãe|Fada)\s+
             )}
             <div style="display:flex;justify-content:space-between;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center">
               <span style="font-size:.85rem;color:var(--ink-3)">Fonte: <a href={p.fonte.url} target="_blank" rel="noopener">{p.fonte.nome}</a>{p.fonte.licenca && ` (${p.fonte.licenca})`}</span>
-              <BotaoReportar tipo="personagem" id={p.id} nome={p.nome.pt} />
+              <div style="display:flex;gap:8px;flex-wrap:wrap"><BotoesPessoais tipo="personagem" id={p.id} /><BotaoReportar tipo="personagem" id={p.id} nome={p.nome.pt} /></div>
             </div>
           </div>
         </details>

@@ -4,6 +4,7 @@ import Icone from '../components/Icone.astro';
 import SeloTraducao from '../components/SeloTraducao.astro';
 import SeloVerificado from '../components/SeloVerificado.astro';
 import BotaoReportar from '../components/BotaoReportar.astro';
+import BotoesPessoais from '../components/BotoesPessoais.astro';
 import { url, urlImagem } from '../lib/config.js';
 import { bichinhos, biomaPorId, itemPorId } from '../lib/dados.js';
 const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['qui', 'Qui'], ['sex', 'Sex'], ['sab', 'Sáb']];
@@ -50,10 +51,11 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
           {b.variantes.length > 0 && (
             <div class="tabela-wrap" style="margin-top:14px">
               <table class="agenda">
-                <thead><tr><th>Cor</th>{!b.comidaFavorita && <th>Comida favorita</th>}{DIAS.map(([, d]) => <th>{d}</th>)}</tr></thead>
+                <thead><tr><th><span class="sr-only">Já domei</span></th><th>Cor</th>{!b.comidaFavorita && <th>Comida favorita</th>}{DIAS.map(([, d]) => <th>{d}</th>)}</tr></thead>
                 <tbody>
                   {b.variantes.map((v) => (
                     <tr>
+                      <td><button type="button" class="botao-icone botao-pessoal check-bichinho" data-pessoal="feito" data-chave={`bichinho:${v.id}`} aria-pressed="false" title="Já domei esta cor (fica salvo neste aparelho)" aria-label={`Já domei: ${v.nome.pt}`}><Icone nome="check" /></button></td>
                       <td><span class="celula-item">{v.imagem && <img src={urlImagem(v.imagem)} alt="" width="36" height="36" loading="lazy" />}{v.nome.pt}{v.nota && <span class="marca-divergencia" title={v.nota}> *</span>}</span></td>
                       {!b.comidaFavorita && <td>{v.comidaFavorita?.pt || '—'}</td>}
                       {DIAS.map(([k]) => <td class:list={{ off: !v.agenda[k] }}>{v.agenda[k] || '—'}</td>)}
@@ -70,7 +72,7 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
           )}
           <div style="display:flex;justify-content:space-between;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center">
             <span style="font-size:.85rem;color:var(--ink-3)">Fonte: <a href={b.fonte.url} target="_blank" rel="noopener">{b.fonte.nome}</a></span>
-            <BotaoReportar tipo="bichinho" id={b.id} nome={b.nome.pt} />
+            <div style="display:flex;gap:8px;flex-wrap:wrap"><BotoesPessoais tipo="bichinho" id={b.id} feito={false} /><BotaoReportar tipo="bichinho" id={b.id} nome={b.nome.pt} /></div>
           </div>
         </section>
       );
@@ -87,6 +89,8 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
   .favorita small { display: block; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); }
   .agenda td { font-size: .82rem; white-space: nowrap; }
   .agenda td.off { color: var(--ink-3); }
+  .check-bichinho { width: 32px; height: 32px; }
+  .check-bichinho svg { width: 16px; height: 16px; }
   .marca-divergencia { color: var(--warn); font-weight: 800; cursor: help; }
   .divergencias { margin: 10px 0 0; padding-left: 18px; font-size: .85rem; color: var(--ink-2); }
 </style>

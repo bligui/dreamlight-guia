@@ -1,6 +1,21 @@
 [
   {
     "data": "2026-12-05",
+    "titulo": "Meu Vale, lista de compras, ranking e modo offline",
+    "tipo": "site",
+    "itens": [
+      "Favoritos e “já tenho / já cozinhei / já domei” em receitas, itens, bichinhos e personagens.",
+      "Página Meu Vale: barras de progresso, seus favoritos e um backup para levar os dados para outro aparelho.",
+      "Lista de compras: escolha quantas vezes vai fazer cada receita e veja a soma dos ingredientes, onde conseguir e quanto custa.",
+      "Ranking de receitas por preço de venda, lucro e energia, com filtros.",
+      "Filtros de itens e receitas agora em listas suspensas.",
+      "O site funciona sem internet nas páginas que você já abriu e pode ser instalado no celular.",
+      "Saíram os avisos de “tradução não oficial”."
+    ],
+    "fonte": null
+  },
+  {
+    "data": "2026-12-05",
     "titulo": "Personagens e “o que dá para cozinhar”",
     "tipo": "site",
     "itens": [

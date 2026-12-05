@@ -1,0 +1,18 @@
+---
+// Botões "favorito" e "já fiz" (salvos só neste aparelho).
+// tipo: item | receita | bichinho | personagem
+import Icone from './Icone.astro';
+const { tipo, id, feito = null, mini = false } = Astro.props;
+const chave = `${tipo}:${id}`;
+const rotuloFeito = feito ?? { item: 'Já tenho', receita: 'Já cozinhei', bichinho: 'Já domei', personagem: 'Missões completas' }[tipo];
+---
+<div class:list={['pessoais', { 'pessoais--mini': mini }]}>
+  <button type="button" class="botao botao--pequeno botao-pessoal" data-pessoal="fav" data-chave={chave} aria-pressed="false" title="Favorito (fica salvo neste aparelho)">
+    <Icone nome="coracao" /> {!mini && <span>Favorito</span>}
+  </button>
+  {rotuloFeito && (
+    <button type="button" class="botao botao--pequeno botao-pessoal" data-pessoal="feito" data-chave={chave} aria-pressed="false" title={`${rotuloFeito} (fica salvo neste aparelho)`}>
+      <Icone nome="check" /> {!mini && <span>{rotuloFeito}</span>}
+    </button>
+  )}
+</div>

@@ -16,28 +16,15 @@ const origens = [...new Set(itens.flatMap((i) => i.origens))].sort((a, b) => ori
     </header>
 
     <section data-grade-filtravel data-singular="item" data-plural="itens">
-      <div class="filtros">
-        <div class="filtros__linha" role="group" aria-label="Filtrar por categoria">
-          <span class="filtros__rotulo">Categoria</span>
-          <button class="chip" data-filtro="categoria" data-valor="" aria-pressed="true">Todas</button>
-          {categorias.map((c) => <button class="chip" data-filtro="categoria" data-valor={c} aria-pressed="false">{categoriaPt(c).pt}</button>)}
-        </div>
-        <div class="filtros__linha" role="group" aria-label="Filtrar por bioma">
-          <span class="filtros__rotulo">Bioma</span>
-          <button class="chip" data-filtro="biomas" data-valor="" aria-pressed="true">Todos</button>
-          {biomas.map((b) => <button class="chip" data-filtro="biomas" data-valor={b.id} aria-pressed="false" style={`--tom:${b.cor}`}><i></i>{b.nome.pt}</button>)}
-        </div>
-        <div class="filtros__linha" role="group" aria-label="Filtrar por origem">
-          <span class="filtros__rotulo">Como obter</span>
-          <button class="chip" data-filtro="origens" data-valor="" aria-pressed="true">Tudo</button>
-          {origens.map((o) => <button class="chip" data-filtro="origens" data-valor={o} aria-pressed="false">{origemPt(o)}</button>)}
-          <label class="sr-only" for="ord">Ordenar</label>
-          <select id="ord" class="seletor" data-ordenar style="margin-left:auto">
-            <option value="nome">Ordem alfabética</option>
-            <option value="venda">Maior preço de venda</option>
-            <option value="energia">Mais energia</option>
-          </select>
-        </div>
+      <div class="filtros filtros--listas">
+        <label class="filtro-campo"><span class="filtros__rotulo">Categoria</span><select class="seletor" data-filtro="categoria"><option value="">Todas</option>{categorias.map((c) => <option value={c}>{categoriaPt(c).pt}</option>)}</select></label>
+        <label class="filtro-campo"><span class="filtros__rotulo">Bioma</span><select class="seletor" data-filtro="biomas"><option value="">Todos</option>{biomas.map((b) => <option value={b.id}>{b.nome.pt}</option>)}</select></label>
+        <label class="filtro-campo"><span class="filtros__rotulo">Como obter</span><select class="seletor" data-filtro="origens"><option value="">Tudo</option>{origens.map((o) => <option value={o}>{origemPt(o)}</option>)}</select></label>
+        <label class="filtro-campo"><span class="filtros__rotulo">Ordenar</span><select class="seletor" data-ordenar>
+          <option value="nome">Ordem alfabética</option>
+          <option value="venda">Maior preço de venda</option>
+          <option value="energia">Mais energia</option>
+        </select></label>
       </div>
       <p class="contagem" data-contagem aria-live="polite"></p>
       <div class="grade" data-grade>

@@ -5,6 +5,8 @@ import Valor from '../../components/Valor.astro';
 import SeloTraducao from '../../components/SeloTraducao.astro';
 import SeloVerificado from '../../components/SeloVerificado.astro';
 import BotaoReportar from '../../components/BotaoReportar.astro';
+import BotoesPessoais from '../../components/BotoesPessoais.astro';
+import AddCompras from '../../components/AddCompras.astro';
 import { url, urlImagem } from '../../lib/config.js';
 import { receitas, categoriaReceitaPt, itemPorId, itensDoGenerico, biomaPorId, origemPt } from '../../lib/dados.js';
 
@@ -42,6 +44,8 @@ const ondeAchar = (ing) => {
           <div class="fato"><dt>Tipo</dt><dd>{categoriaReceitaPt(receita.categoria).pt}</dd></div>
           <div class="fato"><dt>Ingredientes</dt><dd>{total}</dd></div>
         </dl>
+        <div class="detalhe__rodape" style="border-bottom:1px solid var(--line)"><BotoesPessoais tipo="receita" id={receita.id} /></div>
+        <AddCompras id={receita.id} />
         <div class="detalhe__rodape">
           <SeloVerificado data={receita.verificadoEm} fonte={receita.fonte} />
           <BotaoReportar tipo="receita" id={receita.id} nome={receita.nome.pt} />

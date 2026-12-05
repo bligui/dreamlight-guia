@@ -5,6 +5,7 @@ import Valor from '../../components/Valor.astro';
 import SeloTraducao from '../../components/SeloTraducao.astro';
 import SeloVerificado from '../../components/SeloVerificado.astro';
 import BotaoReportar from '../../components/BotaoReportar.astro';
+import BotoesPessoais from '../../components/BotoesPessoais.astro';
 import { url, urlImagem } from '../../lib/config.js';
 import { itens, biomaPorId, receitasComItem, categoriaPt, origemPt, lagoPt, formatarTempo, genericoPorId, numero } from '../../lib/dados.js';
 
@@ -36,6 +37,7 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
         </dl>
         {item.aConferir?.length > 0 && <p class="nota-conferir">* Valor ainda não conferido no jogo. Se souber o número certo, use “Reportar erro”.</p>}
         {item.incompleto && <p class="nota-conferir">Ficha incompleta: por enquanto só sabemos em quais receitas este item entra.</p>}
+        <div class="detalhe__rodape" style="border-bottom:1px solid var(--line)"><BotoesPessoais tipo="item" id={item.id} /></div>
         <div class="detalhe__rodape">
           <SeloVerificado data={item.verificadoEm} fonte={item.fonte} />
           <BotaoReportar tipo="item" id={item.id} nome={item.nome.pt} />

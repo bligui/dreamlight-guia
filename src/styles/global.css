@@ -481,3 +481,16 @@ a.celula-item:hover { color: var(--accent); }
 .botao-destaque { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; font-weight: 800; text-decoration: none;
   background: linear-gradient(135deg, var(--p-indigo), var(--p-twilight)); color: #fff; box-shadow: var(--shadow); transition: transform .2s, box-shadow .2s; }
 .botao-destaque:hover { transform: translateY(-1px); box-shadow: var(--shadow-hover); color: #fff; }
+
+/* Favorito / checklist */
+.pessoais { display: flex; gap: 6px; flex-wrap: wrap; }
+.botao-pessoal[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.botao-pessoal[data-pessoal='fav'][aria-pressed='true'] { background: #c46f9b; border-color: #c46f9b; color: #fff; }
+.botao-pessoal[aria-pressed='true'] svg { fill: currentColor; }
+.pessoais--mini .botao { padding: 6px 8px; }
+
+/* Filtros em listas suspensas */
+.filtros--listas { flex-direction: row; flex-wrap: wrap; align-items: flex-end; gap: 12px 16px; }
+.filtro-campo { display: flex; flex-direction: column; gap: 4px; min-width: 170px; flex: 1 1 170px; max-width: 280px; }
+.filtro-campo .seletor { width: 100%; }
+.filtros__opcoes { display: flex; flex-wrap: wrap; gap: 8px 18px; flex-basis: 100%; }

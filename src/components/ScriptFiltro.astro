@@ -1,6 +1,6 @@
 ---
 // Filtro genérico para grades de cards.
-// Chips: <button class="chip" data-filtro="categoria" data-valor="peixe">  (data-valor="" = todos)
+// Listas: <select data-filtro="categoria"> com <option value="">Todas</option> (valor vazio = todos)
 // Campos de lista nos cards (ex.: data-biomas="a b") combinam por "contém".
 // Ordenação: <select data-ordenar> com valores "nome", "venda", "energia".
 ---
@@ -28,13 +28,9 @@
       if (vazio) vazio.hidden = vis > 0;
     }
 
-    raiz.querySelectorAll('.chip[data-filtro]').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        const campo = chip.dataset.filtro;
-        estado[campo] = chip.dataset.valor;
-        raiz.querySelectorAll(`.chip[data-filtro="${campo}"]`).forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
-        aplicar();
-      });
+    raiz.querySelectorAll('select[data-filtro]').forEach((sel) => {
+      sel.addEventListener('change', () => { estado[sel.dataset.filtro] = sel.value; aplicar(); });
+      estado[sel.dataset.filtro] = sel.value;
     });
 
     raiz.querySelector('[data-ordenar]')?.addEventListener('change', (ev) => {

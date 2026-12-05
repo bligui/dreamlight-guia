@@ -27,6 +27,8 @@ const ativo = (href) => caminho.startsWith(url(href));
   <meta name="description" content={descricao} />
   <meta name="theme-color" content="#0d1533" />
   <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+  <link rel="manifest" href={url('manifest.webmanifest')} />
+  <link rel="apple-touch-icon" href={url('icones/apple-touch-icon.png')} />
   <link rel="canonical" href={new URL(caminho, Astro.site)} />
   <meta property="og:title" content={tituloCompleto} />
   <meta property="og:description" content={descricao} />
@@ -80,6 +82,9 @@ const ativo = (href) => caminho.startsWith(url(href));
           <ul>
             {menu.slice(0, 4).map(([href, rot]) => <li><a href={url(href)}>{rot}</a></li>)}
             <li><a href={url('receitas/cozinhar/')}>O que dá para cozinhar</a></li>
+            <li><a href={url('receitas/ranking/')}>Ranking de receitas</a></li>
+            <li><a href={url('lista-de-compras/')}>Lista de compras</a></li>
+            <li><a href={url('meu-vale/')}>Meu Vale (favoritos e progresso)</a></li>
             <li><a href={url('novidades/')}>Novidades do site</a></li>
             <li><a href={url('sobre/')}>Sobre e créditos</a></li>
           </ul>
@@ -109,6 +114,13 @@ const ativo = (href) => caminho.startsWith(url(href));
     }
   </style>
   <script>
+    import { ligarBotoes } from '../lib/pessoal';
+    import { url } from '../lib/config.js';
+    ligarBotoes();
+    // Modo offline (só no site publicado, para não atrapalhar o desenvolvimento)
+    if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+      navigator.serviceWorker.register(url('sw.js')).catch(() => {});
+    }
     const raiz = document.documentElement;
     const escuroAgora = () => raiz.dataset.tema ? raiz.dataset.tema === 'escuro' : matchMedia('(prefers-color-scheme: dark)').matches;
     document.getElementById('tema')?.addEventListener('click', () => {

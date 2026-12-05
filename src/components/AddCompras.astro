@@ -1,0 +1,42 @@
+---
+// Controle "quantas vezes vou fazer esta receita" para a lista de compras.
+import Icone from './Icone.astro';
+import { url } from '../lib/config.js';
+const { id } = Astro.props;
+---
+<div class="add-compras" data-add-compras={id}>
+  <span class="add-compras__rot"><Icone nome="loja" /> Lista de compras</span>
+  <div class="add-compras__ctrl">
+    <button type="button" class="botao-icone" data-delta="-1" aria-label="Fazer uma vez a menos">−</button>
+    <output aria-live="polite" data-qtd>0</output>
+    <button type="button" class="botao-icone" data-delta="1" aria-label="Fazer uma vez a mais">+</button>
+  </div>
+  <a href={url('lista-de-compras/')} class="add-compras__link" data-link hidden>Ver lista →</a>
+</div>
+
+<script>
+  import { compras, definirCompra } from '../lib/pessoal';
+  for (const el of document.querySelectorAll<HTMLElement>('[data-add-compras]')) {
+    const id = el.dataset.addCompras!;
+    const saida = el.querySelector('[data-qtd]')!;
+    const link = el.querySelector<HTMLElement>('[data-link]')!;
+    const desenhar = () => { const n = compras()[id] || 0; saida.textContent = String(n); link.hidden = n === 0; };
+    el.addEventListener('click', (ev) => {
+      const b = (ev.target as HTMLElement).closest<HTMLElement>('[data-delta]');
+      if (!b) return;
+      definirCompra(id, (compras()[id] || 0) + Number(b.dataset.delta));
+    });
+    window.addEventListener('pessoal:mudou', desenhar);
+    desenhar();
+  }
+</script>
+
+<style>
+  .add-compras { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  .add-compras__rot { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: .9rem; flex: 1; }
+  .add-compras__rot svg { width: 18px; height: 18px; color: var(--accent); }
+  .add-compras__ctrl { display: flex; align-items: center; gap: 6px; }
+  .add-compras__ctrl .botao-icone { width: 32px; height: 32px; font-size: 1.1rem; font-weight: 800; }
+  .add-compras__ctrl output { min-width: 24px; text-align: center; font-weight: 800; }
+  .add-compras__link { font-size: .85rem; font-weight: 700; }
+</style>

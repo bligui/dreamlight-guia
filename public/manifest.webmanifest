@@ -1,0 +1,16 @@
+{
+  "name": "Guia do Vale — Disney Dreamlight Valley",
+  "short_name": "Guia do Vale",
+  "description": "Guia de fã em português de Disney Dreamlight Valley: receitas, itens, bichinhos e personagens.",
+  "lang": "pt-BR",
+  "start_url": "/dreamlight-guia/",
+  "scope": "/dreamlight-guia/",
+  "display": "standalone",
+  "background_color": "#0d1533",
+  "theme_color": "#0d1533",
+  "icons": [
+    { "src": "/dreamlight-guia/icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/dreamlight-guia/icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/dreamlight-guia/icones/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

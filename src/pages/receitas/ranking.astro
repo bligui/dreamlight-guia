@@ -1,0 +1,136 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url, urlImagem } from '../../lib/config.js';
+import { receitas, itens, itemPorId, categoriaReceitaPt } from '../../lib/dados.js';
+
+// Menor preço de compra conhecido de um item (null se não dá para comprar).
+const precoItem = (it) => {
+  const p = (it?.compras || []).map((c) => c.preco).filter((x) => x != null);
+  return p.length ? Math.min(...p) : null;
+};
+// Para genéricos ("qualquer vegetal"), o item comprável mais barato da categoria.
+const precoGen = {};
+for (const it of itens) {
+  const p = precoItem(it);
+  if (p != null && it.categoria && (precoGen[it.categoria] == null || p < precoGen[it.categoria])) precoGen[it.categoria] = p;
+}
+const linhas = receitas.map((r) => {
+  let custo = 0, tudoCompravel = true;
+  for (const i of r.ingredientes) {
+    const p = i.tipo === 'item' ? precoItem(itemPorId[i.ref]) : precoGen[i.ref] ?? null;
+    if (p == null) tudoCompravel = false; else custo += p * i.qtd;
+  }
+  const nIng = r.ingredientes.reduce((s, i) => s + i.qtd, 0);
+  return {
+    id: r.id, n: r.nome.pt, u: url(`receitas/${r.id}/`), img: r.imagem && urlImagem(r.imagem),
+    c: r.categoria, e: r.estrelas, en: r.energia ?? null, v: r.precoVenda ?? null, ni: nIng,
+    cu: tudoCompravel ? custo : null,
+    l: tudoCompravel && r.precoVenda != null ? r.precoVenda - custo : null,
+  };
+});
+const categorias = [...new Set(receitas.map((r) => r.categoria))].filter(Boolean);
+---
+<Base titulo="Ranking de receitas" descricao="As receitas de Disney Dreamlight Valley que mais dão moedas, lucro e energia.">
+  <div class="container">
+    <nav class="migalhas" aria-label="Você está em" style="padding-top:28px"><a href={url()}>Início</a> › <a href={url('receitas/')}>Receitas</a> › <span>Ranking</span></nav>
+    <header class="cabecalho-pagina" style="padding-top:0">
+      <h1>Ranking de receitas</h1>
+      <p>Descubra quais receitas valem mais a pena para vender ou para recuperar energia. Use os filtros para achar a melhor dentro do que você consegue fazer.</p>
+    </header>
+
+    <div class="filtros filtros--listas bloco" style="position:static">
+      <label class="filtro-campo"><span class="filtros__rotulo">Ordenar por</span><select class="seletor" data-sel="ord">
+        <option value="v">Preço de venda</option><option value="l">Lucro</option><option value="en">Energia</option><option value="eni">Energia por ingrediente</option>
+      </select></label>
+      <label class="filtro-campo"><span class="filtros__rotulo">Tipo</span><select class="seletor" data-sel="cat"><option value="">Todos</option>{categorias.map((c) => <option value={c}>{categoriaReceitaPt(c).pt}</option>)}</select></label>
+      <label class="filtro-campo"><span class="filtros__rotulo">Estrelas</span><select class="seletor" data-sel="est"><option value="">Todas</option>{[1, 2, 3, 4, 5].map((n) => <option value={String(n)}>{'★'.repeat(n)}</option>)}</select></label>
+      <div class="filtros__opcoes">
+        <label class="opcao"><input type="checkbox" id="so-compra" /> Só receitas com todos os ingredientes à venda</label>
+        <label class="opcao"><input type="checkbox" id="so-tenho" /> Só as que dá para fazer com o que marquei em <a href={url('receitas/cozinhar/')}>O que dá para cozinhar</a></label>
+      </div>
+    </div>
+
+    <p class="nota-conferir" style="margin:12px 0">O lucro é o preço de venda menos o custo dos ingredientes nas lojas, pelo menor preço conhecido. Para ingredientes do tipo “qualquer vegetal”, conta o mais barato que dá para comprar. Receitas com algo que só se consegue coletando, pescando ou plantando não têm lucro calculado.</p>
+
+    <ol class="ranking" id="ranking"></ol>
+    <p class="vazio" id="vazio" hidden>Nenhuma receita com esses filtros.</p>
+  </div>
+  <script type="application/json" id="dados-ranking" set:html={JSON.stringify({ l: linhas, nomes: Object.fromEntries(categorias.map((c) => [c, categoriaReceitaPt(c).pt])), req: Object.fromEntries(receitas.map((r) => [r.id, r.ingredientes.map((i) => (i.tipo === 'item' ? `i:${i.ref}` : `g:${i.ref}`))])), cat: Object.fromEntries(itens.map((i) => [i.id, i.categoria])) })} />
+</Base>
+
+<script>
+  type L = { id: string; n: string; u: string; img: string | null; c: string; e: number; en: number | null; v: number | null; ni: number; cu: number | null; l: number | null };
+  const D: { l: L[]; nomes: Record<string, string>; req: Record<string, string[]>; cat: Record<string, string> } = JSON.parse(document.getElementById('dados-ranking')!.textContent || '{}');
+  const estado = { ord: 'v', cat: '', est: '' };
+  const fmt = (n: number) => n.toLocaleString('pt-BR');
+  const valor = (x: L, k: string) => (k === 'eni' ? (x.en != null ? x.en / x.ni : null) : (x as any)[k]);
+
+  function tenhoSet() {
+    try { return new Set<string>(JSON.parse(localStorage.getItem('cozinhar:tenho') || '[]')); } catch { return new Set<string>(); }
+  }
+  function possoFazer(id: string, tenho: Set<string>) {
+    return D.req[id].every((k) => {
+      if (k.startsWith('i:')) return tenho.has(k.slice(2));
+      const g = k.slice(2);
+      return [...tenho].some((t) => D.cat[t] === g);
+    });
+  }
+
+  function desenhar() {
+    const soCompra = (document.getElementById('so-compra') as HTMLInputElement).checked;
+    const soTenho = (document.getElementById('so-tenho') as HTMLInputElement).checked;
+    const tenho = tenhoSet();
+    const lista = D.l
+      .filter((x) => (!estado.cat || x.c === estado.cat) && (!estado.est || String(x.e) === estado.est))
+      .filter((x) => !soCompra || x.cu != null)
+      .filter((x) => !soTenho || possoFazer(x.id, tenho))
+      .filter((x) => valor(x, estado.ord) != null)
+      .sort((a, b) => valor(b, estado.ord) - valor(a, estado.ord) || a.n.localeCompare(b.n, 'pt-BR'));
+    document.getElementById('vazio')!.hidden = lista.length > 0;
+    const ol = document.getElementById('ranking')!;
+    ol.replaceChildren(...lista.slice(0, 100).map((x, i) => {
+      const li = document.createElement('li');
+      li.className = 'rank';
+      const a = document.createElement('a'); a.href = x.u; a.className = 'rank__link';
+      const pos = document.createElement('span'); pos.className = 'rank__pos'; pos.textContent = String(i + 1);
+      a.append(pos);
+      if (x.img) { const im = document.createElement('img'); im.src = x.img; im.alt = ''; im.width = 44; im.height = 44; im.loading = 'lazy'; a.append(im); }
+      const nome = document.createElement('span'); nome.className = 'rank__nome';
+      const s = document.createElement('strong'); s.textContent = x.n;
+      const sm = document.createElement('small'); sm.textContent = `${D.nomes[x.c] || ''} · ${'★'.repeat(x.e || 0)} · ${x.ni} ingrediente${x.ni > 1 ? 's' : ''}`;
+      nome.append(s, sm);
+      const nums = document.createElement('span'); nums.className = 'rank__nums';
+      const add = (rot: string, v: string, destaque: boolean) => { const d = document.createElement('span'); if (destaque) d.className = 'destaque'; d.innerHTML = '<small></small><b></b>'; d.querySelector('small')!.textContent = rot; d.querySelector('b')!.textContent = v; nums.append(d); };
+      add('Venda', x.v != null ? fmt(x.v) : '—', estado.ord === 'v');
+      add('Lucro', x.l != null ? fmt(x.l) : '—', estado.ord === 'l');
+      add('Energia', x.en != null ? fmt(x.en) : '—', estado.ord === 'en' || estado.ord === 'eni');
+      a.append(nome, nums);
+      li.append(a);
+      return li;
+    }));
+  }
+  document.querySelectorAll<HTMLSelectElement>('[data-sel]').forEach((sel) => sel.addEventListener('change', () => { (estado as any)[sel.dataset.sel!] = sel.value; desenhar(); }));
+  document.getElementById('so-compra')!.addEventListener('change', desenhar);
+  document.getElementById('so-tenho')!.addEventListener('change', desenhar);
+  desenhar();
+</script>
+
+<style>
+  .opcao { display: flex; align-items: center; gap: 8px; font-size: .9rem; margin-right: 18px; }
+  .opcao input { width: 18px; height: 18px; accent-color: var(--accent); }
+  .ranking { list-style: none; padding: 0; margin: 0 0 30px; display: grid; gap: 8px; }
+  :global(.rank__link) { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none; }
+  :global(.rank__link:hover) { border-color: var(--accent); }
+  :global(.rank__pos) { width: 30px; text-align: center; font-weight: 800; color: var(--ink-3); }
+  :global(.rank:nth-child(-n+3) .rank__pos) { color: var(--gold); font-size: 1.15rem; }
+  :global(.rank__link img) { width: 44px; height: 44px; object-fit: contain; }
+  :global(.rank__nome) { display: flex; flex-direction: column; flex: 1; min-width: 0; line-height: 1.25; }
+  :global(.rank__nome small) { color: var(--ink-3); font-size: .82rem; }
+  :global(.rank__nums) { display: flex; gap: 14px; text-align: right; }
+  :global(.rank__nums > span) { display: flex; flex-direction: column; min-width: 58px; }
+  :global(.rank__nums small) { font-size: .72rem; color: var(--ink-3); text-transform: uppercase; letter-spacing: .04em; }
+  :global(.rank__nums b) { font-size: .95rem; color: var(--ink-2); }
+  :global(.rank__nums .destaque b) { color: var(--accent); font-size: 1.05rem; }
+  @media (max-width: 600px) { :global(.rank__nums > span:not(.destaque)) { display: none; } }
+  .vazio { color: var(--ink-2); }
+</style>

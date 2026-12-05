@@ -1,0 +1,132 @@
+---
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import { url, urlImagem } from '../lib/config.js';
+import { itens, receitas, bichinhos, personagens } from '../lib/dados.js';
+
+// Tudo que pode ser favoritado ou marcado, com nome, link e imagem.
+const catalogo = {};
+for (const i of itens) catalogo[`item:${i.id}`] = { n: i.nome.pt, u: url(`itens/${i.id}/`), img: i.imagem && urlImagem(i.imagem), g: 'item' };
+for (const r of receitas) catalogo[`receita:${r.id}`] = { n: r.nome.pt, u: url(`receitas/${r.id}/`), img: r.imagem && urlImagem(r.imagem), g: 'receita' };
+for (const b of bichinhos) {
+  catalogo[`bichinho:${b.id}`] = { n: b.nome.pt, u: url(`bichinhos/#${b.id}`), img: b.imagem && urlImagem(b.imagem), g: 'bichinho' };
+  for (const v of b.variantes) catalogo[`bichinho:${v.id}`] = { n: v.nome.pt, u: url(`bichinhos/#${b.id}`), img: v.imagem && urlImagem(v.imagem), g: 'cor' };
+}
+for (const p of personagens) catalogo[`personagem:${p.id}`] = { n: p.nome.pt, u: url(`personagens/#${p.id}`), img: null, g: 'personagem' };
+
+const totais = {
+  receita: receitas.length,
+  cor: bichinhos.reduce((s, b) => s + b.variantes.length, 0),
+  personagem: personagens.length,
+  item: itens.length,
+};
+const barras = [
+  { g: 'receita', rot: 'Receitas cozinhadas', icone: 'panela', link: url('receitas/') },
+  { g: 'cor', rot: 'Cores de bichinhos domadas', icone: 'pata', link: url('bichinhos/') },
+  { g: 'personagem', rot: 'Personagens com as missões completas', icone: 'coracao', link: url('personagens/') },
+  { g: 'item', rot: 'Itens que você já tem', icone: 'folha', link: url('itens/') },
+];
+---
+<Base titulo="Meu Vale" descricao="Seus favoritos e seu progresso em Disney Dreamlight Valley, salvos neste aparelho.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Meu Vale</h1>
+      <p>Seus favoritos e o seu progresso. Marque com <Icone nome="coracao" class="inline" /> e <Icone nome="check" class="inline" /> nas páginas de receitas, itens, bichinhos e personagens. Tudo fica salvo só neste aparelho.</p>
+    </header>
+
+    <section class="bloco" aria-labelledby="t-prog">
+      <h2 id="t-prog"><Icone nome="brilho" /> Progresso</h2>
+      <div class="barras">
+        {barras.map((b) => (
+          <a class="barra" href={b.link} data-barra={b.g} data-total={totais[b.g]}>
+            <span class="barra__topo"><span><Icone nome={b.icone} /> {b.rot}</span><strong><span data-n>0</span> de {totais[b.g]}</strong></span>
+            <span class="barra__trilho"><span class="barra__cheio" data-cheio style="width:0%"></span></span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-fav" style="margin-top:20px">
+      <h2 id="t-fav"><Icone nome="coracao" /> Favoritos</h2>
+      <p class="vazio" id="sem-fav">Nenhum favorito ainda. Toque em “Favorito” na página de uma receita, item, bichinho ou personagem.</p>
+      <div class="favoritos" id="lista-fav"></div>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-backup" style="margin-top:20px">
+      <h2 id="t-backup"><Icone nome="livro" /> Backup</h2>
+      <p>Para levar seus dados para outro aparelho ou navegador: copie o texto abaixo, abra esta página no outro aparelho, cole e toque em “Restaurar”.</p>
+      <textarea id="backup" rows="3" spellcheck="false" aria-label="Texto do backup"></textarea>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+        <button type="button" class="botao botao--pequeno" id="copiar">Copiar</button>
+        <button type="button" class="botao botao--pequeno" id="restaurar">Restaurar</button>
+        <span id="msg-backup" role="status" style="font-size:.88rem;color:var(--ink-2);align-self:center"></span>
+      </div>
+    </section>
+  </div>
+  <script type="application/json" id="catalogo" set:html={JSON.stringify(catalogo)} />
+</Base>
+
+<script>
+  import { ler, exportar, importar } from '../lib/pessoal';
+  const catalogo: Record<string, { n: string; u: string; img: string | null; g: string }> = JSON.parse(document.getElementById('catalogo')!.textContent || '{}');
+  const GRUPO: Record<string, string> = { item: 'Item', receita: 'Receita', bichinho: 'Bichinho', cor: 'Bichinho', personagem: 'Personagem' };
+  const campo = document.getElementById('backup') as HTMLTextAreaElement;
+  const msg = document.getElementById('msg-backup')!;
+
+  function desenhar() {
+    const e = ler();
+    for (const el of document.querySelectorAll<HTMLElement>('[data-barra]')) {
+      const g = el.dataset.barra!;
+      const n = Object.keys(e.feito).filter((k) => catalogo[k]?.g === g).length;
+      const total = Number(el.dataset.total) || 1;
+      el.querySelector('[data-n]')!.textContent = String(n);
+      (el.querySelector('[data-cheio]') as HTMLElement).style.width = `${Math.round((n / total) * 100)}%`;
+    }
+    const favs = Object.keys(e.fav).filter((k) => catalogo[k]);
+    document.getElementById('sem-fav')!.hidden = favs.length > 0;
+    const lista = document.getElementById('lista-fav')!;
+    lista.replaceChildren(...favs.map((k) => {
+      const c = catalogo[k];
+      const a = document.createElement('a');
+      a.className = 'fav'; a.href = c.u;
+      if (c.img) { const i = document.createElement('img'); i.src = c.img; i.alt = ''; i.width = 40; i.height = 40; i.loading = 'lazy'; a.append(i); }
+      else { const s = document.createElement('span'); s.className = 'fav__inicial'; s.textContent = c.n.charAt(0); a.append(s); }
+      const t = document.createElement('span'); t.innerHTML = '<strong></strong><small></small>';
+      t.querySelector('strong')!.textContent = c.n; t.querySelector('small')!.textContent = GRUPO[c.g] || '';
+      a.append(t);
+      return a;
+    }));
+    if (document.activeElement !== campo) campo.value = exportar();
+  }
+  document.getElementById('copiar')!.addEventListener('click', async () => {
+    campo.value = exportar();
+    try { await navigator.clipboard.writeText(campo.value); msg.textContent = 'Copiado!'; } catch { campo.select(); msg.textContent = 'Selecione e copie o texto.'; }
+  });
+  document.getElementById('restaurar')!.addEventListener('click', () => {
+    try { importar(campo.value); msg.textContent = 'Dados restaurados.'; } catch { msg.textContent = 'Esse texto não parece um backup do Guia do Vale.'; }
+  });
+  window.addEventListener('pessoal:mudou', desenhar);
+  window.addEventListener('storage', desenhar);
+  desenhar();
+</script>
+
+<style>
+  .inline { width: 1em; height: 1em; vertical-align: -0.12em; }
+  .barras { display: grid; gap: 14px; }
+  .barra { display: grid; gap: 6px; text-decoration: none; color: var(--ink); }
+  .barra__topo { display: flex; justify-content: space-between; gap: 10px; font-weight: 700; font-size: .95rem; }
+  .barra__topo > span { display: flex; align-items: center; gap: 8px; }
+  .barra__topo svg { width: 18px; height: 18px; color: var(--accent); }
+  .barra__topo strong { color: var(--ink-2); font-size: .88rem; }
+  .barra__trilho { height: 12px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); overflow: hidden; }
+  .barra__cheio { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--p-twilight), var(--p-lavender), var(--p-aurora)); transition: width .5s ease; }
+  .favoritos { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+  .favoritos :global(.fav) { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface-2); text-decoration: none; color: var(--ink); }
+  .favoritos :global(.fav:hover) { border-color: var(--accent); }
+  .favoritos :global(.fav img) { width: 40px; height: 40px; object-fit: contain; }
+  .favoritos :global(.fav__inicial) { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; color: #fff; font-weight: 800; background: linear-gradient(135deg, var(--p-indigo), var(--p-twilight)); }
+  .favoritos :global(.fav span) { display: flex; flex-direction: column; line-height: 1.2; }
+  .favoritos :global(.fav small) { color: var(--ink-3); font-size: .8rem; }
+  #backup { width: 100%; font: .8rem/1.4 ui-monospace, monospace; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); resize: vertical; }
+  .vazio { color: var(--ink-2); }
+</style>
