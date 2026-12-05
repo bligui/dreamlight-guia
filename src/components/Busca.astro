@@ -1,0 +1,71 @@
+---
+// Busca global: lê /busca.json (gerado no build) e procura sem diferenciar acentos.
+import Icone from './Icone.astro';
+import { url } from '../lib/config.js';
+const { grande = false, id = 'busca' } = Astro.props;
+---
+<div class="busca" data-busca data-indice={url('busca.json')}>
+  <Icone nome="busca" />
+  <label class="sr-only" for={id}>Buscar no guia</label>
+  <input id={id} type="search" autocomplete="off" spellcheck="false"
+    placeholder={grande ? 'Experimente: tilápia, trigo, torta…' : 'Buscar item, receita, bioma…'}
+    role="combobox" aria-expanded="false" aria-controls={`${id}-res`} aria-autocomplete="list" />
+  <div class="busca__resultados" id={`${id}-res`} role="listbox" hidden></div>
+</div>
+
+<script>
+  const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  let indice = null;
+  async function carregar(el) {
+    if (indice) return indice;
+    const r = await fetch(el.dataset.indice);
+    indice = (await r.json()).map((e) => ({ ...e, _k: norm(`${e.nome} ${e.nomeEn} ${e.chaves || ''}`) }));
+    return indice;
+  }
+  function pontuar(e, q) {
+    const n = norm(e.nome);
+    if (n === q) return 100;
+    if (n.startsWith(q)) return 80;
+    if (n.split(/[\s-]+/).some((p) => p.startsWith(q))) return 60;
+    if (e._k.includes(q)) return 30;
+    return 0;
+  }
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  document.querySelectorAll('[data-busca]').forEach((el) => {
+    const input = el.querySelector('input');
+    const caixa = el.querySelector('.busca__resultados');
+    let sel = -1;
+    const fechar = () => { caixa.hidden = true; input.setAttribute('aria-expanded', 'false'); sel = -1; };
+    async function atualizar() {
+      const q = norm(input.value);
+      if (q.length < 2) return fechar();
+      const idx = await carregar(el);
+      const achados = idx.map((e) => [pontuar(e, q), e]).filter(([p]) => p > 0)
+        .sort((a, b) => b[0] - a[0] || a[1].nome.localeCompare(b[1].nome)).slice(0, 8).map(([, e]) => e);
+      caixa.innerHTML = achados.length
+        ? achados.map((e, i) => `<a class="resultado" role="option" id="${input.id}-op${i}" href="${e.url}">
+            ${e.img ? `<img src="${e.img}" alt="" width="44" height="44" loading="lazy">` : '<span></span>'}
+            <span><span class="resultado__tipo">${esc(e.tipo)}</span><strong>${esc(e.nome)}</strong>${e.resumo ? `<span>${esc(e.resumo)}</span>` : ''}</span></a>`).join('')
+        : `<p class="busca__vazio">Nada encontrado para “${esc(input.value)}”. Tente o nome em inglês também.</p>`;
+      caixa.hidden = false; input.setAttribute('aria-expanded', 'true'); sel = -1;
+    }
+    input.addEventListener('input', atualizar);
+    input.addEventListener('focus', () => { carregar(el); if (input.value) atualizar(); });
+    input.addEventListener('keydown', (ev) => {
+      const ops = [...caixa.querySelectorAll('.resultado')];
+      if (ev.key === 'Escape') { fechar(); return; }
+      if (!ops.length) return;
+      if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+        ev.preventDefault();
+        sel = (sel + (ev.key === 'ArrowDown' ? 1 : -1) + ops.length) % ops.length;
+        ops.forEach((o, i) => o.setAttribute('aria-selected', String(i === sel)));
+        input.setAttribute('aria-activedescendant', ops[sel].id);
+      } else if (ev.key === 'Enter') {
+        ev.preventDefault();
+        (ops[sel] || ops[0]).click();
+      }
+    });
+    document.addEventListener('click', (ev) => { if (!el.contains(ev.target)) fechar(); });
+  });
+</script>

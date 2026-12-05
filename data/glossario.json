@@ -1,0 +1,574 @@
+{
+  "termos": {
+    "Any Fish": {
+      "pt": "Qualquer peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Any Fruit": {
+      "pt": "Qualquer fruta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Any Seafood": {
+      "pt": "Qualquer fruto do mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Any Vegetables": {
+      "pt": "Qualquer vegetal",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Apple": {
+      "pt": "Maçã",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
+      "revisado": false
+    },
+    "Apple Pie": {
+      "pt": "Torta de Maçã",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Asparagus": {
+      "pt": "Aspargo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Asparagus Seed": {
+      "pt": "Semente de Aspargo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Banana": {
+      "pt": "Banana",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Basil": {
+      "pt": "Manjericão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Bell Pepper": {
+      "pt": "Pimentão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Bell Pepper Seed": {
+      "pt": "Semente de Pimentão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Blueberry": {
+      "pt": "Mirtilo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Bouillabaisse": {
+      "pt": "Bouillabaisse",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Butter": {
+      "pt": "Manteiga",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Canola": {
+      "pt": "Canola",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Canola Seed": {
+      "pt": "Semente de Canola",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Carrot": {
+      "pt": "Cenoura",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Carrot Seed": {
+      "pt": "Semente de Cenoura",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cheese": {
+      "pt": "Queijo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cheese Platter": {
+      "pt": "Tábua de Queijos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cherry": {
+      "pt": "Cereja",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Chili Pepper": {
+      "pt": "Pimenta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Chili Pepper Seed": {
+      "pt": "Semente de Pimenta",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cocoa Bean": {
+      "pt": "Grão de Cacau",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Coffee": {
+      "pt": "Café",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Coffee Bean": {
+      "pt": "Grão de Café",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Corn": {
+      "pt": "Milho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Corn Seed": {
+      "pt": "Semente de Milho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cotton Seed": {
+      "pt": "Semente de Algodão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Crab": {
+      "pt": "Caranguejo",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
+      "revisado": false
+    },
+    "Crocodiles": {
+      "pt": "Crocodilos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cucumber": {
+      "pt": "Pepino",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cucumber Seed": {
+      "pt": "Semente de Pepino",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Dandelion": {
+      "pt": "Dente-de-leão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Dazzle Beach": {
+      "pt": "Praia Deslumbrante",
+      "oficial": true,
+      "fonte": "nome do jogo informado no pedido original do site",
+      "revisado": true
+    },
+    "Dreamlight": {
+      "pt": "Luz dos Sonhos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Eggplant": {
+      "pt": "Berinjela",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Eggplant Seed": {
+      "pt": "Semente de Berinjela",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Fish Pie": {
+      "pt": "Torta de Peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Forest of Valor": {
+      "pt": "Floresta da Bravura",
+      "oficial": true,
+      "fonte": "nome do jogo informado no pedido original do site",
+      "revisado": true
+    },
+    "Forgotten Lands": {
+      "pt": "Terras Esquecidas",
+      "oficial": true,
+      "fonte": "nome do jogo informado no pedido original do site",
+      "revisado": true
+    },
+    "Foxes": {
+      "pt": "Raposas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Frosted Heights": {
+      "pt": "Picos Gelados",
+      "oficial": true,
+      "fonte": "nome do jogo informado no pedido original do site",
+      "revisado": true
+    },
+    "Fruit Salad": {
+      "pt": "Salada de Frutas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Garnet": {
+      "pt": "Granada",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Glade of Trust": {
+      "pt": "Clareira da Confiança",
+      "oficial": true,
+      "fonte": "nome do jogo informado no pedido original do site",
+      "revisado": true
+    },
+    "Gooseberry": {
+      "pt": "Groselha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Green Salad": {
+      "pt": "Salada Verde",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Grilled Fish": {
+      "pt": "Peixe Grelhado",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Iron Ore": {
+      "pt": "Minério de Ferro",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Leek": {
+      "pt": "Alho-poró",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Leek Seed": {
+      "pt": "Semente de Alho-poró",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Lemon": {
+      "pt": "Limão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Lettuce": {
+      "pt": "Alface",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Lettuce Seed": {
+      "pt": "Semente de Alface",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Milk": {
+      "pt": "Leite",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Okra": {
+      "pt": "Quiabo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Okra Seed": {
+      "pt": "Semente de Quiabo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Onion": {
+      "pt": "Cebola",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Onion Seed": {
+      "pt": "Semente de Cebola",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pan-Seared Tilapia & Vegetables": {
+      "pt": "Tilápia Selada com Legumes",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Peaceful Meadow": {
+      "pt": "Prado Pacífico",
+      "oficial": true,
+      "fonte": "nome do jogo informado no pedido original do site",
+      "revisado": true
+    },
+    "Plaza": {
+      "pt": "Praça",
+      "oficial": true,
+      "fonte": "nome do jogo informado no pedido original do site",
+      "revisado": true
+    },
+    "Potato": {
+      "pt": "Batata",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Potato Seed": {
+      "pt": "Semente de Batata",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pumpkin": {
+      "pt": "Abóbora",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Pumpkin Seed": {
+      "pt": "Semente de Abóbora",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Rabbits": {
+      "pt": "Coelhos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Raccoons": {
+      "pt": "Guaxinins",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Raspberry": {
+      "pt": "Framboesa",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Ravens": {
+      "pt": "Corvos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Rice": {
+      "pt": "Arroz",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Rice Seed": {
+      "pt": "Semente de Arroz",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Salmon": {
+      "pt": "Salmão",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
+      "revisado": false
+    },
+    "Sea Turtles": {
+      "pt": "Tartarugas-marinhas",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Seafood Pasta": {
+      "pt": "Massa com Frutos do Mar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shrimp": {
+      "pt": "Camarão",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
+      "revisado": false
+    },
+    "Soya": {
+      "pt": "Soja",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Soya Seed": {
+      "pt": "Semente de Soja",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Spinach": {
+      "pt": "Espinafre",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Spinach Seed": {
+      "pt": "Semente de Espinafre",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Squirrels": {
+      "pt": "Esquilos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sugarcane": {
+      "pt": "Cana-de-açúcar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sugarcane Seed": {
+      "pt": "Semente de Cana-de-açúcar",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sunbirds": {
+      "pt": "Pássaros-do-sol",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sunflower": {
+      "pt": "Girassol",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sunlit Plateau": {
+      "pt": "Planalto Ensolarado",
+      "oficial": true,
+      "fonte": "nome do jogo informado no pedido original do site",
+      "revisado": true
+    },
+    "Tilapia": {
+      "pt": "Tilápia",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
+      "revisado": false
+    },
+    "Tomato": {
+      "pt": "Tomate",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Tomato Seed": {
+      "pt": "Semente de Tomate",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Wheat": {
+      "pt": "Trigo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Wheat Seed": {
+      "pt": "Semente de Trigo",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Zucchini": {
+      "pt": "Abobrinha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Zucchini Seed": {
+      "pt": "Semente de Abobrinha",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    }
+  }
+}

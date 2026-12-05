@@ -1,0 +1,126 @@
+---
+import '../styles/global.css';
+import Icone from '../components/Icone.astro';
+import Busca from '../components/Busca.astro';
+import { url, SITE_NOME, SITE_DESCRICAO, REPO } from '../lib/config.js';
+
+const { titulo, descricao = SITE_DESCRICAO, semBusca = false } = Astro.props;
+const tituloCompleto = titulo ? `${titulo} · ${SITE_NOME}` : `${SITE_NOME} — guia de fã de Disney Dreamlight Valley`;
+const caminho = Astro.url.pathname;
+const menu = [
+  ['itens/', 'Itens'],
+  ['receitas/', 'Receitas'],
+  ['biomas/', 'Biomas'],
+  ['bichinhos/', 'Bichinhos'],
+  ['personagens/', 'Personagens'],
+  ['guia/', 'Iniciantes'],
+  ['atualizacoes/', 'Atualizações'],
+];
+const ativo = (href) => caminho.startsWith(url(href));
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{tituloCompleto}</title>
+  <meta name="description" content={descricao} />
+  <meta name="theme-color" content="#2a1f5c" />
+  <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+  <link rel="canonical" href={new URL(caminho, Astro.site)} />
+  <meta property="og:title" content={tituloCompleto} />
+  <meta property="og:description" content={descricao} />
+  <meta property="og:locale" content="pt_BR" />
+  <script is:inline>
+    // Aplica o tema salvo antes de desenhar a página (evita "piscar").
+    try { const t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.tema = t; } catch {}
+  </script>
+</head>
+<body>
+  <a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="container topo__linha">
+      <a class="marca" href={url()}>
+        <svg class="marca__icone" viewBox="0 0 40 40" aria-hidden="true">
+          <defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b6cff"/><stop offset="1" stop-color="#f27aa0"/></linearGradient></defs>
+          <rect width="40" height="40" rx="12" fill="url(#gm)"/>
+          <path d="M20 8c.9 6 4 9.1 10 10-6 .9-9.1 4-10 10-.9-6-4-9.1-10-10 6-.9 9.1-4 10-10z" fill="#fff"/>
+          <circle cx="30" cy="10" r="1.6" fill="#ffe39a"/>
+        </svg>
+        <span class="marca__nome">{SITE_NOME}<small>guia de fã · jogo base</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Seções">
+        {menu.map(([href, rot]) => <a href={url(href)} aria-current={ativo(href) ? 'page' : undefined}>{rot}</a>)}
+      </nav>
+      <div class="topo__acoes">
+        {!semBusca && <Busca id="busca-topo" />}
+        <button class="botao-icone" type="button" id="tema" aria-label="Alternar modo claro/escuro" title="Modo claro/escuro">
+          <Icone nome="lua" class="so-claro" /><Icone nome="sol" class="so-escuro" />
+        </button>
+        <button class="botao-icone menu-toggle" type="button" id="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+          <Icone nome="menu" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <slot />
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__grade">
+        <div>
+          <h2>{SITE_NOME}</h2>
+          <p>Um guia feito por fã, em português, para quem joga Disney Dreamlight Valley em qualquer plataforma: PC, Mac, Xbox, PlayStation e Switch. Cobre só o jogo base e as atualizações gratuitas.</p>
+        </div>
+        <div>
+          <h2>Explorar</h2>
+          <ul>
+            {menu.slice(0, 4).map(([href, rot]) => <li><a href={url(href)}>{rot}</a></li>)}
+            <li><a href={url('novidades/')}>Novidades do site</a></li>
+            <li><a href={url('sobre/')}>Sobre e créditos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Ajude a melhorar</h2>
+          <ul>
+            <li><a href={`https://github.com/${REPO}/issues/new?template=erro-de-dado.yml`} target="_blank" rel="noopener">Reportar um erro</a></li>
+            <li><a href={`https://github.com/${REPO}`} target="_blank" rel="noopener">Código no GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape__aviso">
+        <p><strong>Site de fã, sem vínculo com a Disney ou a Gameloft.</strong> Disney Dreamlight Valley, seus personagens, nomes e imagens pertencem à Disney e à Gameloft. Os ícones de itens, receitas, bichinhos e personagens são imagens do jogo, usados aqui apenas para identificação, sem fins comerciais.</p>
+        <p>Dados e textos baseados na <a href="https://dreamlightvalleywiki.com/" target="_blank" rel="noopener">Dreamlight Valley Wiki</a>, sob a licença <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Os textos deste site seguem a mesma licença. Novidades conferidas nas notas de atualização oficiais da Gameloft.</p>
+      </div>
+    </div>
+  </footer>
+
+  <style is:global>
+    .so-escuro { display: none; }
+    :root[data-tema='escuro'] .so-claro { display: none; }
+    :root[data-tema='escuro'] .so-escuro { display: block; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-tema='claro']) .so-claro { display: none; }
+      :root:not([data-tema='claro']) .so-escuro { display: block; }
+    }
+  </style>
+  <script>
+    const raiz = document.documentElement;
+    const escuroAgora = () => raiz.dataset.tema ? raiz.dataset.tema === 'escuro' : matchMedia('(prefers-color-scheme: dark)').matches;
+    document.getElementById('tema')?.addEventListener('click', () => {
+      const novo = escuroAgora() ? 'claro' : 'escuro';
+      raiz.dataset.tema = novo;
+      try { localStorage.setItem('tema', novo); } catch {}
+    });
+    const menuBtn = document.getElementById('menu');
+    const nav = document.getElementById('nav');
+    menuBtn?.addEventListener('click', () => {
+      const aberto = nav.classList.toggle('aberto');
+      menuBtn.setAttribute('aria-expanded', String(aberto));
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,389 @@
+{
+  "fonte": {
+    "nome": "Dreamlight Valley Wiki",
+    "url": "https://dreamlightvalleywiki.com/Goofy's_Stall",
+    "revisao": 193040,
+    "licenca": "CC BY-SA"
+  },
+  "verificadoEm": "2026-12-05",
+  "barracas": [
+    {
+      "bioma": "prado-pacifico",
+      "sementes": [
+        {
+          "etapa": "Initial Repair",
+          "custoMelhoria": 0,
+          "semente": "Lettuce Seed",
+          "item": "lettuce",
+          "preco": 3
+        },
+        {
+          "etapa": "Upgrade 1",
+          "custoMelhoria": 800,
+          "duvidaNaFonte": true,
+          "semente": "Wheat Seed",
+          "item": "wheat",
+          "preco": 1
+        },
+        {
+          "etapa": "Upgrade 2",
+          "custoMelhoria": 1000,
+          "semente": "Carrot Seed",
+          "item": "carrot",
+          "preco": 10
+        }
+      ],
+      "rotativos": [
+        {
+          "item": "apple",
+          "nomeEn": "Apple",
+          "preco": 50,
+          "limiteDiario": 10
+        },
+        {
+          "item": "carrot",
+          "nomeEn": "Carrot",
+          "preco": 66,
+          "limiteDiario": 10
+        },
+        {
+          "item": "lettuce",
+          "nomeEn": "Lettuce",
+          "preco": 12,
+          "limiteDiario": 10
+        },
+        {
+          "item": "raspberry",
+          "nomeEn": "Raspberry",
+          "preco": 42,
+          "limiteDiario": 10
+        },
+        {
+          "item": "wheat",
+          "nomeEn": "Wheat",
+          "preco": 3,
+          "limiteDiario": 10
+        }
+      ]
+    },
+    {
+      "bioma": "praia-deslumbrante",
+      "sementes": [
+        {
+          "etapa": "Initial Repair",
+          "custoMelhoria": 1000,
+          "semente": "Sugarcane Seed",
+          "item": "sugarcane",
+          "preco": 5
+        },
+        {
+          "etapa": "Upgrade 1",
+          "custoMelhoria": 2000,
+          "semente": "Tomato Seed",
+          "item": "tomato",
+          "preco": 8
+        },
+        {
+          "etapa": "Upgrade 2",
+          "custoMelhoria": 3000,
+          "semente": "Corn Seed",
+          "item": "corn",
+          "preco": 15
+        }
+      ],
+      "rotativos": [
+        {
+          "item": "banana",
+          "nomeEn": "Banana",
+          "preco": 58,
+          "limiteDiario": 10
+        },
+        {
+          "item": "corn",
+          "nomeEn": "Corn",
+          "preco": 24,
+          "limiteDiario": 10
+        },
+        {
+          "item": "sugarcane",
+          "nomeEn": "Sugarcane",
+          "preco": 29,
+          "limiteDiario": 10
+        },
+        {
+          "item": "tomato",
+          "nomeEn": "Tomato",
+          "preco": 33,
+          "limiteDiario": 10
+        }
+      ]
+    },
+    {
+      "bioma": "floresta-da-bravura",
+      "sementes": [
+        {
+          "etapa": "Initial Repair",
+          "custoMelhoria": 1500,
+          "semente": "Bell Pepper Seed",
+          "item": "bell-pepper",
+          "preco": 12
+        },
+        {
+          "etapa": "Upgrade 1",
+          "custoMelhoria": 3500,
+          "semente": "Canola Seed",
+          "item": "canola",
+          "preco": 25
+        },
+        {
+          "etapa": "Upgrade 2",
+          "custoMelhoria": 7500,
+          "semente": "Onion Seed",
+          "item": "onion",
+          "preco": 50
+        }
+      ],
+      "rotativos": [
+        {
+          "item": "bell-pepper",
+          "nomeEn": "Bell Pepper",
+          "preco": 50,
+          "limiteDiario": 10
+        },
+        {
+          "item": "blueberry",
+          "nomeEn": "Blueberry",
+          "preco": 58,
+          "limiteDiario": 10
+        },
+        {
+          "item": "canola",
+          "nomeEn": "Canola",
+          "preco": 164,
+          "limiteDiario": 10
+        },
+        {
+          "item": "onion",
+          "nomeEn": "Onion",
+          "preco": 255,
+          "limiteDiario": 10
+        }
+      ]
+    },
+    {
+      "bioma": "clareira-da-confianca",
+      "sementes": [
+        {
+          "etapa": "Initial Repair",
+          "custoMelhoria": 2000,
+          "semente": "Rice Seed",
+          "item": "rice",
+          "preco": 35
+        },
+        {
+          "etapa": "Upgrade 1",
+          "custoMelhoria": 5000,
+          "semente": "Spinach Seed",
+          "item": "spinach",
+          "preco": 45
+        },
+        {
+          "etapa": "Upgrade 2",
+          "custoMelhoria": 10000,
+          "semente": "Okra Seed",
+          "item": "okra",
+          "preco": 135
+        }
+      ],
+      "rotativos": [
+        {
+          "item": "lemon",
+          "nomeEn": "Lemon",
+          "preco": 67,
+          "limiteDiario": 10
+        },
+        {
+          "item": "okra",
+          "nomeEn": "Okra",
+          "preco": 171,
+          "limiteDiario": 10
+        },
+        {
+          "item": "rice",
+          "nomeEn": "Rice",
+          "preco": 92,
+          "limiteDiario": 10
+        },
+        {
+          "item": "spinach",
+          "nomeEn": "Spinach",
+          "preco": 62,
+          "limiteDiario": 10
+        }
+      ]
+    },
+    {
+      "bioma": "planalto-ensolarado",
+      "sementes": [
+        {
+          "etapa": "Initial Repair",
+          "custoMelhoria": 3000,
+          "semente": "Chili Pepper Seed",
+          "item": "chili-pepper",
+          "preco": 20
+        },
+        {
+          "etapa": "Initial Repair",
+          "custoMelhoria": 3000,
+          "semente": "Cotton Seed",
+          "item": "cotton",
+          "preco": 42
+        },
+        {
+          "etapa": "Upgrade 1",
+          "custoMelhoria": 7500,
+          "semente": "Zucchini Seed",
+          "item": "zucchini",
+          "preco": 30
+        },
+        {
+          "etapa": "Upgrade 2",
+          "custoMelhoria": 15000,
+          "semente": "Soya Seed",
+          "item": "soya",
+          "preco": 60
+        }
+      ],
+      "rotativos": [
+        {
+          "item": "chili-pepper",
+          "nomeEn": "Chili Pepper",
+          "preco": 117,
+          "limiteDiario": 10
+        },
+        {
+          "item": "cocoa-bean",
+          "nomeEn": "Cocoa Bean",
+          "preco": 75,
+          "limiteDiario": 10
+        },
+        {
+          "item": "soya",
+          "nomeEn": "Soya",
+          "preco": 104,
+          "limiteDiario": 10
+        },
+        {
+          "item": "zucchini",
+          "nomeEn": "Zucchini",
+          "preco": 78,
+          "limiteDiario": 10
+        }
+      ]
+    },
+    {
+      "bioma": "picos-gelados",
+      "sementes": [
+        {
+          "etapa": "Initial Repair",
+          "custoMelhoria": 4000,
+          "semente": "Cucumber Seed",
+          "item": "cucumber",
+          "preco": 40
+        },
+        {
+          "etapa": "Upgrade 1",
+          "custoMelhoria": 10000,
+          "semente": "Eggplant Seed",
+          "item": "eggplant",
+          "preco": 95
+        },
+        {
+          "etapa": "Upgrade 2",
+          "custoMelhoria": 20000,
+          "semente": "Asparagus Seed",
+          "item": "asparagus",
+          "preco": 150
+        }
+      ],
+      "rotativos": [
+        {
+          "item": "asparagus",
+          "nomeEn": "Asparagus",
+          "preco": 200,
+          "limiteDiario": 10
+        },
+        {
+          "item": "cherry",
+          "nomeEn": "Cherry",
+          "preco": 83,
+          "limiteDiario": 10
+        },
+        {
+          "item": "cucumber",
+          "nomeEn": "Cucumber",
+          "preco": 239,
+          "limiteDiario": 10
+        },
+        {
+          "item": "eggplant",
+          "nomeEn": "Eggplant",
+          "preco": 462,
+          "limiteDiario": 10
+        }
+      ]
+    },
+    {
+      "bioma": "terras-esquecidas",
+      "sementes": [
+        {
+          "etapa": "Initial Repair",
+          "custoMelhoria": 5000,
+          "semente": "Pumpkin Seed",
+          "item": "pumpkin",
+          "preco": 275
+        },
+        {
+          "etapa": "Upgrade 1",
+          "custoMelhoria": 12500,
+          "semente": "Potato Seed",
+          "item": "potato",
+          "preco": 55
+        },
+        {
+          "etapa": "Upgrade 2",
+          "custoMelhoria": 25000,
+          "semente": "Leek Seed",
+          "item": "leek",
+          "preco": 120
+        }
+      ],
+      "rotativos": [
+        {
+          "item": "gooseberry",
+          "nomeEn": "Gooseberry",
+          "preco": 100,
+          "limiteDiario": 10
+        },
+        {
+          "item": "leek",
+          "nomeEn": "Leek",
+          "preco": 464,
+          "limiteDiario": 10
+        },
+        {
+          "item": "potato",
+          "nomeEn": "Potato",
+          "preco": 189,
+          "limiteDiario": 10
+        },
+        {
+          "item": "pumpkin",
+          "nomeEn": "Pumpkin",
+          "preco": 996,
+          "limiteDiario": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "praca",
+    "nomeEn": "Plaza",
+    "ordem": 1,
+    "desbloqueio": { "luzDosSonhos": 0, "notaEn": null },
+    "bichinhoEn": "Squirrels",
+    "vizinhos": ["prado-pacifico", "planalto-ensolarado", "floresta-da-bravura"],
+    "temBarracaPateta": false,
+    "cor": "#e9c46a",
+    "fonte": { "nome": "Dreamlight Valley Wiki", "url": "https://dreamlightvalleywiki.com/Plaza", "revisao": 190906, "licenca": "CC BY-SA" },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "prado-pacifico",
+    "nomeEn": "Peaceful Meadow",
+    "ordem": 2,
+    "desbloqueio": { "luzDosSonhos": 0, "notaEn": "Unlocked by the quest The Royal Tools" },
+    "bichinhoEn": "Rabbits",
+    "vizinhos": ["praca", "praia-deslumbrante", "clareira-da-confianca"],
+    "temBarracaPateta": true,
+    "cor": "#8ac926",
+    "fonte": { "nome": "Dreamlight Valley Wiki", "url": "https://dreamlightvalleywiki.com/Peaceful_Meadow", "revisao": 190843, "licenca": "CC BY-SA" },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "praia-deslumbrante",
+    "nomeEn": "Dazzle Beach",
+    "ordem": 3,
+    "desbloqueio": { "luzDosSonhos": 1000, "notaEn": null },
+    "bichinhoEn": "Sea Turtles",
+    "vizinhos": ["prado-pacifico", "clareira-da-confianca", "floresta-da-bravura"],
+    "temBarracaPateta": true,
+    "cor": "#4cc9f0",
+    "fonte": { "nome": "Dreamlight Valley Wiki", "url": "https://dreamlightvalleywiki.com/Dazzle_Beach", "revisao": 190844, "licenca": "CC BY-SA" },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "floresta-da-bravura",
+    "nomeEn": "Forest of Valor",
+    "ordem": 4,
+    "desbloqueio": { "luzDosSonhos": 2000, "notaEn": null },
+    "bichinhoEn": "Raccoons",
+    "vizinhos": ["praca", "praia-deslumbrante", "picos-gelados"],
+    "temBarracaPateta": true,
+    "cor": "#2a9d8f",
+    "fonte": { "nome": "Dreamlight Valley Wiki", "url": "https://dreamlightvalleywiki.com/Forest_of_Valor", "revisao": 193457, "licenca": "CC BY-SA" },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "clareira-da-confianca",
+    "nomeEn": "Glade of Trust",
+    "ordem": 5,
+    "desbloqueio": { "luzDosSonhos": 3000, "notaEn": null },
+    "bichinhoEn": "Crocodiles",
+    "vizinhos": ["prado-pacifico", "praia-deslumbrante"],
+    "temBarracaPateta": true,
+    "cor": "#52b788",
+    "fonte": { "nome": "Dreamlight Valley Wiki", "url": "https://dreamlightvalleywiki.com/Glade_of_Trust", "revisao": 193449, "licenca": "CC BY-SA" },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "planalto-ensolarado",
+    "nomeEn": "Sunlit Plateau",
+    "ordem": 6,
+    "desbloqueio": { "luzDosSonhos": 5000, "notaEn": null },
+    "bichinhoEn": "Sunbirds",
+    "vizinhos": ["praca", "terras-esquecidas"],
+    "temBarracaPateta": true,
+    "cor": "#f4a261",
+    "fonte": { "nome": "Dreamlight Valley Wiki", "url": "https://dreamlightvalleywiki.com/Sunlit_Plateau", "revisao": 190847, "licenca": "CC BY-SA" },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "picos-gelados",
+    "nomeEn": "Frosted Heights",
+    "ordem": 7,
+    "desbloqueio": { "luzDosSonhos": 7000, "notaEn": null },
+    "bichinhoEn": "Foxes",
+    "vizinhos": ["floresta-da-bravura"],
+    "temBarracaPateta": true,
+    "cor": "#a2d2ff",
+    "fonte": { "nome": "Dreamlight Valley Wiki", "url": "https://dreamlightvalleywiki.com/Frosted_Heights", "revisao": 190848, "licenca": "CC BY-SA" },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "terras-esquecidas",
+    "nomeEn": "Forgotten Lands",
+    "ordem": 8,
+    "desbloqueio": { "luzDosSonhos": 10000, "notaEn": null },
+    "bichinhoEn": "Ravens",
+    "vizinhos": ["planalto-ensolarado"],
+    "temBarracaPateta": true,
+    "cor": "#7b6d8d",
+    "fonte": { "nome": "Dreamlight Valley Wiki", "url": "https://dreamlightvalleywiki.com/Forgotten_Lands", "revisao": 193456, "licenca": "CC BY-SA" },
+    "verificadoEm": "2026-12-05"
+  }
+]

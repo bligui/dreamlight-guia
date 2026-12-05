@@ -1,0 +1,12 @@
+---
+// Selo exibido quando o nome em PT-BR não é o oficial do jogo.
+const { nome, mini = false } = Astro.props;
+const titulo = nome?.pendente
+  ? 'Ainda sem tradução: mostrando o nome em inglês'
+  : `Tradução não oficial — confira no jogo. Original: ${nome?.en}`;
+---
+{nome && !nome.oficial && (
+  <span class:list={['selo selo--nao-oficial', { 'selo--mini': mini }]} title={titulo}>
+    {nome.pendente ? 'sem tradução' : 'tradução não oficial'}
+  </span>
+)}

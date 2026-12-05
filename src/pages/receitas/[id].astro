@@ -1,0 +1,118 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icone from '../../components/Icone.astro';
+import Valor from '../../components/Valor.astro';
+import SeloTraducao from '../../components/SeloTraducao.astro';
+import SeloVerificado from '../../components/SeloVerificado.astro';
+import BotaoReportar from '../../components/BotaoReportar.astro';
+import { url, urlImagem } from '../../lib/config.js';
+import { receitas, categoriaReceitaPt, itemPorId, itensDoGenerico, biomaPorId, origemPt } from '../../lib/dados.js';
+
+export function getStaticPaths() {
+  return receitas.map((receita) => ({ params: { id: receita.id }, props: { receita } }));
+}
+const { receita } = Astro.props;
+const tons = { entrada: '#52b788', 'prato-principal': '#f4a261', sobremesa: '#f27aa0' };
+const total = receita.ingredientes.reduce((s, i) => s + i.qtd, 0);
+const ondeAchar = (ing) => {
+  if (ing.tipo === 'generico') {
+    const ops = itensDoGenerico(ing.ref);
+    return ops.length ? `Ex.: ${ops.slice(0, 4).map((i) => i.nome.pt).join(', ')}` : '';
+  }
+  const it = itemPorId[ing.ref];
+  if (!it) return 'Item ainda não cadastrado';
+  const partes = [];
+  if (it.compras.length) partes.push(it.compras.map((c) => c.bioma ? `Pateta (${biomaPorId[c.bioma].nome.pt})` : origemPt(c.loja)).join(', '));
+  const outras = it.origens.filter((o) => !['barraca-pateta', 'chez-remy', 'barraca-gemas-aladdin', 'caravana-pateta'].includes(o));
+  if (outras.length) partes.push(outras.map(origemPt).join(', ') + (it.biomas.length ? ` em ${it.biomas.map((b) => biomaPorId[b].nome.pt).join(', ')}` : ''));
+  return partes.join(' · ');
+};
+---
+<Base titulo={receita.nome.pt} descricao={`Como fazer ${receita.nome.pt} em Disney Dreamlight Valley: ingredientes, estrelas, energia e preço.`}>
+  <div class="container">
+    <div class="detalhe">
+      <aside class="detalhe__vitrine" style={`--tom:${tons[receita.categoria] || '#8b6cff'}`}>
+        <div class="detalhe__foto">
+          {receita.imagem && <img src={urlImagem(receita.imagem)} alt={receita.nome.pt} width="128" height="128" />}
+        </div>
+        <dl class="detalhe__fatos">
+          <div class="fato fato--inteiro"><dt>Estrelas</dt><dd><Valor tipo="estrelas" valor={receita.estrelas} /></dd></div>
+          <div class="fato"><dt>Venda</dt><dd><Valor tipo="moeda" valor={receita.precoVenda} minimo={receita.valoresMinimos} /></dd></div>
+          <div class="fato"><dt>Energia</dt><dd><Valor tipo="energia" valor={receita.energia} minimo={receita.valoresMinimos} /></dd></div>
+          <div class="fato"><dt>Tipo</dt><dd>{categoriaReceitaPt(receita.categoria).pt}</dd></div>
+          <div class="fato"><dt>Ingredientes</dt><dd>{total}</dd></div>
+        </dl>
+        <div class="detalhe__rodape">
+          <SeloVerificado data={receita.verificadoEm} fonte={receita.fonte} />
+          <BotaoReportar tipo="receita" id={receita.id} nome={receita.nome.pt} />
+        </div>
+      </aside>
+
+      <div>
+        <nav class="migalhas" aria-label="Você está em"><a href={url()}>Início</a> › <a href={url('receitas/')}>Receitas</a> › <span>{receita.nome.pt}</span></nav>
+        <div class="detalhe__titulo">
+          <h1>{receita.nome.pt}</h1>
+          {receita.nome.en !== receita.nome.pt && <p class="nome-en">Em inglês: {receita.nome.en}</p>}
+          <div class="detalhe__selos">
+            <span class="selo">{categoriaReceitaPt(receita.categoria).pt}</span>
+            <SeloTraducao nome={receita.nome} />
+          </div>
+        </div>
+
+        <section class="bloco">
+          <h2><Icone nome="panela" /> Ingredientes</h2>
+          <div class="ingredientes">
+            {receita.ingredientes.map((ing) => {
+              const conteudo = (
+                <>
+                  {ing.qtd > 1 && <span class="qtd">×{ing.qtd}</span>}
+                  {ing.imagem ? <img src={urlImagem(ing.imagem)} alt="" width="64" height="64" loading="lazy" /> : <span style="width:64px;height:64px"></span>}
+                  <strong>{ing.nome.pt}</strong>
+                  <SeloTraducao nome={ing.nome} mini />
+                </>
+              );
+              return ing.tipo === 'item' && ing.existe
+                ? <a class="ingrediente" href={url(`itens/${ing.ref}/`)}>{conteudo}</a>
+                : <div class:list={['ingrediente', { 'ingrediente--generico': ing.tipo === 'generico' }]}>{conteudo}</div>;
+            })}
+          </div>
+          {receita.valoresMinimos && (
+            <div class="aviso" style="margin-top:16px"><Icone nome="info" />
+              <span>Esta receita aceita ingredientes genéricos (as caixas tracejadas). Energia e preço de venda variam conforme o que você usar; os números mostrados são o mínimo.</span>
+            </div>
+          )}
+        </section>
+
+        <section class="bloco">
+          <h2><Icone nome="mapa" /> Onde achar cada ingrediente</h2>
+          <div class="tabela-wrap">
+            <table>
+              <thead><tr><th>Ingrediente</th><th>Onde achar</th></tr></thead>
+              <tbody>
+                {receita.ingredientes.map((ing) => (
+                  <tr>
+                    <td>{ing.tipo === 'item' && ing.existe
+                      ? <a class="celula-item" href={url(`itens/${ing.ref}/`)}>{ing.imagem && <img src={urlImagem(ing.imagem)} alt="" width="36" height="36" loading="lazy" />}{ing.nome.pt}{ing.qtd > 1 && ` ×${ing.qtd}`}</a>
+                      : <span class="celula-item">{ing.imagem && <img src={urlImagem(ing.imagem)} alt="" width="36" height="36" loading="lazy" />}{ing.nome.pt}{ing.qtd > 1 && ` ×${ing.qtd}`}</span>}</td>
+                    <td style="color:var(--ink-2);font-size:.9rem">{ondeAchar(ing)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="bloco">
+          <h2><Icone nome="livro" /> Como desbloquear</h2>
+          {receita.desbloqueio.tipo === 'cozinhar'
+            ? <p>Você aprende a receita na primeira vez que cozinha essa combinação de ingredientes numa estação de cozinha. A wiki não indica nenhuma condição especial para ela. Só lembre que alguns ingredientes aparecem apenas depois de abrir certos biomas ou lojas.</p>
+            : <p>{receita.desbloqueio.notaPt || receita.desbloqueio.notaEn}</p>}
+        </section>
+
+        <p style="font-size:.85rem;color:var(--ink-3)">
+          Fonte: <a href={receita.fonte.url} target="_blank" rel="noopener">{receita.fonte.nome}</a> ({receita.fonte.licenca}){receita.fonte.revisao && `, revisão ${receita.fonte.revisao}`}.
+        </p>
+      </div>
+    </div>
+  </div>
+</Base>

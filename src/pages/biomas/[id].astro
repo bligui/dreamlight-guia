@@ -1,0 +1,109 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icone from '../../components/Icone.astro';
+import Valor from '../../components/Valor.astro';
+import SeloTraducao from '../../components/SeloTraducao.astro';
+import SeloVerificado from '../../components/SeloVerificado.astro';
+import { url, urlImagem } from '../../lib/config.js';
+import { biomas, biomaPorId, itens, itemPorId, barracaPorBioma, fontePateta, numero, LUZ, lagoPt } from '../../lib/dados.js';
+
+export function getStaticPaths() {
+  return biomas.map((bioma) => ({ params: { id: bioma.id }, props: { bioma } }));
+}
+const { bioma } = Astro.props;
+const aqui = itens.filter((i) => i.biomas.includes(bioma.id));
+const grupos = [
+  { titulo: 'Para coletar', icone: 'folha', lista: aqui.filter((i) => i.origens.includes('coleta')) },
+  { titulo: 'Para pescar', icone: 'peixe', lista: aqui.filter((i) => i.origens.includes('pesca')) },
+  { titulo: 'Para minerar', icone: 'picareta', lista: aqui.filter((i) => i.origens.includes('mineracao')) },
+  { titulo: 'Para plantar', icone: 'semente', lista: aqui.filter((i) => i.origens.includes('jardinagem')) },
+];
+const barraca = barracaPorBioma[bioma.id];
+---
+<Base titulo={bioma.nome.pt} descricao={`${bioma.nome.pt} em Disney Dreamlight Valley: o que coletar, pescar, minerar e comprar na barraca do Pateta.`}>
+  <header class="cabecalho-bioma" style={`--tom:${bioma.cor}`}>
+    <div class="container">
+      <nav class="migalhas" aria-label="Você está em"><a href={url()}>Início</a> › <a href={url('biomas/')}>Biomas</a> › <span>{bioma.nome.pt}</span></nav>
+      <h1>{bioma.nome.pt}</h1>
+      <p class="nome-en">Em inglês: {bioma.nomeEn}</p>
+      <div class="detalhe__selos">
+        <span class="selo selo--ouro">{bioma.desbloqueio.luzDosSonhos ? `Abre com ${numero(bioma.desbloqueio.luzDosSonhos)} de ${LUZ.pt}` : 'Aberto desde o começo'}</span>
+        {!LUZ.oficial && bioma.desbloqueio.luzDosSonhos > 0 && <SeloTraducao nome={LUZ} mini />}
+        <span class="selo selo--neutro"><Icone nome="pata" /> {bioma.bichinho.pt}</span>
+        <SeloVerificado data={bioma.verificadoEm} fonte={bioma.fonte} />
+      </div>
+      <p style="margin:0;color:var(--ink-2)">Vizinhos: {bioma.vizinhos.map((v, k) => <>{k > 0 && ', '}<a href={url(`biomas/${v}/`)}>{biomaPorId[v].nome.pt}</a></>)}</p>
+    </div>
+  </header>
+
+  <div class="container" style="padding-top:28px">
+    <div class="aviso aviso--info" style="margin-bottom:20px"><Icone nome="info" />
+      <span>Amostra: por enquanto esta página mostra só os itens já cadastrados. A lista completa do bioma entra na próxima etapa.</span>
+    </div>
+    <div class="colunas">
+      {grupos.filter((g) => g.lista.length).map((g) => (
+        <section class="bloco">
+          <h2><Icone nome={g.icone} /> {g.titulo}</h2>
+          <ul class="lista-linhas">
+            {g.lista.map((i) => (
+              <li><a class="linha" href={url(`itens/${i.id}/`)}>
+                <img src={urlImagem(i.imagem)} alt="" width="48" height="48" loading="lazy" />
+                <div><strong>{i.nome.pt}</strong>{g.icone === 'peixe' && i.lagos.length > 0 && <span>Lagos: {i.lagos.map(lagoPt).join(', ').toLowerCase()}</span>}</div>
+                <div class="linha__fim"><Valor tipo="moeda" valor={i.precoVenda} /></div>
+              </a></li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    {barraca && (
+      <section class="bloco" style="margin-top:8px">
+        <h2><Icone nome="loja" /> Barraca do Pateta</h2>
+        <div class="colunas">
+          <div>
+            <h3>Sementes (fixas)</h3>
+            <div class="tabela-wrap">
+              <table>
+                <thead><tr><th>Semente</th><th>Libera em</th><th class="num">Preço</th></tr></thead>
+                <tbody>
+                  {barraca.sementes.map((s) => (
+                    <tr>
+                      <td>{itemPorId[s.item]
+                        ? <a class="celula-item" href={url(`itens/${s.item}/`)}><img src={urlImagem(itemPorId[s.item].imagem)} alt="" width="36" height="36" loading="lazy" />{s.nome.pt}</a>
+                        : <span class="celula-item">{s.nome.pt}</span>}</td>
+                      <td>{s.etapaPt}{s.custoMelhoria ? <> · <Valor tipo="moeda" valor={s.custoMelhoria} /></> : ''}{s.duvidaNaFonte && <span class="selo selo--nao-oficial selo--mini" title="A própria wiki marca este valor como incerto"> a confirmar</span>}</td>
+                      <td class="num"><Valor tipo="moeda" valor={s.preco} /></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <h3>Estoque rotativo</h3>
+            <p style="font-size:.9rem;color:var(--ink-2)">Muda todo dia: a cada dia aparecem alguns destes, com limite de compra diário.</p>
+            <div class="tabela-wrap">
+              <table>
+                <thead><tr><th>Item</th><th class="num">Preço</th><th class="num">Limite/dia</th></tr></thead>
+                <tbody>
+                  {barraca.rotativos.map((r) => (
+                    <tr>
+                      <td>{itemPorId[r.item]
+                        ? <a class="celula-item" href={url(`itens/${r.item}/`)}><img src={urlImagem(itemPorId[r.item].imagem)} alt="" width="36" height="36" loading="lazy" />{r.nome.pt}</a>
+                        : <span class="celula-item">{r.nome.pt}</span>}</td>
+                      <td class="num"><Valor tipo="moeda" valor={r.preco} /></td>
+                      <td class="num">{r.limiteDiario ?? '—'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:.85rem;color:var(--ink-3);margin-top:12px">Fonte: <a href={fontePateta.url} target="_blank" rel="noopener">Dreamlight Valley Wiki — Goofy's Stall</a>.</p>
+      </section>
+    )}
+    {!barraca && <p style="color:var(--ink-2)">A Praça não tem barraca do Pateta.</p>}
+  </div>
+</Base>

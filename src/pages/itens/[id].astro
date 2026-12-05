@@ -1,0 +1,139 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icone from '../../components/Icone.astro';
+import Valor from '../../components/Valor.astro';
+import SeloTraducao from '../../components/SeloTraducao.astro';
+import SeloVerificado from '../../components/SeloVerificado.astro';
+import BotaoReportar from '../../components/BotaoReportar.astro';
+import { url, urlImagem } from '../../lib/config.js';
+import { itens, biomaPorId, receitasComItem, categoriaPt, origemPt, lagoPt, formatarTempo, genericoPorId, numero } from '../../lib/dados.js';
+
+export function getStaticPaths() {
+  return itens.map((item) => ({ params: { id: item.id }, props: { item } }));
+}
+const { item } = Astro.props;
+const cat = categoriaPt(item.categoria);
+const tom = biomaPorId[item.biomas[0]]?.cor;
+const { diretas, genericas } = receitasComItem(item);
+const generico = genericoPorId[item.categoria];
+const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Remy', 'barraca-gemas-aladdin': 'Barraca de gemas do Aladdin' };
+---
+<Base titulo={item.nome.pt} descricao={`${item.nome.pt} em Disney Dreamlight Valley: onde encontrar, preço de venda, energia e receitas.`}>
+  <div class="container">
+    <div class="detalhe">
+      <aside class="detalhe__vitrine" style={tom ? `--tom:${tom}` : undefined}>
+        <div class="detalhe__foto">
+          {item.imagem && <img src={urlImagem(item.imagem)} alt={item.nome.pt} width="128" height="128" />}
+        </div>
+        <dl class="detalhe__fatos">
+          <div class="fato"><dt>Venda</dt><dd><Valor tipo="moeda" valor={item.precoVenda} />{item.precoVenda == null && '—'}</dd></div>
+          <div class="fato"><dt>Energia</dt><dd>{item.energia != null ? <Valor tipo="energia" valor={item.energia} /> : <span title="Não pode ser comido">não comestível</span>}</dd></div>
+          {item.tempoCrescimentoMin != null && <div class="fato"><dt>Crescimento</dt><dd>{formatarTempo(item.tempoCrescimentoMin)}</dd></div>}
+          {item.tempoReaparecimentoMin != null && <div class="fato"><dt>Reaparece em</dt><dd>{formatarTempo(item.tempoReaparecimentoMin)}</dd></div>}
+          {item.lagos.length > 0 && <div class="fato"><dt>Lago (raridade)</dt><dd>{item.lagos.map(lagoPt).join(' ou ')}</dd></div>}
+          {item.horario && <div class="fato"><dt>Horário</dt><dd>{item.horario}</dd></div>}
+        </dl>
+        <div class="detalhe__rodape">
+          <SeloVerificado data={item.verificadoEm} fonte={item.fonte} />
+          <BotaoReportar tipo="item" id={item.id} nome={item.nome.pt} />
+        </div>
+      </aside>
+
+      <div>
+        <nav class="migalhas" aria-label="Você está em"><a href={url()}>Início</a> › <a href={url('itens/')}>Itens</a> › <span>{item.nome.pt}</span></nav>
+        <div class="detalhe__titulo">
+          <h1>{item.nome.pt}</h1>
+          {item.nome.en !== item.nome.pt && <p class="nome-en">Em inglês: {item.nome.en}</p>}
+          <div class="detalhe__selos">
+            <span class="selo">{cat.pt}</span>
+            <SeloTraducao nome={item.nome} />
+            {item.biomas.map((b) => <a class="selo selo-bioma" style={`--tom:${biomaPorId[b].cor}`} href={url(`biomas/${b}/`)}><i></i>{biomaPorId[b].nome.pt}</a>)}
+          </div>
+        </div>
+
+        {item.plataformas && (
+          <div class="aviso aviso--info" style="margin-bottom:18px"><Icone nome="info" />
+            <div>{Object.entries(item.plataformas).map(([p, t]) => <p><strong>{p}:</strong> {t}</p>)}</div>
+          </div>
+        )}
+
+        <section class="bloco">
+          <h2><Icone nome="mapa" /> Onde encontrar</h2>
+          <ul class="lista-linhas">
+            {item.origens.filter((o) => !['barraca-pateta', 'chez-remy', 'barraca-gemas-aladdin'].includes(o)).map((o) => (
+              <li class="linha" style="grid-template-columns:40px 1fr">
+                <Icone nome={o === 'pesca' ? 'peixe' : o === 'mineracao' ? 'picareta' : o === 'jardinagem' ? 'semente' : 'folha'} style="width:24px;height:24px;margin:auto;color:var(--accent)" />
+                <div>
+                  <strong>{origemPt(o)}</strong>
+                  <span>
+                    {o === 'jardinagem' && item.semente ? `Plante ${item.semente.nome.pt}` : item.biomas.length ? item.biomas.map((b) => biomaPorId[b].nome.pt).join(', ') : ''}
+                    {o === 'pesca' && item.lagos.length ? ` · lagos ${item.lagos.map(lagoPt).join(' ou ').toLowerCase()}` : ''}
+                  </span>
+                </div>
+              </li>
+            ))}
+          </ul>
+          {item.compras.length > 0 && (
+            <>
+              <h3 style="margin-top:18px">Onde comprar</h3>
+              <ul class="lista-linhas">
+                {item.compras.map((c) => (
+                  <li class="linha" style="grid-template-columns:40px 1fr auto">
+                    <Icone nome="loja" style="width:24px;height:24px;margin:auto;color:var(--accent)" />
+                    <div>
+                      <strong>{nomeLoja[c.loja] || origemPt(c.loja)}{c.bioma && ` · ${biomaPorId[c.bioma].nome.pt}`}</strong>
+                      <span>{c.rotativo ? `Aparece no estoque rotativo${c.limiteDiario ? ` (até ${c.limiteDiario} por dia)` : ''}` : c.loja === 'chez-remy' ? 'Disponível depois de abrir o restaurante' : ''}</span>
+                    </div>
+                    <div class="linha__fim"><Valor tipo="moeda" valor={c.preco} /></div>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          {item.semente && (
+            <p style="margin-top:14px;color:var(--ink-2);font-size:.95rem">
+              <Icone nome="semente" style="width:16px;height:16px;display:inline;vertical-align:-3px;color:var(--mint)" />
+              Semente: <strong>{item.semente.nome.pt}</strong>{!item.semente.nome.oficial && <> <SeloTraducao nome={item.semente.nome} mini /></>}
+              {item.tempoCrescimentoMin != null && <> · cresce em {formatarTempo(item.tempoCrescimentoMin)}</>}
+            </p>
+          )}
+        </section>
+
+        <section class="bloco">
+          <h2><Icone nome="panela" /> Em quais receitas entra</h2>
+          {diretas.length === 0 && genericas.length === 0 && <p style="color:var(--ink-2)">Nenhuma receita da amostra usa este item.</p>}
+          {diretas.length > 0 && (
+            <ul class="lista-linhas">
+              {diretas.map((r) => (
+                <li><a class="linha" href={url(`receitas/${r.id}/`)}>
+                  <img src={urlImagem(r.imagem)} alt="" width="48" height="48" loading="lazy" />
+                  <div><strong>{r.nome.pt}</strong><Valor tipo="estrelas" valor={r.estrelas} /></div>
+                  <div class="linha__fim"><Valor tipo="moeda" valor={r.precoVenda} minimo={r.valoresMinimos} /><Valor tipo="energia" valor={r.energia} minimo={r.valoresMinimos} /></div>
+                </a></li>
+              ))}
+            </ul>
+          )}
+          {genericas.length > 0 && (
+            <>
+              <h3 style="margin-top:18px">Também serve como “{generico?.nome.pt.toLowerCase() || cat.pt.toLowerCase()}”</h3>
+              <ul class="lista-linhas">
+                {genericas.map((r) => (
+                  <li><a class="linha" href={url(`receitas/${r.id}/`)}>
+                    <img src={urlImagem(r.imagem)} alt="" width="48" height="48" loading="lazy" />
+                    <div><strong>{r.nome.pt}</strong><Valor tipo="estrelas" valor={r.estrelas} /></div>
+                    <div class="linha__fim"><Valor tipo="moeda" valor={r.precoVenda} minimo={r.valoresMinimos} /></div>
+                  </a></li>
+                ))}
+              </ul>
+            </>
+          )}
+        </section>
+
+        <p style="font-size:.85rem;color:var(--ink-3)">
+          Fonte: <a href={item.fonte.url} target="_blank" rel="noopener">{item.fonte.nome}</a> ({item.fonte.licenca}){item.fonte.revisao && `, revisão ${item.fonte.revisao}`}.
+          {item.corrigido && ' Este item tem correções manuais.'}
+        </p>
+      </div>
+    </div>
+  </div>
+</Base>

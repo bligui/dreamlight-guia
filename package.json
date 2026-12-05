@@ -1,0 +1,24 @@
+{
+  "name": "dreamlight-guia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Guia de fã (não oficial) de Disney Dreamlight Valley em português — somente o jogo base.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run validar && astro build",
+    "preview": "astro preview",
+    "validar": "node scripts/validar.mjs",
+    "coletar": "node scripts/coletar-wiki.mjs",
+    "coletar:amostra": "node scripts/coletar-wiki.mjs --amostra"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^6.1.6",
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/nunito": "^5.3.0",
+    "astro": "^7.4.14",
+    "preact": "^11.3.0",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  }
+}

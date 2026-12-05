@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import { REPO } from '../lib/config.js';
+---
+<Base titulo="Sobre e créditos">
+  <div class="container" style="max-width:780px">
+    <header class="cabecalho-pagina">
+      <h1>Sobre este guia</h1>
+      <p>O Guia do Vale é um projeto de fã, sem fins lucrativos, para ajudar quem joga Disney Dreamlight Valley em português.</p>
+    </header>
+    <section class="bloco">
+      <h2>Sem vínculo oficial</h2>
+      <p>Este site <strong>não é oficial</strong> e não tem relação com a Disney nem com a Gameloft. Disney Dreamlight Valley, personagens, nomes e imagens do jogo pertencem aos seus donos. Não usamos logotipos nem artes promocionais. Os ícones de itens, receitas, bichinhos e personagens são imagens do jogo, mostradas só para ajudar a reconhecer cada coisa.</p>
+    </section>
+    <section class="bloco">
+      <h2>De onde vêm os dados</h2>
+      <ul>
+        <li><a href="https://dreamlightvalleywiki.com/" target="_blank" rel="noopener">Dreamlight Valley Wiki</a>: fonte principal. Os textos da wiki estão sob a licença <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" target="_blank" rel="noopener">CC BY-SA 4.0</a>, e os textos deste site seguem a mesma licença. Cada página tem link para a página da wiki usada.</li>
+        <li><a href="https://disneydreamlightvalley.com/news" target="_blank" rel="noopener">Notas de atualização oficiais da Gameloft</a>: usadas para conferir novidades. Os resumos são escritos com palavras próprias.</li>
+      </ul>
+      <p>Cada item mostra a data em que foi conferido na fonte (selo “verificado em”).</p>
+    </section>
+    <section class="bloco">
+      <h2>Nomes em português</h2>
+      <p>Usamos o nome oficial da versão brasileira do jogo sempre que existe uma fonte confiável. Quando não existe, traduzimos do inglês e marcamos com o selo <span class="selo selo--nao-oficial selo--mini">tradução não oficial</span>. Se você souber o nome certo, use o botão “Reportar erro” na página do item.</p>
+    </section>
+    <section class="bloco">
+      <h2>Só o jogo base</h2>
+      <p>O guia cobre o jogo base e as atualizações gratuitas. Expansões e pacotes pagos ficam de fora: A Rift in Time, The Storybook Vale, Wishblossom Ranch, The Keepsake Sea e o pacote de aventura Honeyglow Woods.</p>
+    </section>
+    <p><a href={`https://github.com/${REPO}`} target="_blank" rel="noopener">Código e dados no GitHub</a></p>
+  </div>
+</Base>

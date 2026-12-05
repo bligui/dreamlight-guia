@@ -1,0 +1,49 @@
+---
+// Filtro genérico para grades de cards.
+// Chips: <button class="chip" data-filtro="categoria" data-valor="peixe">  (data-valor="" = todos)
+// Campos de lista nos cards (ex.: data-biomas="a b") combinam por "contém".
+// Ordenação: <select data-ordenar> com valores "nome", "venda", "energia".
+---
+<script>
+  document.querySelectorAll('[data-grade-filtravel]').forEach((raiz) => {
+    const grade = raiz.querySelector('[data-grade]');
+    const cards = [...grade.querySelectorAll('[data-filtravel]')];
+    const contagem = raiz.querySelector('[data-contagem]');
+    const vazio = raiz.querySelector('[data-vazio]');
+    const estado = {};
+    const plural = (n) => `${n} ${n === 1 ? raiz.dataset.singular : raiz.dataset.plural}`;
+
+    function aplicar() {
+      let vis = 0;
+      for (const c of cards) {
+        const ok = Object.entries(estado).every(([campo, valor]) => {
+          if (!valor) return true;
+          const v = c.dataset[campo] || '';
+          return v.split(' ').includes(valor);
+        });
+        c.hidden = !ok;
+        if (ok) vis++;
+      }
+      if (contagem) contagem.textContent = plural(vis);
+      if (vazio) vazio.hidden = vis > 0;
+    }
+
+    raiz.querySelectorAll('.chip[data-filtro]').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const campo = chip.dataset.filtro;
+        estado[campo] = chip.dataset.valor;
+        raiz.querySelectorAll(`.chip[data-filtro="${campo}"]`).forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+        aplicar();
+      });
+    });
+
+    raiz.querySelector('[data-ordenar]')?.addEventListener('change', (ev) => {
+      const campo = ev.target.value;
+      const ord = [...cards].sort((a, b) => campo === 'nome'
+        ? a.dataset.nome.localeCompare(b.dataset.nome, 'pt-BR')
+        : Number(b.dataset[campo]) - Number(a.dataset[campo]));
+      ord.forEach((c) => grade.appendChild(c));
+    });
+    aplicar();
+  });
+</script>

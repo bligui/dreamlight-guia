@@ -1,0 +1,46 @@
+[
+  {
+    "id": "peixe",
+    "nomeEn": "Fish",
+    "termo": "Any Fish",
+    "imagem": "genericos/peixe.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Category:Fish"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "vegetal",
+    "nomeEn": "Vegetables",
+    "termo": "Any Vegetables",
+    "imagem": "genericos/vegetal.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Category:Vegetables"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fruto-do-mar",
+    "nomeEn": "Seafood",
+    "termo": "Any Seafood",
+    "imagem": "genericos/fruto-do-mar.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Category:Seafood"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fruta",
+    "nomeEn": "Fruit",
+    "termo": "Any Fruit",
+    "imagem": "genericos/fruta.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Category:Fruit"
+    },
+    "verificadoEm": "2026-12-05"
+  }
+]

@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/config.js';
+import { novidades, formatarData } from '../lib/dados.js';
+---
+<Base titulo="Novidades do site" descricao="Histórico de mudanças do Guia do Vale.">
+  <div class="container" style="max-width:780px">
+    <header class="cabecalho-pagina">
+      <h1>Novidades do site</h1>
+      <p>Tudo o que mudou neste guia, por data: itens novos, correções e funcionalidades. As atualizações do jogo em si estão em <a href={url('atualizacoes/')}>Atualizações do jogo</a>.</p>
+    </header>
+    <ol class="linha-tempo">
+      {novidades.map((n) => (
+        <li>
+          <time datetime={n.data}>{formatarData(n.data)}</time>
+          <h2 style="font-size:1.3rem;margin:4px 0 8px">{n.titulo}</h2>
+          <ul style="padding-left:1.2em;margin:0;color:var(--ink-2)">{n.itens.map((t) => <li>{t}</li>)}</ul>
+          {n.fonte && <p style="font-size:.85rem;margin-top:6px"><a href={n.fonte.url} target="_blank" rel="noopener">{n.fonte.nome}</a></p>}
+        </li>
+      ))}
+    </ol>
+  </div>
+</Base>

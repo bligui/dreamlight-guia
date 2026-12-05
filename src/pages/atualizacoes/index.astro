@@ -1,0 +1,75 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icone from '../../components/Icone.astro';
+import SeloVerificado from '../../components/SeloVerificado.astro';
+import { url } from '../../lib/config.js';
+import { atualizacoes, proximaAtualizacao, problemas, formatarData } from '../../lib/dados.js';
+const [ultima, ...anteriores] = atualizacoes;
+const abertos = problemas.filter((p) => !p.resolvidoEm).length;
+const secoes = [['adicionado', 'O que entrou', 'brilho'], ['mudou', 'O que mudou', 'seta'], ['corrigido', 'Bugs corrigidos', 'check']];
+---
+<Base titulo="Atualizações do jogo" descricao="Atualizações oficiais de Disney Dreamlight Valley resumidas em português, só com o que vale para o jogo base.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Atualizações do jogo</h1>
+      <p>Cada atualização oficial resumida em português, com o que entrou, o que mudou e quais bugs foram corrigidos. Só aparece o que vale para o jogo base: conteúdo de expansões e pacotes pagos fica de fora. As mudanças deste site estão em <a href={url('novidades/')}>Novidades</a>.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="botao" href={url('atualizacoes/problemas/')}><Icone nome="alerta" /> Problemas conhecidos <span class="selo selo--mini">{abertos} em aberto</span></a>
+      </div>
+    </header>
+
+    {proximaAtualizacao && (
+      <div class="aviso" style="margin-bottom:20px"><Icone nome="relogio" />
+        <span><strong>Vem aí: {proximaAtualizacao.titulo}</strong>, prevista para {formatarData(proximaAtualizacao.dataPrevista)}. {proximaAtualizacao.resumo} <a href={proximaAtualizacao.fonte.url} target="_blank" rel="noopener">Fonte</a></span>
+      </div>
+    )}
+
+    {ultima && (
+      <article class="bloco atualizacao atualizacao--destaque" id={ultima.id}>
+        <span class="selo selo--ouro"><Icone nome="novidade" /> Mais recente</span>
+        <h2 style="margin-top:10px">{ultima.titulo}</h2>
+        <p class="atualizacao__meta"><time datetime={ultima.data}>{formatarData(ultima.data)}</time>{ultima.versao && <> · versão {ultima.versao}</>}</p>
+        <p class="lead">{ultima.resumo}</p>
+        <div class="colunas">
+          {secoes.filter(([k]) => ultima[k].length).map(([k, t, ic]) => (
+            <div><h3><Icone nome={ic} style="width:18px;height:18px;display:inline;vertical-align:-3px;color:var(--accent)" /> {t}</h3><ul>{ultima[k].map((x) => <li>{x}</li>)}</ul></div>
+          ))}
+        </div>
+        <div class="atualizacao__rodape">
+          {ultima.fontes.map((f) => <a class="botao botao--pequeno" href={f.url} target="_blank" rel="noopener"><Icone nome="externo" /> {f.nome}</a>)}
+          <SeloVerificado data={ultima.verificadoEm} />
+        </div>
+      </article>
+    )}
+
+    {anteriores.length > 0 && (
+      <section class="secao">
+        <h2>Anteriores</h2>
+        <ol class="linha-tempo">
+          {anteriores.map((a) => (
+            <li id={a.id}>
+              <time datetime={a.data}>{formatarData(a.data)}{a.versao && ` · versão ${a.versao}`}</time>
+              <h3 style="margin:4px 0 6px">{a.titulo}</h3>
+              <p style="color:var(--ink-2)">{a.resumo}</p>
+              <details>
+                <summary>Ver detalhes</summary>
+                {secoes.filter(([k]) => a[k].length).map(([k, t]) => <><h4>{t}</h4><ul>{a[k].map((x) => <li>{x}</li>)}</ul></>)}
+                <p style="font-size:.88rem">{a.fontes.map((f, i) => <>{i > 0 && ' · '}<a href={f.url} target="_blank" rel="noopener">{f.nome}</a></>)}</p>
+              </details>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+  </div>
+</Base>
+
+<style>
+  .atualizacao--destaque { padding: 28px; background: radial-gradient(70% 120% at 100% 0%, color-mix(in srgb, var(--gold) 14%, transparent), transparent 70%), var(--surface); }
+  .atualizacao__meta { color: var(--ink-3); font-weight: 700; font-size: .92rem; margin-top: -6px; }
+  .atualizacao ul { padding-left: 1.2em; margin: 0 0 1em; }
+  .atualizacao li { margin-bottom: 6px; }
+  .atualizacao__rodape { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+  details summary { cursor: pointer; font-weight: 750; color: var(--accent); }
+  details h4 { margin: 12px 0 4px; }
+</style>

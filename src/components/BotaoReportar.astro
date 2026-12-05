@@ -1,0 +1,17 @@
+---
+// Abre uma issue no GitHub já preenchida com o item da página.
+import Icone from './Icone.astro';
+import { REPO } from '../lib/config.js';
+const { tipo, id, nome } = Astro.props;
+const pagina = new URL(Astro.url.pathname, Astro.site).href;
+const params = new URLSearchParams({
+  template: 'erro-de-dado.yml',
+  title: `[Erro] ${nome} (${tipo}: ${id})`,
+  item: `${tipo}: ${id} — ${nome}`,
+  pagina,
+});
+const href = `https://github.com/${REPO}/issues/new?${params}`;
+---
+<a class="botao botao--pequeno" href={href} target="_blank" rel="noopener">
+  <Icone nome="bandeira" /> Reportar erro
+</a>

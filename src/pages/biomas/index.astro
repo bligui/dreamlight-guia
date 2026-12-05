@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/config.js';
+import { biomas, numero, LUZ } from '../../lib/dados.js';
+---
+<Base titulo="Biomas" descricao="Os oito biomas do jogo base de Disney Dreamlight Valley: o que coletar, pescar, minerar e comprar em cada um.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Biomas</h1>
+      <p>Os oito biomas do jogo base, na ordem do custo para abrir. Em cada um você vê o que dá para coletar, pescar e minerar, e o que o Pateta vende na barraca dele.</p>
+    </header>
+    <div class="grade grade--larga">
+      {biomas.map((b) => (
+        <a class="card card-bioma entrar" href={url(`biomas/${b.id}/`)} style={`--tom:${b.cor}`}>
+          <span class="ordem">{b.ordem}</span>
+          <h3>{b.nome.pt}</h3>
+          <p>{b.desbloqueio.luzDosSonhos ? `${numero(b.desbloqueio.luzDosSonhos)} de ${LUZ.pt}` : 'Aberto desde o começo'}</p>
+          <p>Bichinho: {b.bichinho.pt}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>

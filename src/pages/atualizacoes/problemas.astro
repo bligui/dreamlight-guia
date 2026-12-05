@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icone from '../../components/Icone.astro';
+import { url } from '../../lib/config.js';
+import { problemas, formatarData } from '../../lib/dados.js';
+const abertos = problemas.filter((p) => !p.resolvidoEm);
+const resolvidos = problemas.filter((p) => p.resolvidoEm);
+---
+<Base titulo="Problemas conhecidos" descricao="Problemas conhecidos de Disney Dreamlight Valley (jogo base) ainda sem correção, com soluções temporárias.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <nav class="migalhas" aria-label="Você está em"><a href={url()}>Início</a> › <a href={url('atualizacoes/')}>Atualizações do jogo</a> › <span>Problemas conhecidos</span></nav>
+      <h1>Problemas conhecidos</h1>
+      <p>Bugs do jogo base que a Gameloft já reconheceu e ainda não corrigiu, com um jeito de contornar quando existe. Quando um é resolvido, ele continua listado mais abaixo com a versão da correção.</p>
+    </header>
+
+    <section>
+      <h2>Em aberto</h2>
+      {abertos.length === 0 && (
+        <div class="bloco" style="text-align:center;color:var(--ink-2)">
+          <Icone nome="check" style="width:32px;height:32px;color:var(--mint);margin:0 auto 8px" />
+          <p>Nenhum problema conhecido do jogo base em aberto no momento.</p>
+        </div>
+      )}
+      {abertos.map((p) => (
+        <article class="bloco" id={p.id}>
+          <h3>{p.titulo}</h3>
+          <p style="display:flex;gap:6px;flex-wrap:wrap">{p.plataformas.map((x) => <span class="selo selo--neutro selo--mini">{x}</span>)}<span class="selo selo--mini">desde {formatarData(p.desde)}</span></p>
+          <p>{p.descricao}</p>
+          {p.solucaoTemporaria
+            ? <div class="aviso aviso--info"><Icone nome="info" /><span><strong>Solução temporária:</strong> {p.solucaoTemporaria}</span></div>
+            : <p style="color:var(--ink-3);font-size:.92rem">Ainda sem solução temporária conhecida.</p>}
+          <p style="font-size:.85rem;margin-top:10px">{p.fontes.map((f, i) => <>{i > 0 && ' · '}<a href={f.url} target="_blank" rel="noopener">{f.nome}</a></>)}</p>
+        </article>
+      ))}
+    </section>
+
+    {resolvidos.length > 0 && (
+      <section class="secao">
+        <h2>Resolvidos</h2>
+        {resolvidos.map((p) => (
+          <article class="bloco" id={p.id} style="opacity:.8">
+            <h3>{p.titulo} <span class="selo selo--verificado selo--mini">resolvido em {formatarData(p.resolvidoEm)}{p.resolvidoNaVersao && ` (v${p.resolvidoNaVersao})`}</span></h3>
+            <p>{p.descricao}</p>
+          </article>
+        ))}
+      </section>
+    )}
+  </div>
+</Base>

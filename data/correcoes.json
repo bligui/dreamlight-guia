@@ -1,0 +1,6 @@
+{
+  "_sobre": "Suas correções manuais. Cada campo aqui SUBSTITUI o valor vindo da wiki na hora de montar o site. O robô diário nunca altera este arquivo. Exemplo: \"itens\": { \"tilapia\": { \"precoVenda\": 610, \"horario\": \"qualquer hora\" } }",
+  "itens": {},
+  "receitas": {},
+  "genericos": {}
+}

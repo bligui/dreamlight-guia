@@ -1,0 +1,358 @@
+[
+  {
+    "id": "apple-pie",
+    "nomeEn": "Apple Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1137,
+    "precoVenda": 303,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/apple-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Apple_Pie",
+      "revisao": 134565,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "bouillabaisse",
+    "nomeEn": "Bouillabaisse",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 2114,
+    "precoVenda": 529,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 2
+      },
+      {
+        "tipo": "item",
+        "ref": "shrimp",
+        "nomeEn": "Shrimp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/bouillabaisse.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Bouillabaisse",
+      "revisao": 168328,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "cheese-platter",
+    "nomeEn": "Cheese Platter",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 482,
+    "precoVenda": 216,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cheese-platter.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cheese_Platter",
+      "revisao": 137749,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "coffee",
+    "nomeEn": "Coffee",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 730,
+    "precoVenda": 43,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "coffee-bean",
+        "nomeEn": "Coffee Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/coffee.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Coffee",
+      "revisao": 137843,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fish-pie",
+    "nomeEn": "Fish Pie",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 867,
+    "precoVenda": 269,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_Pie",
+      "revisao": 138266,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "fruit-salad",
+    "nomeEn": "Fruit Salad",
+    "categoria": "sobremesa",
+    "estrelas": 1,
+    "energia": 83,
+    "precoVenda": 10,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fruit-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fruit_Salad",
+      "revisao": 138389,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "green-salad",
+    "nomeEn": "Green Salad",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 180,
+    "precoVenda": 20,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/green-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Green_Salad",
+      "revisao": 138833,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "grilled-fish",
+    "nomeEn": "Grilled Fish",
+    "categoria": "prato-principal",
+    "estrelas": 1,
+    "energia": 290,
+    "precoVenda": 1,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/grilled-fish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Grilled_Fish",
+      "revisao": 138851,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "pan-seared-tilapia-and-vegetables",
+    "nomeEn": "Pan-Seared Tilapia & Vegetables",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 2194,
+    "precoVenda": 862,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tilapia",
+        "nomeEn": "Tilapia",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pan-seared-tilapia-and-vegetables.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pan-Seared_Tilapia_&_Vegetables",
+      "revisao": 140322,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  },
+  {
+    "id": "seafood-pasta",
+    "nomeEn": "Seafood Pasta",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 921,
+    "precoVenda": 325,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-pasta.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Seafood_Pasta",
+      "revisao": 141216,
+      "licenca": "CC BY-SA"
+    },
+    "verificadoEm": "2026-12-05"
+  }
+]

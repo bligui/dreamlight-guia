@@ -1,0 +1,90 @@
+---
+import Base from '../layouts/Base.astro';
+import Busca from '../components/Busca.astro';
+import Icone from '../components/Icone.astro';
+import CardItem from '../components/CardItem.astro';
+import CardReceita from '../components/CardReceita.astro';
+import { url } from '../lib/config.js';
+import { itens, receitas, biomas, atualizacoes, formatarData } from '../lib/dados.js';
+
+const destaqueReceitas = [...receitas].sort((a, b) => b.precoVenda - a.precoVenda).slice(0, 4);
+const destaqueItens = [...itens].sort((a, b) => (b.precoVenda ?? 0) - (a.precoVenda ?? 0)).slice(0, 6);
+const ultima = atualizacoes[0];
+const atalhos = [
+  { href: 'itens/', icone: 'folha', titulo: 'Itens', texto: `${itens.length} ingredientes, flores e gemas` },
+  { href: 'receitas/', icone: 'panela', titulo: 'Receitas', texto: `${receitas.length} pratos com ingredientes e preços` },
+  { href: 'biomas/', icone: 'mapa', titulo: 'Biomas', texto: `${biomas.length} regiões e as barracas do Pateta` },
+  { href: 'atualizacoes/', icone: 'novidade', titulo: 'Atualizações do jogo', texto: 'Notas resumidas e problemas conhecidos' },
+];
+---
+<Base semBusca>
+  <section class="hero">
+    <svg class="hero__brilho" style="top:22%;right:12%" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c.7 5 3 7.3 8 8-5 .7-7.3 3-8 8-.7-5-3-7.3-8-8 5-.7 7.3-3 8-8z"/></svg>
+    <svg class="hero__brilho" style="top:60%;right:26%;width:12px;animation-delay:-2s" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c.7 5 3 7.3 8 8-5 .7-7.3 3-8 8-.7-5-3-7.3-8-8 5-.7 7.3-3 8-8z"/></svg>
+    <svg class="hero__brilho" style="top:30%;right:38%;width:10px;animation-delay:-3.5s" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c.7 5 3 7.3 8 8-5 .7-7.3 3-8 8-.7-5-3-7.3-8-8 5-.7 7.3-3 8-8z"/></svg>
+    <div class="container">
+      <span class="hero__selo"><Icone nome="brilho" style="width:14px;height:14px" /> Guia de fã · em português · jogo base</span>
+      <h1>Tudo o que você precisa para <em>cuidar do Vale</em></h1>
+      <p>Onde pescar, o que plantar, quanto vale cada coisa e o que dá para cozinhar com o que está no seu baú. Serve para PC, Mac, Xbox, PlayStation e Switch.</p>
+      <div class="hero__busca">
+        <Busca grande id="busca-hero" />
+        <p class="hero__dica">Digite o nome de um item, receita ou bioma, em português ou inglês.</p>
+      </div>
+    </div>
+    <svg class="hero__onda" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 56V28c160-26 320-30 480-14s320 34 480 22 320-38 480-30v50z"/></svg>
+  </section>
+
+  <div class="container">
+    <div class="atalhos">
+      {atalhos.map((a) => (
+        <a class="card atalho" href={url(a.href)}>
+          <span class="atalho__icone"><Icone nome={a.icone} /></span>
+          <strong>{a.titulo}</strong>
+          <span>{a.texto}</span>
+        </a>
+      ))}
+    </div>
+
+    {ultima && (
+      <section class="secao">
+        <a class="card destaque-atualizacao" href={url(`atualizacoes/#${ultima.id}`)}>
+          <span class="selo selo--ouro"><Icone nome="novidade" /> Atualização mais recente</span>
+          <h2>{ultima.titulo}</h2>
+          <p>{ultima.resumo}</p>
+          <span class="destaque-atualizacao__meta">{formatarData(ultima.data)}{ultima.versao && ` · versão ${ultima.versao}`} · <span style="color:var(--accent)">ver resumo completo →</span></span>
+        </a>
+      </section>
+    )}
+
+    <section class="secao">
+      <div class="secao__topo"><h2>Receitas que mais rendem moedas</h2><a href={url('receitas/')}>Ver todas →</a></div>
+      <div class="grade">{destaqueReceitas.map((r) => <CardReceita receita={r} />)}</div>
+    </section>
+
+    <section class="secao">
+      <div class="secao__topo"><h2>Itens valiosos</h2><a href={url('itens/')}>Ver todos →</a></div>
+      <div class="grade">{destaqueItens.map((i) => <CardItem item={i} />)}</div>
+    </section>
+
+    <section class="secao">
+      <div class="secao__topo"><h2>Biomas</h2><a href={url('biomas/')}>Ver todos →</a></div>
+      <div class="filtros__linha" style="flex-wrap:wrap">
+        {biomas.map((b) => <a class="selo selo-bioma" style={`--tom:${b.cor};font-size:.9rem;padding:8px 14px`} href={url(`biomas/${b.id}/`)}><i></i>{b.nome.pt}</a>)}
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="aviso aviso--info"><Icone nome="info" />
+        <span>Os nomes com o selo <span class="selo selo--nao-oficial selo--mini">tradução não oficial</span> ainda não foram conferidos na versão em português do jogo. Achou um nome diferente? Use o botão “Reportar erro” na página do item.</span>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .destaque-atualizacao { padding: 24px; gap: 8px; align-items: start;
+    background: radial-gradient(80% 140% at 100% 0%, color-mix(in srgb, var(--gold) 18%, transparent), transparent 70%), var(--surface); }
+  .destaque-atualizacao h2 { margin: 6px 0 0; }
+  .destaque-atualizacao p { margin: 0; color: var(--ink-2); max-width: 70ch; }
+  .destaque-atualizacao__meta { font-size: .88rem; font-weight: 700; color: var(--ink-3); }
+</style>

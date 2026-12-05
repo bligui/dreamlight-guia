@@ -1,0 +1,10 @@
+---
+import Icone from './Icone.astro';
+import { formatarData } from '../lib/dados.js';
+const { data, fonte } = Astro.props;
+---
+{data && (
+  <span class="selo selo--verificado" title={fonte ? `Conferido em ${fonte.nome}${fonte.revisao ? ` (revisão ${fonte.revisao})` : ''}` : undefined}>
+    <Icone nome="check" /> verificado em {formatarData(data)}
+  </span>
+)}

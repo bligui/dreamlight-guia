@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import CardItem from '../../components/CardItem.astro';
+import ScriptFiltro from '../../components/ScriptFiltro.astro';
+import { itens, biomas, categoriaPt, origemPt } from '../../lib/dados.js';
+
+const categorias = [...new Set(itens.map((i) => i.categoria))].filter(Boolean)
+  .sort((a, b) => categoriaPt(a).pt.localeCompare(categoriaPt(b).pt, 'pt-BR'));
+const origens = [...new Set(itens.flatMap((i) => i.origens))].sort((a, b) => origemPt(a).localeCompare(origemPt(b), 'pt-BR'));
+---
+<Base titulo="Itens e ingredientes" descricao="Todos os itens e ingredientes do jogo base de Disney Dreamlight Valley, com onde achar, preços e energia.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Itens e ingredientes</h1>
+      <p>Peixes, frutas, vegetais, flores, gemas e minérios do jogo base. Toque em um item para ver onde encontrar, quanto vale e em quais receitas ele entra.</p>
+    </header>
+
+    <section data-grade-filtravel data-singular="item" data-plural="itens">
+      <div class="filtros">
+        <div class="filtros__linha" role="group" aria-label="Filtrar por categoria">
+          <span class="filtros__rotulo">Categoria</span>
+          <button class="chip" data-filtro="categoria" data-valor="" aria-pressed="true">Todas</button>
+          {categorias.map((c) => <button class="chip" data-filtro="categoria" data-valor={c} aria-pressed="false">{categoriaPt(c).pt}</button>)}
+        </div>
+        <div class="filtros__linha" role="group" aria-label="Filtrar por bioma">
+          <span class="filtros__rotulo">Bioma</span>
+          <button class="chip" data-filtro="biomas" data-valor="" aria-pressed="true">Todos</button>
+          {biomas.map((b) => <button class="chip" data-filtro="biomas" data-valor={b.id} aria-pressed="false" style={`--tom:${b.cor}`}><i></i>{b.nome.pt}</button>)}
+        </div>
+        <div class="filtros__linha" role="group" aria-label="Filtrar por origem">
+          <span class="filtros__rotulo">Como obter</span>
+          <button class="chip" data-filtro="origens" data-valor="" aria-pressed="true">Tudo</button>
+          {origens.map((o) => <button class="chip" data-filtro="origens" data-valor={o} aria-pressed="false">{origemPt(o)}</button>)}
+          <label class="sr-only" for="ord">Ordenar</label>
+          <select id="ord" class="seletor" data-ordenar style="margin-left:auto">
+            <option value="nome">Ordem alfabética</option>
+            <option value="venda">Maior preço de venda</option>
+            <option value="energia">Mais energia</option>
+          </select>
+        </div>
+      </div>
+      <p class="contagem" data-contagem aria-live="polite"></p>
+      <div class="grade" data-grade>
+        {itens.map((i) => <CardItem item={i} />)}
+      </div>
+      <p class="vazio" data-vazio hidden>Nenhum item com esses filtros.</p>
+    </section>
+  </div>
+  <ScriptFiltro />
+</Base>

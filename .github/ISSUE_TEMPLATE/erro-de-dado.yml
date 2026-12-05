@@ -1,0 +1,33 @@
+name: Reportar erro em um dado
+description: Nome, preço, ingrediente, imagem ou outra informação errada no guia.
+title: "[Erro] "
+labels: ["erro-de-dado"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Item ou página
+      description: Preenchido automaticamente quando você usa o botão "Reportar erro".
+    validations:
+      required: true
+  - type: input
+    id: pagina
+    attributes:
+      label: Endereço da página
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que está errado?
+      placeholder: Ex.: o nome no jogo em português é "Tilápia-do-nilo", não "Tilápia".
+    validations:
+      required: true
+  - type: dropdown
+    id: plataforma
+    attributes:
+      label: Em qual plataforma você viu isso?
+      options: [Todas / não sei, PC, Mac, Xbox, PlayStation, Switch]
+  - type: textarea
+    id: fonte
+    attributes:
+      label: Como você confirmou? (opcional)
+      placeholder: Ex.: print do jogo, link da wiki, nota de atualização.

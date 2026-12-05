@@ -1,0 +1,56 @@
+{
+  "_sobre": "Atualizações oficiais do jogo, resumidas com palavras próprias e SÓ com o que vale para o jogo base. Conteúdo de expansões e pacotes pagos fica de fora.",
+  "proxima": {
+    "titulo": "Atualização “'Ohana Holidays”",
+    "dataPrevista": "2026-12-09",
+    "resumo": "Anunciada com a chegada da Lilo, um novo Caminho Estelar de fim de ano e o evento Stitchmas.",
+    "fonte": { "nome": "Dreamlight Valley Wiki — Version History", "url": "https://dreamlightvalleywiki.com/Version_History" }
+  },
+  "lista": [
+    {
+      "id": "1-26-2",
+      "versao": "1.26.2",
+      "data": "2026-11-19",
+      "titulo": "Correção rápida 1.26.2",
+      "resumo": "Pacote pequeno de correções logo depois da atualização de novembro.",
+      "adicionado": [],
+      "mudou": [],
+      "corrigido": ["Correções de bugs em geral. Não encontrei nota oficial detalhada desta versão; a lista entra aqui quando for publicada."],
+      "fontes": [{ "nome": "Dreamlight Valley Wiki — Version History", "url": "https://dreamlightvalleywiki.com/Version_History" }],
+      "verificadoEm": "2026-12-05"
+    },
+    {
+      "id": "1-26-1",
+      "versao": "1.26.1",
+      "data": "2026-11-18",
+      "titulo": "Atualização de novembro (1.26.1)",
+      "resumo": "Saiu junto com a expansão paga The Keepsake Sea. Para quem joga só o jogo base, o que vale são as correções de bugs e alguns ajustes de interface.",
+      "adicionado": [
+        "Os tutoriais do Guia do Jogo foram refeitos para acompanhar o novo menu de missões."
+      ],
+      "mudou": [
+        "Se uma recompensa não aparecer ao lado do seu avatar quando deveria, agora ela vai direto para a caixa de correio do jogo.",
+        "O aviso de itens novos não fica mais por cima do botão de montarias.",
+        "A dica do menu de Coleção que falava de grãos de café no Prado foi corrigida.",
+        "A rolagem com controle voltou a funcionar na lista de memórias para substituir."
+      ],
+      "corrigido": [
+        "A casa do jogador podia sumir do Vale depois de trocar o estilo dela.",
+        "Pateta e Mickey podiam desaparecer do Vale (no caso do Pateta, a opção de passar o tempo com ele também sumia).",
+        "Vários travamentos nas missões de Halloween “The Oogie Boogie Contract” e “A Halloween Invasion”, como etapa de essência que não avançava, orbe de memória inalcançável e Remy que não aparecia no restaurante.",
+        "A bolsa do Festival Flutuante Assombrado podia não aparecer depois do enigma da caça aos fantasmas.",
+        "O resgate automático do Caminho Estelar podia ligar sozinho.",
+        "A Estação de Desmontagem não mostrava alguns itens, como baús e certos caminhos.",
+        "Dois itens de memória do menu de Coleção não podiam ser obtidos.",
+        "Quase nenhum item de parede podia ser duplicado no modo de edição.",
+        "Problemas no Modo Foto: a câmera livre se movia errado e a lupa do assistente de itens continuava na tela.",
+        "Ajustes visuais em roupas, móveis e no farol da costa rochosa."
+      ],
+      "fontes": [
+        { "nome": "Notas oficiais da Gameloft (em inglês)", "url": "https://disneydreamlightvalley.com/news/update-nov-18-2026" },
+        { "nome": "Dreamlight Valley Wiki — Version History", "url": "https://dreamlightvalleywiki.com/Version_History" }
+      ],
+      "verificadoEm": "2026-12-05"
+    }
+  ]
+}

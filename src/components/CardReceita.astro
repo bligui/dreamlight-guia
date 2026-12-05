@@ -1,0 +1,24 @@
+---
+import Valor from './Valor.astro';
+import SeloTraducao from './SeloTraducao.astro';
+import { url, urlImagem } from '../lib/config.js';
+import { categoriaReceitaPt } from '../lib/dados.js';
+const { receita } = Astro.props;
+const tons = { entrada: '#52b788', 'prato-principal': '#f4a261', sobremesa: '#f27aa0' };
+---
+<a class="card entrar" href={url(`receitas/${receita.id}/`)} style={`--tom:${tons[receita.categoria] || '#8b6cff'}`}
+  data-filtravel data-categoria={receita.categoria} data-estrelas={receita.estrelas}
+  data-nome={receita.nome.pt} data-venda={receita.precoVenda} data-energia={receita.energia}>
+  <div class="card__foto">
+    {receita.imagem && <img src={urlImagem(receita.imagem)} alt="" width="112" height="112" loading="lazy" decoding="async" />}
+    <div class="card__cantos"><Valor tipo="estrelas" valor={receita.estrelas} /><SeloTraducao nome={receita.nome} mini /></div>
+  </div>
+  <div class="card__corpo">
+    <span class="card__nome">{receita.nome.pt}</span>
+    <span class="card__sub">{categoriaReceitaPt(receita.categoria).pt} · {receita.ingredientes.reduce((s, i) => s + i.qtd, 0)} ingrediente(s)</span>
+    <span class="card__numeros">
+      <Valor tipo="moeda" valor={receita.precoVenda} minimo={receita.valoresMinimos} />
+      <Valor tipo="energia" valor={receita.energia} minimo={receita.valoresMinimos} />
+    </span>
+  </div>
+</a>

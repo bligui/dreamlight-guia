@@ -1,0 +1,26 @@
+---
+import Valor from './Valor.astro';
+import SeloTraducao from './SeloTraducao.astro';
+import { url, urlImagem } from '../lib/config.js';
+import { categoriaPt, biomaPorId } from '../lib/dados.js';
+const { item } = Astro.props;
+const cat = categoriaPt(item.categoria);
+const tom = biomaPorId[item.biomas[0]]?.cor;
+const ondeTxt = item.biomas.length ? item.biomas.map((b) => biomaPorId[b].nome.pt).join(', ') : (item.compras[0] ? 'Compra' : '');
+---
+<a class="card entrar" href={url(`itens/${item.id}/`)} style={tom ? `--tom:${tom}` : undefined}
+  data-filtravel data-categoria={item.categoria} data-biomas={item.biomas.join(' ')} data-origens={item.origens.join(' ')}
+  data-nome={item.nome.pt} data-venda={item.precoVenda ?? 0} data-energia={item.energia ?? 0}>
+  <div class="card__foto">
+    {item.imagem && <img src={urlImagem(item.imagem)} alt="" width="112" height="112" loading="lazy" decoding="async" />}
+    <div class="card__cantos"><span class="selo selo--neutro selo--mini">{cat.pt}</span><SeloTraducao nome={item.nome} mini /></div>
+  </div>
+  <div class="card__corpo">
+    <span class="card__nome">{item.nome.pt}</span>
+    {ondeTxt && <span class="card__sub">{ondeTxt}</span>}
+    <span class="card__numeros">
+      <Valor tipo="moeda" valor={item.precoVenda} />
+      <Valor tipo="energia" valor={item.energia} />
+    </span>
+  </div>
+</a>
