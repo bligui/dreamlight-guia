@@ -79,6 +79,7 @@ const ativo = (href) => caminho.startsWith(url(href));
           <h2>Explorar</h2>
           <ul>
             {menu.slice(0, 4).map(([href, rot]) => <li><a href={url(href)}>{rot}</a></li>)}
+            <li><a href={url('receitas/cozinhar/')}>O que dá para cozinhar</a></li>
             <li><a href={url('novidades/')}>Novidades do site</a></li>
             <li><a href={url('sobre/')}>Sobre e créditos</a></li>
           </ul>

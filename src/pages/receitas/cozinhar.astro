@@ -1,0 +1,162 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icone from '../../components/Icone.astro';
+import CardReceita from '../../components/CardReceita.astro';
+import { url, urlImagem } from '../../lib/config.js';
+import { receitas, itens, genericos, categoriaPt } from '../../lib/dados.js';
+
+// Ingredientes que importam: os citados nas receitas e os que servem para algum genérico.
+const genericosUsados = new Set(receitas.flatMap((r) => r.ingredientes.filter((i) => i.tipo === 'generico').map((i) => i.ref)));
+const citados = new Set(receitas.flatMap((r) => r.ingredientes.filter((i) => i.tipo === 'item').map((i) => i.ref)));
+const ingredientes = itens.filter((i) => citados.has(i.id) || genericosUsados.has(i.categoria));
+const ordemCat = ['vegetal', 'fruta', 'especiaria', 'grao', 'laticinio', 'adocante', 'peixe', 'fruto-do-mar', 'gelo', 'noz', 'carne'];
+const grupos = [...new Set(ingredientes.map((i) => i.categoria || 'outros'))]
+  .sort((a, b) => (ordemCat.indexOf(a) + 1 || 99) - (ordemCat.indexOf(b) + 1 || 99))
+  .map((c) => ({ id: c, nome: c === 'outros' ? 'Outros' : categoriaPt(c).pt, itens: ingredientes.filter((i) => (i.categoria || 'outros') === c) }));
+const nomeGen = Object.fromEntries(genericos.map((g) => [g.id, g.nome.pt]));
+// Para o script: requisitos de cada receita e a categoria de cada ingrediente.
+const req = (r) => r.ingredientes.map((i) => (i.tipo === 'item' ? `i:${i.ref}` : `g:${i.ref}`)).join(' ');
+const categoriaDe = Object.fromEntries(ingredientes.map((i) => [i.id, i.categoria]));
+const nomes = Object.fromEntries([...ingredientes.map((i) => [`i:${i.id}`, i.nome.pt]), ...Object.entries(nomeGen).map(([k, v]) => [`g:${k}`, v])]);
+---
+<Base titulo="O que dá para cozinhar" descricao="Marque os ingredientes que você tem e veja quais receitas de Disney Dreamlight Valley dá para fazer agora.">
+  <div class="container">
+    <nav class="migalhas" aria-label="Você está em" style="padding-top:28px"><a href={url()}>Início</a> › <a href={url('receitas/')}>Receitas</a> › <span>O que dá para cozinhar</span></nav>
+    <header class="cabecalho-pagina" style="padding-top:0">
+      <h1>O que dá para cozinhar?</h1>
+      <p>Marque o que você tem no baú. A lista mostra as receitas que dá para fazer agora e as que estão a um ingrediente de distância. Sua escolha fica salva neste aparelho.</p>
+    </header>
+
+    <section class="bloco" aria-labelledby="t-tenho">
+      <div class="tenho__topo">
+        <h2 id="t-tenho"><Icone nome="panela" /> O que eu tenho <span class="contador" id="qtd-tenho">0</span></h2>
+        <div class="tenho__acoes">
+          <div class="busca-local">
+            <Icone nome="busca" />
+            <input type="search" id="filtro-ing" placeholder="Buscar ingrediente…" aria-label="Buscar ingrediente" autocomplete="off" />
+          </div>
+          <button type="button" class="chip" id="limpar">Limpar tudo</button>
+        </div>
+      </div>
+      {grupos.map((g) => (
+        <div class="grupo" data-grupo>
+          <h3>{g.nome}</h3>
+          <div class="chips-ing">
+            {g.itens.map((i) => (
+              <button type="button" class="chip chip-ing" aria-pressed="false" data-ing={i.id} data-busca={`${i.nome.pt} ${i.nomeEn}`.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')}>
+                {i.imagem ? <img src={urlImagem(i.imagem)} alt="" width="24" height="24" loading="lazy" /> : <span class="sem-img" aria-hidden="true"></span>}
+                {i.nome.pt}
+              </button>
+            ))}
+          </div>
+        </div>
+      ))}
+      <p class="nota-conferir">A conta não olha quantidades: confira se você tem o suficiente de cada ingrediente. Toda receita também gasta 1 minério de carvão no fogão.</p>
+    </section>
+
+    <section aria-labelledby="t-pode" style="margin-top:28px">
+      <div class="resultado__topo">
+        <h2 id="t-pode">Dá para fazer agora <span class="contador" id="qtd-pode">0</span></h2>
+        <label class="sr-only" for="ord-coz">Ordenar</label>
+        <select id="ord-coz" class="seletor">
+          <option value="venda">Mais moedas</option>
+          <option value="energia">Mais energia</option>
+          <option value="estrelas">Mais estrelas</option>
+        </select>
+      </div>
+      <p class="vazio" id="vazio-pode">Marque alguns ingredientes acima para ver o que dá para cozinhar.</p>
+      <div class="grade" id="grade-pode"></div>
+    </section>
+
+    <section aria-labelledby="t-quase" style="margin-top:28px">
+      <h2 id="t-quase">Falta só 1 ingrediente <span class="contador" id="qtd-quase">0</span></h2>
+      <div class="grade" id="grade-quase"></div>
+    </section>
+
+    <div hidden id="todas">
+      {receitas.map((r) => (
+        <div class="receita-coz" data-req={req(r)} data-venda={r.precoVenda} data-energia={r.energia} data-estrelas={r.estrelas}>
+          <CardReceita receita={r} />
+          <p class="falta" hidden></p>
+        </div>
+      ))}
+    </div>
+  </div>
+  <script type="application/json" id="dados-coz" set:html={JSON.stringify({ categoriaDe, nomes })} />
+</Base>
+
+<script>
+  const CHAVE = 'cozinhar:tenho';
+  const { categoriaDe, nomes } = JSON.parse(document.getElementById('dados-coz')!.textContent || '{}');
+  const botoes = [...document.querySelectorAll<HTMLButtonElement>('.chip-ing')];
+  const receitas = [...document.querySelectorAll<HTMLElement>('.receita-coz')];
+  const gradePode = document.getElementById('grade-pode')!;
+  const gradeQuase = document.getElementById('grade-quase')!;
+  const ord = document.getElementById('ord-coz') as HTMLSelectElement;
+  const norm = (t: string) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+
+  let tenho = new Set<string>();
+  try { tenho = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
+
+  function atualizar() {
+    for (const b of botoes) b.setAttribute('aria-pressed', String(tenho.has(b.dataset.ing!)));
+    try { localStorage.setItem(CHAVE, JSON.stringify([...tenho])); } catch {}
+    const cats = new Set([...tenho].map((id) => categoriaDe[id]).filter(Boolean));
+    const ok = (r: string) => (r.startsWith('i:') ? tenho.has(r.slice(2)) : cats.has(r.slice(2)));
+    const pode: HTMLElement[] = [], quase: HTMLElement[] = [];
+    for (const el of receitas) {
+      const reqs = (el.dataset.req || '').split(' ').filter(Boolean);
+      const faltam = reqs.filter((r) => !ok(r));
+      const falta = el.querySelector<HTMLElement>('.falta')!;
+      if (faltam.length === 0 && tenho.size) { falta.hidden = true; pode.push(el); }
+      else if (faltam.length === 1 && reqs.length > 1 && tenho.size) {
+        falta.hidden = false; falta.textContent = 'Falta: ' + (nomes[faltam[0]] || faltam[0]); quase.push(el);
+      }
+    }
+    const campo = ord.value;
+    const porValor = (a: HTMLElement, b: HTMLElement) => Number(b.dataset[campo]) - Number(a.dataset[campo]);
+    gradePode.replaceChildren(...pode.sort(porValor));
+    gradeQuase.replaceChildren(...quase.sort(porValor));
+    document.getElementById('qtd-tenho')!.textContent = String(tenho.size);
+    document.getElementById('qtd-pode')!.textContent = String(pode.length);
+    document.getElementById('qtd-quase')!.textContent = String(quase.length);
+    const vazio = document.getElementById('vazio-pode')!;
+    vazio.hidden = pode.length > 0;
+    vazio.textContent = tenho.size ? 'Nenhuma receita completa com esses ingredientes ainda. Veja abaixo o que falta pouco.' : 'Marque alguns ingredientes acima para ver o que dá para cozinhar.';
+  }
+
+  for (const b of botoes) b.addEventListener('click', () => {
+    const id = b.dataset.ing!;
+    tenho.has(id) ? tenho.delete(id) : tenho.add(id);
+    atualizar();
+  });
+  document.getElementById('limpar')!.addEventListener('click', () => { tenho.clear(); atualizar(); });
+  ord.addEventListener('change', atualizar);
+  const filtro = document.getElementById('filtro-ing') as HTMLInputElement;
+  filtro.addEventListener('input', () => {
+    const q = norm(filtro.value.trim());
+    for (const b of botoes) b.hidden = !!q && !(b.dataset.busca || '').includes(q);
+    for (const g of document.querySelectorAll<HTMLElement>('[data-grupo]')) g.hidden = ![...g.querySelectorAll<HTMLElement>('.chip-ing')].some((b) => !b.hidden);
+  });
+  atualizar();
+</script>
+
+<style>
+  .tenho__topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+  .tenho__topo h2 { margin: 0; }
+  .tenho__acoes { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .busca-local { position: relative; width: min(280px, 100%); }
+  .busca-local svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 17px; height: 17px; color: var(--ink-3); }
+  .busca-local input { width: 100%; height: 40px; padding: 0 12px 0 38px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: .95rem; }
+  .grupo h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); margin: 16px 0 8px; font-family: var(--font-body); font-weight: 800; }
+  .chips-ing { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip-ing { display: inline-flex; align-items: center; gap: 6px; padding-left: 6px; }
+  .chip-ing img { width: 24px; height: 24px; object-fit: contain; }
+  .sem-img { width: 24px; height: 24px; border-radius: 50%; background: var(--surface-2); }
+  .contador { display: inline-grid; place-items: center; min-width: 28px; height: 24px; padding: 0 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-family: var(--font-body); font-size: .85rem; font-weight: 800; vertical-align: middle; }
+  .resultado__topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .receita-coz { display: flex; flex-direction: column; gap: 6px; }
+  .receita-coz :global(.card) { flex: 1; }
+  .falta { margin: 0; font-size: .85rem; font-weight: 700; color: var(--warn); text-align: center; }
+  .vazio { color: var(--ink-2); }
+</style>

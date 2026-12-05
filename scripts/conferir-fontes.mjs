@@ -86,6 +86,14 @@ ${rIguais} valores iguais nas duas fontes; ${rDif} divergentes.
 | Receita | Campo | Wiki | DDV Tracker | GitHub | Site usa |
 |---|---|---|---|---|---|
 ${linhasRec.join('\n') || '| — | — | — | — | — | — |'}
+
+## Outras conferências (feitas à mão)
+
+| Assunto | Divergência | Site usa | Por quê |
+|---|---|---|---|
+| Custo para abrir biomas | Projeto do GitHub: Planalto Ensolarado 7.000, Picos Gelados 10.000, Terras Esquecidas 15.000 de Luz dos Sonhos | Wiki: 5.000 / 7.000 / 10.000 (Clareira 3.000) | A wiki registra que a versão 1.25 reduziu esses custos; o projeto do GitHub ainda tem os valores antigos. |
+| Receitas que só o projeto do GitHub tem (Crab Rangoon, Tasty Soup, Crème Brûlée, Red Fruit Pie) | Números repetidos entre receitas diferentes, com cara de provisórios | Ficam fora até outra fonte confirmar | Evitar publicar número errado. |
+| Horários de esquilo branco, coelho malhado e guaxinim branco | DDV Tracker e projeto do GitHub discordam | Tabela do DDV Tracker + aviso na página | Sem terceira fonte para desempatar. |
 `;
 fs.mkdirSync('docs', { recursive: true });
 fs.writeFileSync('docs/conferencia-de-dados.md', md);

@@ -1,6 +1,21 @@
 [
   {
     "data": "2026-12-05",
+    "titulo": "Personagens e “o que dá para cozinhar”",
+    "tipo": "site",
+    "itens": [
+      "Página de Personagens: 57 moradores do jogo base com as missões de amizade.",
+      "Peixes, gemas, minérios, flores e materiais entraram na lista de itens.",
+      "Nova ferramenta: marque o que você tem e veja as receitas que dá para fazer agora e as que estão a um ingrediente de distância.",
+      "Os números agora vêm da fonte mais confiável em cada caso; quando as fontes discordam sem como desempatar, o valor aparece com *."
+    ],
+    "fonte": {
+      "nome": "Dreamlight Valley Tracker (GitHub)",
+      "url": "https://github.com/marianaciaparini/dreamlight-valley-tracker"
+    }
+  },
+  {
+    "data": "2026-12-05",
     "titulo": "Todas as receitas, bichinhos e nova paleta",
     "tipo": "dados",
     "itens": [

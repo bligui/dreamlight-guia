@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import CardReceita from '../../components/CardReceita.astro';
 import ScriptFiltro from '../../components/ScriptFiltro.astro';
 import { receitas, categoriaReceitaPt } from '../../lib/dados.js';
+import { url } from '../../lib/config.js';
 const categorias = ['entrada', 'prato-principal', 'sobremesa'].filter((c) => receitas.some((r) => r.categoria === c));
 ---
 <Base titulo="Receitas" descricao="Receitas do jogo base de Disney Dreamlight Valley com ingredientes, estrelas, energia e preço de venda.">
@@ -10,6 +11,7 @@ const categorias = ['entrada', 'prato-principal', 'sobremesa'].filter((c) => rec
     <header class="cabecalho-pagina">
       <h1>Receitas</h1>
       <p>Pratos do jogo base com estrelas, ingredientes, energia e preço de venda. Quando a receita aceita “qualquer peixe” ou “qualquer vegetal”, o valor mostrado é o mínimo: ele sobe conforme o ingrediente que você usa.</p>
+      <a class="botao-destaque" href={url('receitas/cozinhar/')}>O que dá para cozinhar com o que eu tenho? →</a>
     </header>
     <section data-grade-filtravel data-singular="receita" data-plural="receitas">
       <div class="filtros">
