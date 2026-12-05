@@ -30,7 +30,7 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
           <div class="fato"><dt>Energia</dt><dd>{item.energia != null ? <Valor tipo="energia" valor={item.energia} /> : <span title="Não pode ser comido">não comestível</span>}</dd></div>
           {item.tempoCrescimentoMin != null && <div class="fato"><dt>Crescimento</dt><dd>{formatarTempo(item.tempoCrescimentoMin)}</dd></div>}
           {item.tempoReaparecimentoMin != null && <div class="fato"><dt>Reaparece em</dt><dd>{formatarTempo(item.tempoReaparecimentoMin)}</dd></div>}
-          {item.lagos.length > 0 && <div class="fato"><dt>Lago (raridade)</dt><dd>{item.lagos.map(lagoPt).join(' ou ')}</dd></div>}
+          {item.lagos.length > 0 && <div class="fato"><dt>Círculo de pesca</dt><dd>{item.lagos.map(lagoPt).join(' ou ')}</dd></div>}
           {item.horario && <div class="fato"><dt>Horário</dt><dd>{item.horario}</dd></div>}
         </dl>
         <div class="detalhe__rodape">
@@ -67,7 +67,7 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
                   <strong>{origemPt(o)}</strong>
                   <span>
                     {o === 'jardinagem' && item.semente ? `Plante ${item.semente.nome.pt}` : item.biomas.length ? item.biomas.map((b) => biomaPorId[b].nome.pt).join(', ') : ''}
-                    {o === 'pesca' && item.lagos.length ? ` · lagos ${item.lagos.map(lagoPt).join(' ou ').toLowerCase()}` : ''}
+                    {o === 'pesca' && item.lagos.length ? ` · círculos ${item.lagos.map(lagoPt).join(' ou ').toLowerCase()}` : ''}
                   </span>
                 </div>
               </li>

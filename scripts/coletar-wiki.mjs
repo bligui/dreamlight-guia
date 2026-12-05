@@ -11,8 +11,9 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
-import { pagina, urlsDeArquivos, baixar, WIKI } from './lib/wiki-api.mjs';
+import { pagina, prefetch, urlsDeArquivos, baixar, WIKI } from './lib/wiki-api.mjs';
 import { infobox, portugueseName, clean, cleanList, num, findTemplate, parseTemplate, slug } from './lib/wikitext.mjs';
+import { titulosDaLista } from './lib/listas.mjs';
 import { BIOMAS_BASE, CATEGORIAS, GENERICOS, ORIGENS, LAGOS, CATEGORIAS_RECEITA } from './lib/mapas.mjs';
 
 const args = new Set(process.argv.slice(2));
@@ -30,6 +31,11 @@ const AMOSTRA = {
   // além dos ingredientes que as receitas pedem:
   itensExtras: ['Carrot', 'Banana', 'Sugarcane', 'Salmon', 'Basil', 'Garnet', 'Iron Ore', 'Sunflower', 'Dandelion', 'Crab'],
 };
+
+// Tipos de página (campo "type" do infobox) que viram item no site.
+const TIPOS_ITEM = /^(ingredient|foraging|gem|fish|flower|material|crafting material|mineral)s?$/i;
+const descartes = [];
+const tiposVistos = {};
 
 // ---------- utilidades de arquivo ----------
 async function lerJson(arq, padrao) {
@@ -150,12 +156,19 @@ async function coletarItem(titulo) {
   }
   const nomeEn = p.titulo;
   const id = slug(nomeEn);
-  registrarTermo(nomeEn, portugueseName(p.wikitext), 'wiki: Names in Other Languages (Por)');
+  const tipoEn = clean(ib.type);
+  if (!TIPOS_ITEM.test(tipoEn)) { descartes.push(`${titulo} (tipo "${tipoEn}")`); return null; }
   const catEn = clean(ib.ingtype || ib.category || ib.type);
   const { base, fora } = biomasDe(ib);
   const { origens, lojas } = origensDe(ib);
+  // Só existe fora do jogo base (expansão/pacote pago)? Então fica de fora.
+  const vendidoNoBase = lojas.length > 0 || origens.some((o) => ['chez-remy', 'barraca-gemas-aladdin', 'caravana-pateta'].includes(o));
+  if (!base.length && fora.length && !vendidoNoBase) { descartes.push(`${titulo} (só em: ${fora.join(', ')})`); return null; }
+  if (!ib.collection && !base.length && !vendidoNoBase) { descartes.push(`${titulo} (sem coleção nem bioma do jogo base)`); return null; }
+  registrarTermo(nomeEn, portugueseName(p.wikitext), 'wiki: Names in Other Languages (Por)');
   const semente = ib.seed ? clean(ib.seed) : null;
   if (semente) registrarTermo(semente, null);
+  tiposVistos[`${tipoEn} / ${catEn}`] = (tiposVistos[`${tipoEn} / ${catEn}`] || 0) + 1;
   return {
     id,
     nomeEn,
@@ -270,13 +283,35 @@ function mesclar(anteriores, novos, idsColetados) {
 console.log(`Coletando (${args.has('--amostra') ? 'amostra' : 'completo'})...`);
 const shasAnteriores = await lerJson(path.join(DATA, 'wiki/_imagens.json'), {});
 
-const receitas = [];
-for (const r of AMOSTRA.receitas) { const x = await coletarReceita(r); if (x) receitas.push(x); }
+const amostra = args.has('--amostra');
+let titulosReceitas = AMOSTRA.receitas;
+let titulosItens = AMOSTRA.itensExtras;
+if (!amostra) {
+  titulosReceitas = await titulosDaLista('Cooking', { opts: { usarCache } });
+  titulosItens = [];
+  for (const lista of ['Ingredients', 'Fish', 'Foraging', 'Gems']) {
+    for (const t of await titulosDaLista(lista, { opts: { usarCache } })) if (!titulosItens.includes(t)) titulosItens.push(t);
+  }
+  console.log(`Páginas a conferir: ${titulosReceitas.length} receitas, ${titulosItens.length} itens.`);
+}
 
-const nomesItens = new Set(AMOSTRA.itensExtras);
+await prefetch(titulosReceitas, { usarCache });
+const receitas = [];
+let n = 0;
+for (const r of titulosReceitas) {
+  const x = await coletarReceita(r); if (x) receitas.push(x);
+  if (++n % 50 === 0) console.log(`  … ${n}/${titulosReceitas.length} receitas conferidas`);
+}
+
+const nomesItens = new Set(titulosItens);
 for (const r of receitas) for (const i of r.ingredientes) if (i.tipo === 'item') nomesItens.add(i.nomeEn);
+await prefetch([...nomesItens], { usarCache });
 const itens = [];
-for (const n of nomesItens) { const x = await coletarItem(n); if (x) itens.push(x); }
+n = 0;
+for (const t of nomesItens) {
+  const x = await coletarItem(t); if (x && !itens.some((i) => i.id === x.id)) itens.push(x);
+  if (++n % 50 === 0) console.log(`  … ${n}/${nomesItens.size} itens conferidos`);
+}
 
 // genéricos
 const genericos = [];
@@ -310,4 +345,7 @@ console.log(`Receitas: ${mRec.lista.length} (novas ${mRec.mudancas.novos.length}
 const pend = Object.entries(glossario.termos).filter(([, t]) => !t.pt).map(([k]) => k);
 console.log(`Termos novos no glossário: ${termosNovos.length}. Sem tradução ainda: ${pend.length}`);
 if (pend.length) console.log('  ' + pend.join(' | '));
-await gravarJson(path.resolve('.cache/ultima-coleta.json'), { data: HOJE, itens: mItens.mudancas, receitas: mRec.mudancas, termosNovos });
+console.log('\nTipos/categorias aceitos:', JSON.stringify(tiposVistos));
+await gravarJson(path.resolve('.cache/descartes.json'), descartes);
+console.log(`Descartados (fora do jogo base ou não são itens): ${descartes.length} — lista em .cache/descartes.json`);
+await gravarJson(path.resolve('.cache/ultima-coleta.json'),{ data: HOJE, itens: mItens.mudancas, receitas: mRec.mudancas, termosNovos });

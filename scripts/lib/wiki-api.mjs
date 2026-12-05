@@ -8,7 +8,7 @@ export const WIKI = 'https://dreamlightvalleywiki.com';
 const API = WIKI + '/api.php';
 const UA = 'dreamlight-guia-fansite/0.1 (site de fã sem fins lucrativos; github.com/bligui/dreamlight-guia)';
 const CACHE = path.resolve('.cache/wiki');
-const PAUSA_MS = 800;
+const PAUSA_MS = 1500;
 let ultima = 0;
 
 async function esperar() {
@@ -25,9 +25,21 @@ async function getJson(params, { usarCache = true } = {}) {
   if (usarCache) {
     try { return JSON.parse(await fs.readFile(file, 'utf8')); } catch {}
   }
-  await esperar();
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
-  const txt = await res.text();
+  let res, txt;
+  for (let tentativa = 1; ; tentativa++) {
+    await esperar();
+    res = await fetch(url, { headers: { 'User-Agent': UA } });
+    txt = await res.text();
+    // 429 = "vá mais devagar": respeitamos o tempo pedido pela wiki e tentamos de novo (até 5 vezes).
+    if (res.status === 429 && tentativa < 5) {
+      const seg = Number(res.headers.get('retry-after')) || 30 * tentativa;
+      if (seg > 180) throw new Error(`A wiki pediu uma pausa de ${Math.round(seg / 60)} min (limite de pedidos). Nada foi gravado; rode de novo depois desse prazo.`);
+      console.warn(`  (a wiki pediu uma pausa; aguardando ${seg}s)`);
+      await new Promise((r) => setTimeout(r, seg * 1000));
+      continue;
+    }
+    break;
+  }
   if (!res.ok || txt.startsWith('<')) {
     throw new Error(`A wiki recusou a requisição (${res.status}) para ${params.page || params.titles || ''}. ` +
       'Se for um desafio anti-robô, NÃO tente contorná-lo: rode de novo mais tarde.');
@@ -38,11 +50,54 @@ async function getJson(params, { usarCache = true } = {}) {
   return json;
 }
 
+const urlDe = (t) => `${WIKI}/${encodeURI(t.replace(/ /g, '_'))}`;
+const arqPagina = (t) => path.join(CACHE, 'pag-' + crypto.createHash('sha1').update(t.toLowerCase().replace(/_/g, ' ')).digest('hex') + '.json');
+
+/**
+ * Baixa várias páginas de uma vez (até 50 por pedido) e guarda cada uma no cache.
+ * É bem mais gentil com a wiki do que pedir página por página.
+ */
+export async function prefetch(titulos, { usarCache = true } = {}) {
+  let faltam = titulos;
+  if (usarCache) {
+    faltam = [];
+    for (const t of titulos) if (!(await fs.access(arqPagina(t)).then(() => true, () => false))) faltam.push(t);
+  }
+  for (let i = 0; i < faltam.length; i += 50) {
+    const lote = faltam.slice(i, i + 50);
+    const j = await getJson({ action: 'query', prop: 'revisions', rvprop: 'ids|content', rvslots: 'main', redirects: '1', titles: lote.join('|') }, { usarCache: false });
+    const mapa = {};
+    for (const n of j.query.normalized || []) mapa[n.from] = n.to;
+    const destino = {};
+    for (const r of j.query.redirects || []) destino[r.from] = r.to;
+    const porTitulo = Object.fromEntries((j.query.pages || []).map((p) => [p.title, p]));
+    await fs.mkdir(CACHE, { recursive: true });
+    for (const t of lote) {
+      let final = mapa[t] || t;
+      final = destino[final] || final;
+      const p = porTitulo[final];
+      const dado = !p || p.missing || !p.revisions
+        ? { ausente: true }
+        : { titulo: p.title, revid: p.revisions[0].revid, wikitext: p.revisions[0].slots.main.content, url: urlDe(p.title) };
+      await fs.writeFile(arqPagina(t), JSON.stringify(dado));
+    }
+    console.log(`  baixadas ${Math.min(i + 50, faltam.length)}/${faltam.length} páginas`);
+  }
+}
+
 /** Wikitext + id da revisão de uma página (segue redirecionamentos). */
-export async function pagina(titulo, opts) {
-  const j = await getJson({ action: 'parse', page: titulo, prop: 'wikitext|revid', redirects: '1' }, opts);
-  if (j.error) return null;
-  return { titulo: j.parse.title, revid: j.parse.revid, wikitext: j.parse.wikitext, url: `${WIKI}/${encodeURI(j.parse.title.replace(/ /g, '_'))}` };
+export async function pagina(titulo, opts = {}) {
+  if (opts.usarCache !== false) {
+    try {
+      const d = JSON.parse(await fs.readFile(arqPagina(titulo), 'utf8'));
+      return d.ausente ? null : d;
+    } catch {}
+  }
+  await prefetch([titulo], { usarCache: false });
+  try {
+    const d = JSON.parse(await fs.readFile(arqPagina(titulo), 'utf8'));
+    return d.ausente ? null : d;
+  } catch { return null; }
 }
 
 /** URLs originais de arquivos (File:...). Até 50 por vez. */

@@ -48,7 +48,7 @@ const barraca = barracaPorBioma[bioma.id];
             {g.lista.map((i) => (
               <li><a class="linha" href={url(`itens/${i.id}/`)}>
                 <img src={urlImagem(i.imagem)} alt="" width="48" height="48" loading="lazy" />
-                <div><strong>{i.nome.pt}</strong>{g.icone === 'peixe' && i.lagos.length > 0 && <span>Lagos: {i.lagos.map(lagoPt).join(', ').toLowerCase()}</span>}</div>
+                <div><strong>{i.nome.pt}</strong>{g.icone === 'peixe' && i.lagos.length > 0 && <span>Círculos de pesca: {i.lagos.map(lagoPt).join(', ').toLowerCase()}</span>}</div>
                 <div class="linha__fim"><Valor tipo="moeda" valor={i.precoVenda} /></div>
               </a></li>
             ))}

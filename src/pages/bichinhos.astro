@@ -1,4 +1,78 @@
 ﻿---
-import EmBreve from '../components/EmBreve.astro';
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import SeloTraducao from '../components/SeloTraducao.astro';
+import SeloVerificado from '../components/SeloVerificado.astro';
+import BotaoReportar from '../components/BotaoReportar.astro';
+import { url, urlImagem } from '../lib/config.js';
+import { bichinhos, biomaPorId, itemPorId } from '../lib/dados.js';
+const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['qui', 'Qui'], ['sex', 'Sex'], ['sab', 'Sáb']];
 ---
-<EmBreve titulo="Bichinhos" icone="pata" texto="Todos os bichinhos do jogo base com bioma, horário em que aparecem e comida favorita. Esta página entra na próxima etapa." />
+<Base titulo="Bichinhos" descricao="Bichinhos (companheiros) do jogo base de Disney Dreamlight Valley: bioma, horários e comida favorita.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Bichinhos</h1>
+      <p>Os bichinhos selvagens de cada bioma. Dê a comida certa algumas vezes e eles viram seus companheiros. Cada cor aparece em dias e horários diferentes.</p>
+    </header>
+    <div class="aviso aviso--info" style="margin-bottom:22px"><Icone nome="relogio" />
+      <span>Os horários seguem o relógio do jogo, que acompanha a hora real do seu aparelho (PC, Mac, Xbox, PlayStation ou Switch).</span>
+    </div>
+
+    {bichinhos.map((b) => {
+      const fav = b.comidaFavorita && (itemPorId[b.comidaFavorita.ref] || null);
+      const tom = biomaPorId[b.biomas[0]]?.cor;
+      return (
+        <section class="bloco bichinho" id={b.id} style={tom ? `--tom:${tom}` : undefined}>
+          <div class="bichinho__topo">
+            {b.imagem && <img class="bichinho__foto" src={urlImagem(b.imagem)} alt="" width="96" height="96" loading="lazy" />}
+            <div style="flex:1;min-width:220px">
+              <h2 style="margin-bottom:6px">{b.nome.pt}</h2>
+              <div class="detalhe__selos" style="margin-bottom:8px">
+                {b.biomas.map((x) => <a class="selo selo-bioma" style={`--tom:${biomaPorId[x].cor}`} href={url(`biomas/${x}/`)}><i></i>{biomaPorId[x].nome.pt}</a>)}
+                <SeloTraducao nome={b.nome} />
+                <SeloVerificado data={b.verificadoEm} fonte={b.fonte} />
+              </div>
+              {b.alimentacoesMin && <p style="margin:0;color:var(--ink-2);font-size:.95rem">Alimente pelo menos {b.alimentacoesMin} vezes para virar companheiro.</p>}
+            </div>
+            {b.comidaFavorita && (
+              <a class="favorita" href={fav ? url(`itens/${fav.id}/`) : undefined}>
+                {fav?.imagem && <img src={urlImagem(fav.imagem)} alt="" width="56" height="56" loading="lazy" />}
+                <span><small>Comida favorita</small><strong>{b.comidaFavorita.nome.pt}</strong></span>
+              </a>
+            )}
+          </div>
+          {b.variantes.length > 0 && (
+            <div class="tabela-wrap" style="margin-top:14px">
+              <table class="agenda">
+                <thead><tr><th>Cor</th>{DIAS.map(([, d]) => <th>{d}</th>)}</tr></thead>
+                <tbody>
+                  {b.variantes.map((v) => (
+                    <tr>
+                      <td><span class="celula-item">{v.imagem && <img src={urlImagem(v.imagem)} alt="" width="36" height="36" loading="lazy" />}{v.nome.pt}</span></td>
+                      {DIAS.map(([k]) => <td class:list={{ off: !v.agenda[k] }}>{v.agenda[k] || '—'}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+          <div style="display:flex;justify-content:space-between;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center">
+            <span style="font-size:.85rem;color:var(--ink-3)">Fonte: <a href={b.fonte.url} target="_blank" rel="noopener">{b.fonte.nome}</a></span>
+            <BotaoReportar tipo="bichinho" id={b.id} nome={b.nome.pt} />
+          </div>
+        </section>
+      );
+    })}
+  </div>
+</Base>
+
+<style>
+  .bichinho__topo { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+  .bichinho__foto { width: 96px; height: 96px; object-fit: contain; border-radius: 20px; padding: 6px;
+    background: radial-gradient(60% 60% at 50% 55%, color-mix(in srgb, var(--tom) 30%, transparent), transparent 70%), var(--surface-2); }
+  .favorita { display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 16px; background: var(--gold-soft); color: var(--ink); text-decoration: none; }
+  .favorita img { width: 56px; height: 56px; object-fit: contain; }
+  .favorita small { display: block; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); }
+  .agenda td { font-size: .82rem; white-space: nowrap; }
+  .agenda td.off { color: var(--ink-3); }
+</style>

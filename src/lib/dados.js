@@ -96,7 +96,19 @@ export function receitasComItem(item) {
 /** Itens que servem para um ingrediente genérico. */
 export const itensDoGenerico = (gid) => itens.filter((i) => i.categoria === gid);
 
-export const novidades = [...novidadesBase].sort((a, b) => b.data.localeCompare(a.data));
+/** Bichinhos e personagens (arquivos opcionais até a coleta rodar). */
+const opcional = import.meta.glob('../../data/wiki/{bichinhos,personagens}.json', { eager: true, import: 'default' });
+export const bichinhos = (opcional['../../data/wiki/bichinhos.json'] || [])
+  .map((b) => ({
+    ...b,
+    nome: nome(b.nomeEn),
+    comidaFavorita: b.comidaFavorita ? { ...b.comidaFavorita, nome: nome(b.comidaFavorita.nomeEn) } : null,
+    variantes: b.variantes.map((v) => ({ ...v, nome: nome(v.nomeEn) })),
+  }))
+  .sort((a, b) => (biomaPorId[a.biomas[0]]?.ordem ?? 99) - (biomaPorId[b.biomas[0]]?.ordem ?? 99));
+export const personagensWiki = opcional['../../data/wiki/personagens.json'] || [];
+
+export const novidades =[...novidadesBase].sort((a, b) => b.data.localeCompare(a.data));
 
 export const categoriaPt = (c) => rotulos.categorias[c] || { pt: c, oficial: false };
 export const origemPt = (o) => rotulos.origens[o] || o;
