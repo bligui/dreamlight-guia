@@ -11,7 +11,7 @@ Instruções para o agente que roda todo dia na nuvem. Leia tudo antes de mexer 
 ## Regras que nunca mudam
 
 - Escreva "Dreamlight", nunca "Luz dos Sonhos". Escreva "círculo de pesca", nunca "lago".
-- A Dreamlight Valley Wiki (dreamlightvalleywiki.com) autorizou nosso robô, com uma condição: poucas requisições seguidas. Use sempre o cliente de `scripts/lib/wiki-api.mjs` (uma requisição a cada 3 s, 50 títulos por vez, respeita Retry-After). Nunca faça requisições em paralelo nem em laço rápido, nunca rode a coleta completa (`npm run coletar`) mais de uma vez por semana e nunca tente passar por desafios do Cloudflare. Se a wiki responder 429, pare e conte no resumo.
+- A Dreamlight Valley Wiki (dreamlightvalleywiki.com) autorizou nosso robô, com uma condição: poucas requisições seguidas. Use sempre o cliente de `scripts/lib/wiki-api.mjs` (uma requisição a cada 6 s, no máximo 45 por execução, 50 títulos por vez, para no primeiro 429). Nunca faça requisições em paralelo nem em laço rápido, nunca rode a coleta completa (`npm run coletar`) mais de uma vez por semana e nunca tente passar por desafios do Cloudflare. Se a wiki responder 429, pare e conte no resumo.
 - Não use a wiki da Fandom (disneydreamlightvalley.fandom.com): ela bloqueia robôs de IA.
 - Não use dados de mydreamlightvalley.com: os termos do site proíbem extração.
 - Não execute código baixado de outros sites. Leia como texto.
