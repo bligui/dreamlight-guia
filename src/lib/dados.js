@@ -4,6 +4,8 @@
 //   3. dados da wiki (data/wiki/*.json) — vencem tudo acima quando o id é o mesmo
 //   3. suas correções manuais (data/correcoes.json) — sempre vencem
 //   4. nomes em PT-BR do glossário (data/glossario.json)
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import itensWikiSo from '../../data/wiki/itens.json';
 import receitasWikiSo from '../../data/wiki/receitas.json';
 import genericosWikiSo from '../../data/wiki/genericos.json';
@@ -42,10 +44,13 @@ export function nome(en) {
 /** Moeda usada para abrir biomas. */
 export const LUZ = nome('Dreamlight');
 
+// Foto acrescentada à mão (npm run fotos) vale mesmo quando a fonte não tinha imagem.
+const fotoManual = (pasta, id) => (existsSync(join(process.cwd(), 'public', 'img', pasta, `${id}.webp`)) ? `${pasta}/${id}.webp` : null);
 const corrigir =(lista, grupo) =>
   lista
     .filter((r) => !r.removidoDaFonte || correcoes[grupo]?.[r.id])
-    .map((r) => ({ ...r, ...(correcoes[grupo]?.[r.id] || {}), corrigido: !!correcoes[grupo]?.[r.id] }));
+    .map((r) => ({ ...r, ...(correcoes[grupo]?.[r.id] || {}), corrigido: !!correcoes[grupo]?.[r.id] }))
+    .map((r) => (r.imagem || !['itens', 'receitas'].includes(grupo) ? r : { ...r, imagem: fotoManual(grupo, r.id) }));
 
 const porNome = (a, b) => a.nome.pt.localeCompare(b.nome.pt, 'pt-BR');
 
