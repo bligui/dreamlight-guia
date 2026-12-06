@@ -3,14 +3,14 @@ import IconeCategoria from './IconeCategoria.astro';
 import Valor from './Valor.astro';
 import SeloTraducao from './SeloTraducao.astro';
 import { url, urlImagem } from '../lib/config.js';
-import { categoriaReceitaPt, lucroLoja, energiaPorIngrediente, rotaReceita } from '../lib/dados.js';
+import { categoriaReceitaPt, lucroReceita, energiaPorIngrediente, rotaReceita } from '../lib/dados.js';
 const { receita } = Astro.props;
 const tons = { entrada: '#7fa6e6', 'prato-principal': '#687cc8', sobremesa: '#d8a6c6' };
 ---
 <a class="card entrar" href={url(rotaReceita(receita.id))} style={`--tom:${tons[receita.categoria] || '#aeb3e3'}`}
   data-filtravel data-evento={receita.evento ? 'sim' : 'nao'} data-categoria={receita.categoria} data-estrelas={receita.estrelas}
   data-nome={receita.nome.pt} data-venda={receita.precoVenda ?? ''} data-energia={receita.energia ?? ''}
-  data-lucro={lucroLoja(receita) ?? ''} data-eni={energiaPorIngrediente(receita) ?? ''}>
+  data-lucro={lucroReceita(receita) ?? ''} data-eni={energiaPorIngrediente(receita) ?? ''}>
   <div class="card__foto">
     {receita.imagem ? <img src={urlImagem(receita.imagem)} alt="" width="112" height="112" loading="lazy" decoding="async" /> : <span class="sem-foto" aria-hidden="true"><IconeCategoria categoria={receita.categoria} /></span>}
     <div class="card__cantos"><Valor tipo="estrelas" valor={receita.estrelas} />{receita.evento && <span class="selo selo--evento selo--mini" title="Precisa de ingrediente que só aparece em evento">Evento</span>}<SeloTraducao nome={receita.nome} mini /></div>

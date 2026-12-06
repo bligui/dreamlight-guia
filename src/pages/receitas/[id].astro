@@ -8,7 +8,7 @@ import SeloVerificado from '../../components/SeloVerificado.astro';
 import BotaoReportar from '../../components/BotaoReportar.astro';
 import BotoesPessoais from '../../components/BotoesPessoais.astro';
 import { url, urlImagem } from '../../lib/config.js';
-import { receitas, categoriaReceitaPt, itemPorId, itensDoGenerico, biomaPorId, origemPt, rotaItem, slugReceita, rotaReceita } from '../../lib/dados.js';
+import { receitas, categoriaReceitaPt, itemPorId, itensDoGenerico, biomaPorId, origemPt, rotaItem, slugReceita, rotaReceita, custoReceita, numero } from '../../lib/dados.js';
 
 export function getStaticPaths() {
   return receitas.flatMap((receita) => [
@@ -18,6 +18,9 @@ export function getStaticPaths() {
 }
 const { receita, antiga } = Astro.props;
 if (antiga) return Astro.redirect(url(rotaReceita(receita.id)), 301);
+const gasto = custoReceita(receita);
+const lucro = gasto.custo != null && receita.precoVenda != null ? receita.precoVenda - gasto.custo : null;
+const comoPt = { semente: 'plantando (semente)', loja: 'comprando', gratis: 'grátis' };
 const tons = { entrada: '#7fa6e6', 'prato-principal': '#687cc8', sobremesa: '#d8a6c6' };
 const total = receita.ingredientes.reduce((s, i) => s + i.qtd, 0);
 const ondeAchar = (ing) => {
@@ -89,6 +92,30 @@ const ondeAchar = (ing) => {
               <span>Esta receita aceita ingredientes genéricos (as caixas tracejadas). Energia e preço de venda variam conforme o que você usar; os números mostrados são o mínimo.</span>
             </div>
           )}
+        </section>
+
+        <section class="bloco">
+          <h2><Icone nome="loja" /> Quanto custa fazer</h2>
+          <p style="margin-top:0;color:var(--ink-2)">Cada ingrediente pelo jeito mais barato: plantar (preço da semente), comprar, ou pegar de graça (pescando, coletando, minerando ou na barraca de chá da Mulan).</p>
+          <div class="tabela-wrap">
+            <table>
+              <thead><tr><th>Ingrediente</th><th>Como</th><th style="text-align:right">Gasto</th></tr></thead>
+              <tbody>
+                {gasto.partes.map((p) => (
+                  <tr>
+                    <td>{p.nome.pt}{p.qtd > 1 && ` ×${p.qtd}`}{p.exemplo && <small style="display:block;color:var(--ink-3)">mais barato: {p.exemplo.pt}</small>}</td>
+                    <td style="color:var(--ink-2);font-size:.9rem">{p.como ? comoPt[p.como] : 'não sabemos'}</td>
+                    <td style="text-align:right">{p.unidade == null ? '—' : numero(p.unidade * p.qtd)}</td>
+                  </tr>
+                ))}
+              </tbody>
+              <tfoot>
+                <tr><th colspan="2">Gasto total</th><td style="text-align:right"><strong>{gasto.custo == null ? '—' : numero(gasto.custo)}</strong></td></tr>
+                <tr><th colspan="2">Preço de venda{receita.valoresMinimos && ' (mínimo)'}</th><td style="text-align:right">{receita.precoVenda == null ? 'varia' : numero(receita.precoVenda)}</td></tr>
+                <tr><th colspan="2">Lucro por prato</th><td style="text-align:right"><strong style={lucro != null && lucro < 0 ? 'color:var(--rose, #d9667a)' : 'color:var(--mint)'}>{lucro == null ? '—' : numero(lucro)}</strong></td></tr>
+              </tfoot>
+            </table>
+          </div>
         </section>
 
         <section class="bloco">

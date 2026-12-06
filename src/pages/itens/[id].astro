@@ -24,7 +24,7 @@ const tom = biomaPorId[item.biomas[0]]?.cor;
 const { diretas, genericas } = receitasComItem(item);
 const generico = genericoPorId[item.categoria];
 const conferir = (campo) => (item.aConferir?.includes(campo) ? ' *' : '');
-const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Remy', 'barraca-gemas-aladdin': 'Barraca de gemas do Aladdin' };
+const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Remy', 'barraca-gemas-aladdin': 'Barraca de gemas do Aladdin', 'barraca-cha-mulan': 'Barraca de chá da Mulan (grátis)' };
 ---
 <Base titulo={item.nome.pt} descricao={`${item.nome.pt} em Disney Dreamlight Valley: onde encontrar, preço de venda, energia e receitas.`}>
   <div class="container">

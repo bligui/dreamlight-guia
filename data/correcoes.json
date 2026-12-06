@@ -213,6 +213,48 @@
         "licenca": "CC BY-NC-SA 4.0"
       },
       "verificadoEm": "2026-12-06"
+    },
+    "chrysanthemum-tea-leaves": {
+      "aConferir": [],
+      "origens": [
+        "barraca-cha-mulan"
+      ],
+      "precoCompra": 0,
+      "notaPt": "Grátis na barraca de chá da Mulan: ela oferece 3 por dia depois da missão de amizade \"A Daily Regime\" (nível 2).",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Chrysanthemum_Tea_Leaves",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
+    },
+    "jasmine-tea-leaves": {
+      "aConferir": [],
+      "origens": [
+        "barraca-cha-mulan"
+      ],
+      "precoCompra": 0,
+      "notaPt": "Grátis na barraca de chá da Mulan: ela oferece 3 por dia depois da missão de amizade \"A Daily Regime\" (nível 2).",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Jasmine_Tea_Leaves",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
+    },
+    "oolong-tea-leaves": {
+      "aConferir": [],
+      "origens": [
+        "barraca-cha-mulan"
+      ],
+      "precoCompra": 0,
+      "notaPt": "Grátis na barraca de chá da Mulan: ela oferece 3 por dia depois da missão de amizade \"A Daily Regime\" (nível 2).",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Oolong_Tea_Leaves",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
     }
   },
   "receitas": {},

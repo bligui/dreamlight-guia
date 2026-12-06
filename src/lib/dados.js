@@ -89,6 +89,7 @@ export const itens = corrigir(itensWiki, 'itens')
     });
     if (i.origens.includes('chez-remy')) compras.push({ loja: 'chez-remy', preco: i.precoCompra });
     if (i.origens.includes('barraca-gemas-aladdin')) compras.push({ loja: 'barraca-gemas-aladdin', preco: i.precoCompra });
+    if (i.origens.includes('barraca-cha-mulan')) compras.push({ loja: 'barraca-cha-mulan', preco: i.precoCompra ?? 0 });
     return { ...i, nome: nome(i.nomeEn), semente: i.semente ? { en: i.semente, nome: nome(i.semente) } : null, compras };
   })
   .sort(porNome);
@@ -172,27 +173,43 @@ export const numero = (n) => (n == null ? '—' : n.toLocaleString('pt-BR'));
 const CATEGORIAS_INGREDIENTE = ['peixe', 'fruta', 'vegetal', 'especiaria', 'laticinio', 'fruto-do-mar', 'adocante', 'grao', 'noz', 'gelo', 'carne'];
 export const tipoItem = (i) => (CATEGORIAS_INGREDIENTE.includes(i.categoria) || (!i.categoria && i.energia > 0) ? 'ingrediente' : 'item');
 
-// Custo de uma receita comprando tudo nas lojas (o mais barato de cada ingrediente; "qualquer X" = o mais barato da categoria).
-// null quando algum ingrediente não é vendido em loja.
-const precoLoja = (it) => {
-  const p = (it?.compras || []).map((c) => c.preco).filter((x) => x != null);
-  return p.length ? Math.min(...p) : null;
-};
-const precoCategoria = {};
+// Quanto se gasta para fazer uma receita: cada ingrediente pelo jeito mais barato de conseguir.
+//   plantar → preço da semente na barraca do Pateta (1 semente = 1 colheita)
+//   comprar → menor preço nas lojas
+//   pescar, coletar, minerar, cavar, colher de árvore → grátis (só gasta energia)
+// "Qualquer X" usa a opção mais barata da categoria (sem itens de evento).
+const precoSemente = {};
+for (const b of barracas) for (const s of b.sementes) if (s.item && s.preco != null) precoSemente[s.item] = Math.min(precoSemente[s.item] ?? Infinity, s.preco);
+const GRATIS = ['pesca', 'coleta', 'mineracao', 'escavacao', 'jardinagem'];
+/** { custo, como: 'semente' | 'loja' | 'gratis' } ou null quando não se sabe. */
+export function custoItem(it) {
+  if (!it) return null;
+  const opcoes = [];
+  if (precoSemente[it.id] != null) opcoes.push({ custo: precoSemente[it.id], como: 'semente' });
+  const loja = (it.compras || []).map((c) => c.preco).filter((x) => x != null);
+  if (loja.length) opcoes.push({ custo: Math.min(...loja), como: Math.min(...loja) === 0 ? 'gratis' : 'loja' });
+  // Planta que só nasce de semente (sem preço de semente conhecido) não conta como grátis.
+  const soDeSemente = it.semente && !it.origens.some((o) => o !== 'jardinagem' && GRATIS.includes(o));
+  if (!soDeSemente && it.origens.some((o) => GRATIS.includes(o))) opcoes.push({ custo: 0, como: 'gratis' });
+  return opcoes.length ? opcoes.reduce((a, b) => (b.custo < a.custo ? b : a)) : null;
+}
+const evento = (it) => ITENS_EVENTO.has(it.id) || it.id.startsWith('festive-');
+const custoCategoria = {};
 for (const it of itens) {
-  const p = precoLoja(it);
-  if (p != null && it.categoria && (precoCategoria[it.categoria] == null || p < precoCategoria[it.categoria])) precoCategoria[it.categoria] = p;
+  if (!it.categoria || evento(it)) continue;
+  const c = custoItem(it);
+  if (c && (!custoCategoria[it.categoria] || c.custo < custoCategoria[it.categoria].custo)) custoCategoria[it.categoria] = { ...c, item: it };
 }
-export function custoLoja(r) {
-  let custo = 0;
-  for (const i of r.ingredientes) {
-    const p = i.tipo === 'item' ? precoLoja(itemPorId[i.ref]) : precoCategoria[i.ref] ?? null;
-    if (p == null) return null;
-    custo += p * i.qtd;
-  }
-  return custo;
+/** Custo da receita com o detalhe de cada ingrediente; custo null quando algum ingrediente não tem jeito conhecido de conseguir. */
+export function custoReceita(r) {
+  const partes = r.ingredientes.map((i) => {
+    const c = i.tipo === 'item' ? custoItem(itemPorId[i.ref]) : custoCategoria[i.ref] || null;
+    return { ...i, unidade: c?.custo ?? null, como: c?.como ?? null, exemplo: i.tipo === 'generico' ? c?.item?.nome : null };
+  });
+  const custo = partes.some((p) => p.unidade == null) ? null : partes.reduce((s, p) => s + p.unidade * p.qtd, 0);
+  return { custo, partes };
 }
-export const lucroLoja = (r) => { const c = custoLoja(r); return c != null && r.precoVenda != null ? r.precoVenda - c : null; };
+export const lucroReceita = (r) => { const { custo } = custoReceita(r); return custo != null && r.precoVenda != null ? r.precoVenda - custo : null; };
 export const energiaPorIngrediente = (r) => { const n = r.ingredientes.reduce((s, i) => s + i.qtd, 0); return r.energia != null && n ? Math.round(r.energia / n) : null; };
 
 // Endereços em português (ex.: itens/peixe-pescador/). Os endereços antigos, com o id em inglês, redirecionam.

@@ -1,6 +1,17 @@
 [
   {
     "data": "2026-12-06",
+    "titulo": "Lucro das receitas pelo gasto real",
+    "tipo": "site",
+    "itens": [
+      "O lucro agora é o preço de venda menos o que você gasta de verdade: sementes para plantar e ingredientes comprados. O que se pesca, coleta ou minera conta como grátis.",
+      "Cada receita tem a seção \"Quanto custa fazer\", com o jeito mais barato de conseguir cada ingrediente, o gasto total e o lucro por prato.",
+      "As folhas de chá aparecem como grátis na barraca de chá da Mulan (3 por dia)."
+    ],
+    "fonte": null
+  },
+  {
+    "data": "2026-12-06",
     "titulo": "Guia 100% completo: fotos e fichas de todos os itens",
     "tipo": "dados",
     "itens": [

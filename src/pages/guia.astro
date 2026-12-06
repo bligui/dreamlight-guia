@@ -2,15 +2,15 @@
 import Base from '../layouts/Base.astro';
 import Icone from '../components/Icone.astro';
 import { url } from '../lib/config.js';
-import { biomas, receitas, lucroLoja, numero, LUZ, rotaReceita } from '../lib/dados.js';
+import { biomas, receitas, lucroReceita, numero, LUZ, rotaReceita } from '../lib/dados.js';
 
 // Biomas na ordem de custo, com o valor que está nos dados do site.
 const ordemBiomas = [...biomas].sort((a, b) => a.ordem - b.ordem);
 
-// Receitas que dão mais lucro usando só ingredientes à venda.
+// Receitas que dão mais lucro: venda menos o gasto com sementes e ingredientes comprados.
 const lucrativas = receitas
   .filter((r) => !r.evento)
-  .map((r) => ({ r, lucro: lucroLoja(r) }))
+  .map((r) => ({ r, lucro: lucroReceita(r) }))
   .filter((x) => x.lucro != null)
   .sort((a, b) => b.lucro - a.lucro)
   .slice(0, 3);
@@ -88,7 +88,7 @@ const secoes = [
         <div class="aviso aviso--info">
           <Icone nome="panela" />
           <div>
-            <strong>Receitas que dão lucro só com ingredientes de loja:</strong>
+            <strong>Receitas que mais dão lucro</strong> (preço de venda menos o que você gasta com sementes e ingredientes comprados):
             <ul>
               {lucrativas.map(({ r, lucro }) => <li><a href={url(rotaReceita(r.id))}>{r.nome.pt}</a>: cerca de {numero(lucro)} moedas de lucro por prato</li>)}
             </ul>
