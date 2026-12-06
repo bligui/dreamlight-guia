@@ -47,7 +47,7 @@ export const LUZ = nome('Dreamlight');
 // Foto acrescentada à mão (npm run fotos) vale mesmo quando a fonte não tinha imagem.
 const fotoManual = (pasta, id) => (existsSync(join(process.cwd(), 'public', 'img', pasta, `${id}.webp`)) ? `${pasta}/${id}.webp` : null);
 // Mesmo item cadastrado com dois nomes em fontes diferentes: fica só o da wiki.
-const DUPLICADOS = new Set(['itens:peanuts']); // "Peanuts" (DDV Tracker) = "Peanut" (wiki)
+const DUPLICADOS = new Set(['itens:peanuts', 'receitas:cheshire-cat-tail-2']); // "Peanuts" = "Peanut"; "Cheshire Cat Tail (2)" = "Cheshire Cat Tail" (mesmos ingredientes e valores)
 const corrigir =(lista, grupo) =>
   lista
     .filter((r) => !DUPLICADOS.has(`${grupo}:${r.id}`))
@@ -95,7 +95,7 @@ export const itens = corrigir(itensWiki, 'itens')
 export const itemPorId = Object.fromEntries(itens.map((i) => [i.id, i]));
 
 // Ingredientes que só existem durante eventos: receita com algum deles é "de evento".
-const ITENS_EVENTO = new Set(['egg-cellent-fruit', 'spring-v-egg-etable', 'wild-spring-egg', 'festive-cocoa-bean', 'blue-marshmallow', 'pink-marshmallow', 'here-and-there-fish', 'fishy-green-egg']);
+const ITENS_EVENTO = new Set(['egg-cellent-fruit', 'spring-v-egg-etable', 'wild-spring-egg', 'festive-cocoa-bean', 'blue-marshmallow', 'pink-marshmallow', 'fishy-green-egg']);
 export const receitas = corrigir(receitasWiki, 'receitas')
   .map((r) => {
     const evento = r.ingredientes.some((i) => i.tipo === 'item' && ITENS_EVENTO.has(i.ref));

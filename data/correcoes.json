@@ -9,6 +9,210 @@
         "licenca": "CC BY-NC-SA 4.0"
       },
       "verificadoEm": "2026-12-06"
+    },
+    "egg-cellent-fruit": {
+      "aConferir": [],
+      "incompleto": false,
+      "verificadoEm": "2026-12-06",
+      "categoria": "laticinio",
+      "energia": 100,
+      "precoVenda": 25,
+      "origens": [
+        "jardinagem"
+      ],
+      "biomas": [],
+      "notaPt": "Item do evento Ovo-cional (primavera): colhido nos arbustos de ovo que aparecem durante o evento.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Egg-cellent_Fruit",
+        "licenca": "CC BY-NC-SA 4.0"
+      }
+    },
+    "wild-spring-egg": {
+      "aConferir": [],
+      "incompleto": false,
+      "verificadoEm": "2026-12-06",
+      "categoria": "laticinio",
+      "energia": 100,
+      "precoVenda": 25,
+      "origens": [
+        "coleta"
+      ],
+      "biomas": [],
+      "notaPt": "Item do evento de primavera: aparece no chão de todos os biomas durante o evento.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Wild_Spring_Egg",
+        "licenca": "CC BY-NC-SA 4.0"
+      }
+    },
+    "fishy-green-egg": {
+      "aConferir": [],
+      "incompleto": false,
+      "verificadoEm": "2026-12-06",
+      "categoria": "laticinio",
+      "energia": 100,
+      "precoVenda": 30,
+      "origens": [
+        "pesca"
+      ],
+      "biomas": [
+        "praia-deslumbrante"
+      ],
+      "notaPt": "Item do evento de primavera: pescado nos círculos de pesca roxos da Praia Deslumbrante.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Fishy_Green_Egg",
+        "licenca": "CC BY-NC-SA 4.0"
+      }
+    },
+    "here-and-there-fish": {
+      "aConferir": [],
+      "incompleto": false,
+      "verificadoEm": "2026-12-06",
+      "categoria": "peixe",
+      "energia": 1000,
+      "precoVenda": 2000,
+      "origens": [
+        "pesca"
+      ],
+      "biomas": [
+        "prado-pacifico",
+        "praia-deslumbrante",
+        "floresta-da-bravura",
+        "clareira-da-confianca",
+        "planalto-ensolarado",
+        "picos-gelados",
+        "terras-esquecidas"
+      ],
+      "notaPt": "Aparece depois da missão de amizade da Nala \"Here and There and Back Again\" (nível 10), só das 6h às 10h e das 18h às 22h, fora dos círculos de pesca ou nos brancos.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Here_and_There_Fish",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "horario": "6h–10h e 18h–22h"
+    },
+    "blue-marshmallow": {
+      "aConferir": [],
+      "incompleto": false,
+      "verificadoEm": "2026-12-06",
+      "categoria": "adocante",
+      "energia": 450,
+      "precoVenda": 50,
+      "origens": [
+        "coleta"
+      ],
+      "biomas": [
+        "praca",
+        "prado-pacifico"
+      ],
+      "notaPt": "Item do evento de verão: colhido nos arbustos de marshmallow da Praça e do Prado Pacífico.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Blue_Marshmallow",
+        "licenca": "CC BY-NC-SA 4.0"
+      }
+    },
+    "pink-marshmallow": {
+      "aConferir": [],
+      "incompleto": false,
+      "verificadoEm": "2026-12-06",
+      "categoria": "adocante",
+      "energia": 450,
+      "precoVenda": 50,
+      "origens": [
+        "coleta"
+      ],
+      "biomas": [
+        "praca",
+        "prado-pacifico"
+      ],
+      "notaPt": "Item do evento de verão: colhido nos arbustos de marshmallow da Praça e do Prado Pacífico.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Pink_Marshmallow",
+        "licenca": "CC BY-NC-SA 4.0"
+      }
+    },
+    "spring-v-egg-etable": {
+      "aConferir": [],
+      "incompleto": false,
+      "categoria": "laticinio",
+      "energia": 250,
+      "precoVenda": 125,
+      "origens": [
+        "jardinagem"
+      ],
+      "biomas": [],
+      "tempoCrescimentoMin": 30,
+      "notaPt": "Item do evento de primavera: nasce da semente de V-EGG-etable (criada na bancada), em 30 minutos.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Spring_V-EGG-etable",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
+    },
+    "dream-shard": {
+      "aConferir": [],
+      "notaPt": "Não pode ser vendido. Sai de buracos brilhantes, de espinhos da noite e ao alimentar bichinhos, e é usado em criações.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Dream_Shard",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
+    },
+    "festive-anglerfish": {
+      "aConferir": [],
+      "notaPt": "Peixe do evento de dezembro (Presente de Natal), pescado nos círculos de pesca vermelhos e verdes. A wiki ainda não informa o preço de venda.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Festive_Anglerfish",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
+    },
+    "festive-bass": {
+      "aConferir": [],
+      "notaPt": "Peixe do evento de dezembro (Presente de Natal), pescado nos círculos de pesca vermelhos e verdes. A wiki ainda não informa o preço de venda.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Festive_Bass",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
+    },
+    "festive-fugu": {
+      "aConferir": [],
+      "notaPt": "Peixe do evento de dezembro (Presente de Natal), pescado nos círculos de pesca vermelhos e verdes. A wiki ainda não informa o preço de venda.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Festive_Fugu",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
+    },
+    "festive-salmon": {
+      "aConferir": [],
+      "notaPt": "Peixe do evento de dezembro (Presente de Natal), pescado nos círculos de pesca vermelhos e verdes. A wiki ainda não informa o preço de venda.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Festive_Salmon",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
+    },
+    "festive-squid": {
+      "aConferir": [],
+      "notaPt": "Peixe do evento de dezembro (Presente de Natal), pescado nos círculos de pesca vermelhos e verdes. A wiki ainda não informa o preço de venda.",
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Festive_Squid",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
     }
   },
   "receitas": {},

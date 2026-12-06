@@ -1,4 +1,5 @@
 ---
+import IconeCategoria from '../../components/IconeCategoria.astro';
 import Base from '../../layouts/Base.astro';
 import Icone from '../../components/Icone.astro';
 import Valor from '../../components/Valor.astro';
@@ -73,7 +74,7 @@ const ondeAchar = (ing) => {
               const conteudo = (
                 <>
                   {ing.qtd > 1 && <span class="qtd">×{ing.qtd}</span>}
-                  {ing.imagem ? <img src={urlImagem(ing.imagem)} alt="" width="64" height="64" loading="lazy" /> : <span style="width:64px;height:64px"></span>}
+                  {ing.imagem ? <img src={urlImagem(ing.imagem)} alt="" width="64" height="64" loading="lazy" /> : <span class="sem-foto sem-foto--linha" style="width:64px;height:64px" aria-hidden="true"><IconeCategoria categoria={ing.tipo === 'generico' ? ing.ref : itemPorId[ing.ref]?.categoria} /></span>}
                   <strong>{ing.nome.pt}</strong>
                   <SeloTraducao nome={ing.nome} mini />
                 </>

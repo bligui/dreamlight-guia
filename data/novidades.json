@@ -1,6 +1,21 @@
 [
   {
     "data": "2026-12-06",
+    "titulo": "Guia 100% completo: fotos e fichas de todos os itens",
+    "tipo": "dados",
+    "itens": [
+      "Todos os itens e receitas do guia agora têm foto: entraram rubi, safira, as gemas brilhantes, fragmento de sonho, ferro forjado, terra fértil e outros.",
+      "Os itens de evento (primavera, verão e dezembro) ganharam ficha completa, com energia, preço e onde encontrar.",
+      "O Peixe Daqui e Dali não é de evento: vem da missão de amizade da Nala e aparece das 6h às 10h e das 18h às 22h. As receitas com ele voltaram para o jogo base.",
+      "Saiu uma receita repetida (Rabo do Gato de Cheshire aparecia duas vezes)."
+    ],
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/"
+    }
+  },
+  {
+    "data": "2026-12-06",
     "titulo": "Agora no Vale, endereços em português e filtros mais práticos",
     "tipo": "site",
     "itens": [

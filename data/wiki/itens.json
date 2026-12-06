@@ -1402,7 +1402,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/dream-shard.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Dream_Shard",
@@ -1771,7 +1771,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/fishy-green-egg.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Fishy_Green_Egg",
@@ -1800,7 +1800,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/flower-button.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Flower_Button",
@@ -3176,7 +3176,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/purple-button.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Purple_Button",
@@ -3640,7 +3640,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/rich-soil.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Rich_Soil",
@@ -3673,7 +3673,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/ruby.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Ruby",
@@ -3777,7 +3777,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/sapphire.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Sapphire",
@@ -3839,7 +3839,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-amethyst.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Amethyst",
@@ -3871,7 +3871,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-aquamarine.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Aquamarine",
@@ -3903,7 +3903,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-citrine.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Citrine",
@@ -3934,7 +3934,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-diamond.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Diamond",
@@ -3966,7 +3966,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-emerald.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Emerald",
@@ -4002,7 +4002,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-garnet.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Garnet",
@@ -4038,7 +4038,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-peridot.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Peridot",
@@ -4071,7 +4071,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-ruby.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Ruby",
@@ -4103,7 +4103,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-sapphire.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Sapphire",
@@ -4139,7 +4139,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-topaz.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Topaz",
@@ -4171,7 +4171,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/shiny-tourmaline.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Tourmaline",
@@ -5098,7 +5098,7 @@
     "tempoReaparecimentoMin": null,
     "horario": null,
     "plataformas": null,
-    "imagem": null,
+    "imagem": "itens/wrought-iron.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Wrought_Iron",

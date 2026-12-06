@@ -14,7 +14,7 @@
     "id": "grao",
     "nomeEn": "Grains",
     "termo": "Any Grains",
-    "imagem": null,
+    "imagem": "genericos/grao.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Category:Grains"
@@ -58,7 +58,7 @@
     "id": "adocante",
     "nomeEn": "Sweets",
     "termo": "Any Sweets",
-    "imagem": null,
+    "imagem": "genericos/adocante.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Category:Sweets"
@@ -80,7 +80,7 @@
     "id": "laticinio",
     "nomeEn": "Dairy and Oil",
     "termo": "Any Dairy and Oil",
-    "imagem": null,
+    "imagem": "genericos/laticinio.webp",
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Category:Dairy%20and%20Oil"

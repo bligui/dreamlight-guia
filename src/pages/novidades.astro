@@ -3,8 +3,8 @@ import Base from '../layouts/Base.astro';
 import { url } from '../lib/config.js';
 import { novidades, formatarData, biomas, itens, receitas } from '../lib/dados.js';
 
-// Cobertura: item completo = tem foto, preço de venda e nenhum campo a conferir.
-const completo = (i) => !!i.imagem && i.precoVenda != null && !(i.aConferir?.length);
+// Cobertura: item completo = tem foto, ficha preenchida e nenhum campo a conferir.
+const completo = (i) => !!i.imagem && !i.incompleto && !(i.aConferir?.length);
 const pct = (l) => (l.length ? Math.round((100 * l.filter(completo).length) / l.length) : 0);
 const cobertura = [...biomas].sort((a, b) => a.ordem - b.ordem)
   .map((b) => { const l = itens.filter((i) => i.biomas.includes(b.id)); return { nome: b.nome.pt, cor: b.cor, total: l.length, pct: pct(l) }; })
@@ -20,7 +20,7 @@ const receitasOk = Math.round((100 * receitas.filter((r) => r.imagem && r.ingred
     </header>
     <section class="bloco cobertura">
       <h2 style="font-size:1.3rem;margin:0 0 4px">Quanto do jogo base já está no guia</h2>
-      <p style="margin:0 0 12px;color:var(--ink-2)">Um item conta como completo quando tem foto, preço de venda e nenhum valor esperando conferência. Itens: {geral}% completos. Receitas com foto e ingredientes: {receitasOk}%.</p>
+      <p style="margin:0 0 12px;color:var(--ink-2)">Um item conta como completo quando tem foto, ficha preenchida e nenhum valor esperando conferência. Itens: {geral}% completos. Receitas com foto e ingredientes: {receitasOk}%.</p>
       <ul>
         {cobertura.map((c) => (
           <li style={`--tom:${c.cor};--pct:${c.pct}%`}>
