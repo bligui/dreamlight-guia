@@ -486,7 +486,7 @@ a.celula-item:hover { color: var(--accent); }
 .pessoais { display: flex; gap: 6px; flex-wrap: wrap; }
 .botao-pessoal[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .botao-pessoal[data-pessoal='fav'][aria-pressed='true'] { background: #c46f9b; border-color: #c46f9b; color: #fff; }
-.botao-pessoal[aria-pressed='true'] svg { fill: currentColor; }
+.botao-pessoal[data-pessoal='fav'][aria-pressed='true'] svg { fill: currentColor; }
 .pessoais--mini .botao { padding: 6px 8px; }
 
 /* Filtros em listas suspensas */

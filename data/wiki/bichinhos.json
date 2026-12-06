@@ -1,0 +1,803 @@
+[
+  {
+    "id": "squirrel",
+    "nomeEn": "Squirrel",
+    "biomas": [
+      "praca"
+    ],
+    "comidaFavorita": {
+      "ref": "peanut",
+      "nomeEn": "Peanut"
+    },
+    "comidasQueGostaEn": "Fruit from Bushes and TreesBrussels Sprout, Nutmeg, and Cape Gooseberry are treated as foraged fruit for the purposes of liked foods.",
+    "alimentacoesMin": 2,
+    "metodoAlimentacaoEn": null,
+    "variantes": [
+      {
+        "id": "black-squirrel",
+        "nomeEn": "Black Squirrel",
+        "raro": false,
+        "imagem": "bichinhos/black-squirrel.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-squirrel",
+        "nomeEn": "Classic Squirrel",
+        "raro": false,
+        "imagem": "bichinhos/classic-squirrel.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "gray-squirrel",
+        "nomeEn": "Gray Squirrel",
+        "raro": false,
+        "imagem": "bichinhos/gray-squirrel.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "red-squirrel",
+        "nomeEn": "Red Squirrel",
+        "raro": false,
+        "imagem": "bichinhos/red-squirrel.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "white-squirrel",
+        "nomeEn": "White Squirrel",
+        "raro": true,
+        "imagem": "bichinhos/white-squirrel.webp",
+        "agenda": {
+          "dom": "Dia todo",
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      }
+    ],
+    "imagem": "bichinhos/black-squirrel.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Squirrels",
+      "revisao": 195874,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "rabbit",
+    "nomeEn": "Rabbit",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "comidaFavorita": {
+      "ref": "carrot",
+      "nomeEn": "Carrot"
+    },
+    "comidasQueGostaEn": "Grains Spices & Herbs* Vegetables*",
+    "alimentacoesMin": 2,
+    "metodoAlimentacaoEn": "Tag",
+    "variantes": [
+      {
+        "id": "black-rabbit",
+        "nomeEn": "Black Rabbit",
+        "raro": false,
+        "imagem": "bichinhos/black-rabbit.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "brown-rabbit",
+        "nomeEn": "Brown Rabbit",
+        "raro": false,
+        "imagem": "bichinhos/brown-rabbit.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "calico-rabbit",
+        "nomeEn": "Calico Rabbit",
+        "raro": true,
+        "imagem": "bichinhos/calico-rabbit.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-rabbit",
+        "nomeEn": "Classic Rabbit",
+        "raro": false,
+        "imagem": "bichinhos/classic-rabbit.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "white-rabbit",
+        "nomeEn": "White Rabbit",
+        "raro": false,
+        "imagem": "bichinhos/white-rabbit.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      }
+    ],
+    "imagem": "bichinhos/black-rabbit.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Rabbits",
+      "revisao": 195924,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sea-turtle",
+    "nomeEn": "Sea Turtle",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "comidaFavorita": {
+      "ref": "seaweed",
+      "nomeEn": "Seaweed"
+    },
+    "comidasQueGostaEn": "SeafoodExcept Festive Squid",
+    "alimentacoesMin": 3,
+    "metodoAlimentacaoEn": "Patience",
+    "variantes": [
+      {
+        "id": "black-sea-turtle",
+        "nomeEn": "Black Sea Turtle",
+        "raro": true,
+        "imagem": "bichinhos/black-sea-turtle.webp",
+        "agenda": {
+          "dom": null,
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      },
+      {
+        "id": "brown-sea-turtle",
+        "nomeEn": "Brown Sea Turtle",
+        "raro": false,
+        "imagem": "bichinhos/brown-sea-turtle.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-sea-turtle",
+        "nomeEn": "Classic Sea Turtle",
+        "raro": false,
+        "imagem": "bichinhos/classic-sea-turtle.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "purple-sea-turtle",
+        "nomeEn": "Purple Sea Turtle",
+        "raro": false,
+        "imagem": "bichinhos/purple-sea-turtle.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "white-sea-turtle",
+        "nomeEn": "White Sea Turtle",
+        "raro": false,
+        "imagem": "bichinhos/white-sea-turtle.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      }
+    ],
+    "imagem": "bichinhos/black-sea-turtle.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sea_Turtles",
+      "revisao": 195957,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "raccoon",
+    "nomeEn": "Raccoon",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "comidaFavorita": {
+      "ref": "blueberry",
+      "nomeEn": "Blueberry"
+    },
+    "comidasQueGostaEn": "Gooseberry Raspberry Strawberry",
+    "alimentacoesMin": 3,
+    "metodoAlimentacaoEn": "Red Light, Green Light",
+    "variantes": [
+      {
+        "id": "black-raccoon",
+        "nomeEn": "Black Raccoon",
+        "raro": false,
+        "imagem": "bichinhos/black-raccoon.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "blue-raccoon",
+        "nomeEn": "Blue Raccoon",
+        "raro": true,
+        "imagem": "bichinhos/blue-raccoon.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-raccoon",
+        "nomeEn": "Classic Raccoon",
+        "raro": false,
+        "imagem": "bichinhos/classic-raccoon.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "red-raccoon",
+        "nomeEn": "Red Raccoon",
+        "raro": false,
+        "imagem": "bichinhos/red-raccoon.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "white-raccoon",
+        "nomeEn": "White Raccoon",
+        "raro": false,
+        "imagem": "bichinhos/white-raccoon.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      }
+    ],
+    "imagem": "bichinhos/black-raccoon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Raccoons",
+      "revisao": 195941,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "crocodile",
+    "nomeEn": "Crocodile",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "comidaFavorita": {
+      "ref": "lobster",
+      "nomeEn": "Lobster"
+    },
+    "comidasQueGostaEn": "Fish and Seafood from Glade of Trust",
+    "alimentacoesMin": 4,
+    "metodoAlimentacaoEn": "Red Light, Green Light",
+    "variantes": [
+      {
+        "id": "blue-crocodile",
+        "nomeEn": "Blue Crocodile",
+        "raro": false,
+        "imagem": "bichinhos/blue-crocodile.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-crocodile",
+        "nomeEn": "Classic Crocodile",
+        "raro": false,
+        "imagem": "bichinhos/classic-crocodile.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "golden-crocodile",
+        "nomeEn": "Golden Crocodile",
+        "raro": false,
+        "imagem": "bichinhos/golden-crocodile.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "pink-crocodile",
+        "nomeEn": "Pink Crocodile",
+        "raro": true,
+        "imagem": "bichinhos/pink-crocodile.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "red-crocodile",
+        "nomeEn": "Red Crocodile",
+        "raro": false,
+        "imagem": "bichinhos/red-crocodile.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "white-crocodile",
+        "nomeEn": "White Crocodile",
+        "raro": true,
+        "imagem": "bichinhos/white-crocodile.webp",
+        "agenda": {
+          "dom": "Dia todo",
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      }
+    ],
+    "imagem": "bichinhos/blue-crocodile.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Crocodiles",
+      "revisao": 195902,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sunbird",
+    "nomeEn": "Sunbird",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "comidaFavorita": null,
+    "comidasQueGostaEn": "Menu Icon Flowers",
+    "alimentacoesMin": 4,
+    "metodoAlimentacaoEn": "Sunbirds",
+    "variantes": [
+      {
+        "id": "emerald-sunbird",
+        "nomeEn": "Emerald Sunbird",
+        "raro": false,
+        "imagem": "bichinhos/emerald-sunbird.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "golden-sunbird",
+        "nomeEn": "Golden Sunbird",
+        "raro": false,
+        "imagem": "bichinhos/golden-sunbird.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "orchid-sunbird",
+        "nomeEn": "Orchid Sunbird",
+        "raro": true,
+        "imagem": "bichinhos/orchid-sunbird.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "red-sunbird",
+        "nomeEn": "Red Sunbird",
+        "raro": false,
+        "imagem": "bichinhos/red-sunbird.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "turquoise-sunbird",
+        "nomeEn": "Turquoise Sunbird",
+        "raro": false,
+        "imagem": "bichinhos/turquoise-sunbird.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      }
+    ],
+    "imagem": "bichinhos/emerald-sunbird.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sunbirds",
+      "revisao": 195965,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fox",
+    "nomeEn": "Fox",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "comidaFavorita": {
+      "ref": "white-sturgeon",
+      "nomeEn": "White Sturgeon"
+    },
+    "comidasQueGostaEn": "Fish and Seafood from Frosted Heights",
+    "alimentacoesMin": 5,
+    "metodoAlimentacaoEn": "Tag",
+    "variantes": [
+      {
+        "id": "black-fox",
+        "nomeEn": "Black Fox",
+        "raro": false,
+        "imagem": "bichinhos/black-fox.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "blue-fox",
+        "nomeEn": "Blue Fox",
+        "raro": false,
+        "imagem": "bichinhos/blue-fox.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-fox",
+        "nomeEn": "Classic Fox",
+        "raro": false,
+        "imagem": "bichinhos/classic-fox.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "red-fox",
+        "nomeEn": "Red Fox",
+        "raro": true,
+        "imagem": "bichinhos/red-fox.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": null,
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "white-fox",
+        "nomeEn": "White Fox",
+        "raro": false,
+        "imagem": "bichinhos/white-fox.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      }
+    ],
+    "imagem": "bichinhos/black-fox.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Foxes",
+      "revisao": 195915,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "raven",
+    "nomeEn": "Raven",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "comidaFavorita": null,
+    "comidasQueGostaEn": "Menu Icon Meals Menu Icon Meals",
+    "alimentacoesMin": 5,
+    "metodoAlimentacaoEn": null,
+    "variantes": [
+      {
+        "id": "blue-raven",
+        "nomeEn": "Blue Raven",
+        "raro": false,
+        "imagem": "bichinhos/blue-raven.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "brown-raven",
+        "nomeEn": "Brown Raven",
+        "raro": true,
+        "imagem": "bichinhos/brown-raven.webp",
+        "agenda": {
+          "dom": null,
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": null,
+          "qui": null,
+          "sex": null,
+          "sab": null
+        }
+      },
+      {
+        "id": "classic-raven",
+        "nomeEn": "Classic Raven",
+        "raro": false,
+        "imagem": "bichinhos/classic-raven.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": null,
+          "qui": "Dia todo",
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      },
+      {
+        "id": "red-raven",
+        "nomeEn": "Red Raven",
+        "raro": false,
+        "imagem": "bichinhos/red-raven.webp",
+        "agenda": {
+          "dom": "0h–12h",
+          "seg": "Dia todo",
+          "ter": null,
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": "Dia todo",
+          "sab": null
+        }
+      },
+      {
+        "id": "white-raven",
+        "nomeEn": "White Raven",
+        "raro": false,
+        "imagem": "bichinhos/white-raven.webp",
+        "agenda": {
+          "dom": "12h–0h",
+          "seg": null,
+          "ter": "Dia todo",
+          "qua": "Dia todo",
+          "qui": null,
+          "sex": null,
+          "sab": "Dia todo"
+        }
+      }
+    ],
+    "imagem": "bichinhos/blue-raven.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Ravens",
+      "revisao": 195946,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  }
+]

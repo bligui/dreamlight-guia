@@ -71,6 +71,9 @@ function montar(t) {
   const idP = idPorNomeEn[m.personagemEn];
   return {
     id: slugMissao[t],
+    // Chave do progresso ("já fiz"): pelo título em inglês, para não mudar se a tradução mudar.
+    chave: `missao:${slugPt(t)}`,
+    grupo: wiki.principais.includes(t) ? 'historia' : local[t]?.pagina === 'missoes/' ? 'reino' : 'amizade',
     tituloEn: t,
     titulo: x.titulo || t,
     categoria: CATEGORIAS[m.categoriaEn] || m.categoriaEn,
@@ -85,6 +88,7 @@ function montar(t) {
 }
 export const missoes = Object.fromEntries(titulos.map((t) => [t, montar(t)]));
 export const missao = (t) => missoes[t] || null;
+export const todasMissoes = Object.values(missoes);
 
 export const historia = wiki.principais.filter((t) => missoes[t]).map((t) => missoes[t]);
 export const reinos = Object.entries(wiki.reinos)

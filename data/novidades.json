@@ -1,6 +1,18 @@
 [
   {
     "data": "2026-12-06",
+    "titulo": "Progresso das missões e cores raras dos bichinhos",
+    "tipo": "site",
+    "itens": [
+      "Cada missão tem um círculo para marcar como feita, e as páginas mostram quantas você já fez.",
+      "O Meu Vale mostra a porcentagem das missões do jogo feitas, contando história, reinos e amizade.",
+      "Bichinhos conferidos com a Dreamlight Valley Wiki: as cores raras ganharam o selo \"Rara\", entrou o número mínimo de alimentações e os horários das cores raras seguem a wiki (a diferença para o DDV Tracker aparece em nota).",
+      "Corrigido o ícone de ✓ que ficava estranho ao marcar \"Já fiz\"."
+    ],
+    "fonte": null
+  },
+  {
+    "data": "2026-12-06",
     "titulo": "Perfis dos personagens e página de Missões",
     "tipo": "site",
     "itens": [

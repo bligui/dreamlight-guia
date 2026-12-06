@@ -68,8 +68,8 @@ const deOutrasPaginas = p.amizade.filter((a) => !a.aqui);
 
     {p.amizade.length > 0 && (
       <section id="amizade" style="margin-top:24px">
-        <h2>Missões de amizade</h2>
-        <p class="perfil__nota">Toque numa missão para ver o passo a passo. Quando houver uma armadilha comum, aparece o quadro <strong>Se travar</strong>.</p>
+        <h2>Missões de amizade <small class="contagem"><span data-contagem={p.amizade.map((a) => a.missao.chave).join(' ')}>0</span> de {p.amizade.length} feitas</small></h2>
+        <p class="perfil__nota">Marque o círculo <strong>✓</strong> das que você já fez: o progresso aparece no <a href={url('meu-vale/')}>Meu Vale</a>. Toque numa missão para ver o passo a passo. Quando houver uma armadilha comum, aparece o quadro <strong>Se travar</strong>.</p>
         {daqui.map((a, k) => <Missao m={a.missao} nivel={a.nivel} numero={k + 1} />)}
         {deOutrasPaginas.length > 0 && (
           <div class="bloco">
@@ -127,6 +127,7 @@ const deOutrasPaginas = p.amizade.filter((a) => !a.aqui);
   section { scroll-margin-top: 90px; }
   section.bloco { margin-top: 18px; }
   .perfil__passos { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+  .contagem { font-size: .85rem; color: var(--ink-3); font-weight: 600; margin-left: 6px; }
   .perfil__nota { color: var(--ink-2); font-size: .94rem; }
   .perfil__links { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
   .perfil__links small { color: var(--ink-3); }

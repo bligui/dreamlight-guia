@@ -1,7 +1,8 @@
 // Coleta bichinhos e personagens do JOGO BASE na Dreamlight Valley Wiki.
-//   node scripts/coletar-extras.mjs [--sem-cache]
+//   node scripts/coletar-extras.mjs [--sem-cache] [--sem-personagens] [--sem-imagens]
 // Mesmas regras do coletar-wiki.mjs: só escreve em data/wiki/, public/img/ e acrescenta termos novos no glossário.
 import fs from 'node:fs/promises';
+import fsSync from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import { pagina, prefetch, urlsDeArquivos, baixar } from './lib/wiki-api.mjs';
@@ -35,7 +36,10 @@ function registrarTermo(en, ptOficial, fonte = 'wiki: Names in Other Languages (
 
 // ---------- imagens ----------
 const pendentes = [];
-const imagemDe = (tipo, id, arq) => { if (!arq) return null; const rel = `${tipo}/${id}.webp`; pendentes.push({ arq: arq.replace(/_/g, ' '), rel }); return rel; };
+const semImagens = args.has('--sem-imagens');
+const imagemDe = (tipo, id, arq) => {
+  if (semImagens) { const rel = `${tipo}/${id}.webp`; return fsSync.existsSync(path.join(IMG, rel)) ? rel : null; }
+  if (!arq) return null; const rel = `${tipo}/${id}.webp`; pendentes.push({ arq: arq.replace(/_/g, ' '), rel }); return rel; };
 async function processarImagens() {
   const anteriores = await lerJson(path.join(DATA, 'wiki/_imagens.json'), {});
   const urls = await urlsDeArquivos([...new Set(pendentes.map((p) => p.arq))], opts);
@@ -60,10 +64,19 @@ const DIAS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'];
 function horarioPt(txt) {
   const t = clean(txt);
   if (!t || /^n\/?a$/i.test(t)) return null;
-  if (/all day/i.test(t)) return 'o dia todo';
+  if (/all day/i.test(t)) return 'Dia todo';
   const h = (s) => { const m = s.trim().match(/^(\d{1,2})\s*(AM|PM)$/i); if (!m) return s; let n = Number(m[1]) % 12; if (/PM/i.test(m[2])) n += 12; return `${n}h`; };
-  const m = t.match(/^(.+?)\s+to\s+(.+)$/i);
-  return m ? `das ${h(m[1])} às ${h(m[2])}` : t;
+  const m = t.match(/^(.+?)\s+(?:to|-|–)\s+(.+)$/i);
+  return m ? `${h(m[1])}–${h(m[2])}` : t;
+}
+
+// Mesmos ids e nomes (no singular) dos dados que o site já usa.
+const ESPECIE = { Squirrels: 'Squirrel', Rabbits: 'Rabbit', 'Sea Turtles': 'Sea Turtle', Raccoons: 'Raccoon', Crocodiles: 'Crocodile', Sunbirds: 'Sunbird', Foxes: 'Fox', Ravens: 'Raven' };
+// Cores raras: a wiki diz no texto ("[[White Squirrel]] is the rarest color..."). Pega os links da frase.
+function coresRaras(wikitext) {
+  const raras = new Set();
+  for (const m of wikitext.matchAll(/[^\n.]*\brare(?:st)?\b[^\n.]*/gi)) for (const l of m[0].matchAll(/\[\[([^\]|#]+)/g)) raras.add(l[1].trim());
+  return raras;
 }
 
 async function coletarBichinho(titulo) {
@@ -73,9 +86,11 @@ async function coletarBichinho(titulo) {
   const biomas = cleanList(ib.found).map((b) => BIOMAS_BASE[b]).filter(Boolean);
   if (!biomas.length) { console.log(`  - fora do jogo base: ${titulo} (${clean(ib.found)})`); return null; }
   registrarTermo(p.titulo, portugueseName(p.wikitext));
-  const favEn = clean(ib.favfood) || null;
+  // "Menu Icon ..." é só o ícone de uma categoria (flores, pratos), não um item.
+  const favEn = (clean(ib.favfood) || '').startsWith('Menu Icon') ? null : clean(ib.favfood) || null;
   if (favEn) registrarTermo(favEn, null);
   const variantes = [];
+  const raras = coresRaras(p.wikitext);
   for (const cel of linhasDeTabelas(p.wikitext)) {
     if (cel.length < 9) continue;
     const nomeV = primeiroLink(cel[1]) || primeiroLink(cel[0]);
@@ -84,12 +99,12 @@ async function coletarBichinho(titulo) {
     cel.slice(2, 9).forEach((c, k) => { agenda[DIAS[k]] = horarioPt(c.replace(/^[^|]*\|/, '')); });
     const arq = (cel[0].match(/\[\[File:([^|\]]+)/) || [])[1];
     registrarTermo(nomeV, null);
-    variantes.push({ id: slug(nomeV), nomeEn: nomeV, imagem: imagemDe('bichinhos', slug(nomeV), arq), agenda });
+    variantes.push({ id: slug(nomeV), nomeEn: nomeV, raro: raras.has(nomeV), imagem: imagemDe('bichinhos', slug(nomeV), arq), agenda });
   }
   const metodo = (p.wikitext.match(/===\s*Feeding Method\s*===\s*\n'''([^']+)'''/) || [])[1] || null;
   return {
-    id: slug(p.titulo),
-    nomeEn: p.titulo,
+    id: slug(ESPECIE[p.titulo] || p.titulo),
+    nomeEn: ESPECIE[p.titulo] || p.titulo,
     biomas,
     comidaFavorita: favEn ? { ref: slug(favEn), nomeEn: favEn } : null,
     comidasQueGostaEn: clean(ib.likedfoods).replace(/\n/g, ' ') || null,
@@ -192,7 +207,7 @@ if (!args.has('--sem-personagens')) {
   }
 }
 
-await processarImagens();
+if (!semImagens) await processarImagens();
 await gravarJson(path.join(DATA, 'wiki/bichinhos.json'), bichinhos);
 if (personagens.length) await gravarJson(path.join(DATA, 'wiki/personagens.json'), personagens.sort((a, b) => a.nomeEn.localeCompare(b.nomeEn)));
 glossario.termos = Object.fromEntries(Object.entries(glossario.termos).sort(([a], [b]) => a.localeCompare(b)));

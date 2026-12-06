@@ -13,7 +13,7 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
   <div class="container">
     <header class="cabecalho-pagina">
       <h1>Bichinhos</h1>
-      <p>Os bichinhos selvagens de cada bioma. Dê a comida certa algumas vezes e eles viram seus companheiros. Cada cor aparece em dias e horários diferentes.</p>
+      <p>Os bichinhos selvagens de cada bioma. Dê a comida certa algumas vezes e eles viram seus companheiros. Cada cor aparece em dias e horários diferentes. As cores marcadas como <span class="selo selo--ouro selo--mini">Rara</span> são as mais difíceis: aparecem em um só dia da semana.</p>
     </header>
     <div class="aviso aviso--info" style="margin-bottom:22px"><Icone nome="relogio" />
       <span>Os horários seguem o relógio do jogo, que acompanha a hora real do seu aparelho (PC, Mac, Xbox, PlayStation ou Switch).</span>
@@ -54,9 +54,9 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
                 <thead><tr><th><span class="sr-only">Já domei</span></th><th>Cor</th>{!b.comidaFavorita && <th>Comida favorita</th>}{DIAS.map(([, d]) => <th>{d}</th>)}</tr></thead>
                 <tbody>
                   {b.variantes.map((v) => (
-                    <tr>
+                    <tr class:list={{ rara: v.raro }}>
                       <td><button type="button" class="botao-icone botao-pessoal check-bichinho" data-pessoal="feito" data-chave={`bichinho:${v.id}`} aria-pressed="false" title="Já domei esta cor (fica salvo neste aparelho)" aria-label={`Já domei: ${v.nome.pt}`}><Icone nome="check" /></button></td>
-                      <td><span class="celula-item">{v.imagem && <img src={urlImagem(v.imagem)} alt="" width="36" height="36" loading="lazy" />}{v.nome.pt}{v.nota && <span class="marca-divergencia" title={v.nota}> *</span>}</span></td>
+                      <td><span class="celula-item">{v.imagem && <img src={urlImagem(v.imagem)} alt="" width="36" height="36" loading="lazy" />}{v.nome.pt}{v.raro && <span class="selo selo--ouro selo--mini">Rara</span>}{v.nota && <span class="marca-divergencia" title={v.nota}> *</span>}</span></td>
                       {!b.comidaFavorita && <td>{v.comidaFavorita?.pt || '—'}</td>}
                       {DIAS.map(([k]) => <td class:list={{ off: !v.agenda[k] }}>{v.agenda[k] || '—'}</td>)}
                     </tr>
@@ -67,7 +67,7 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
           )}
           {b.variantes.some((v) => v.nota) && (
             <ul class="divergencias">
-              {b.variantes.filter((v) => v.nota).map((v) => <li><strong>{v.nome.pt}:</strong> as fontes divergem. A tabela segue o DDV Tracker; {v.nota.replace(/^Outra fonte indica/, 'o Dreamlight Valley Tracker (GitHub) indica')}. Se você confirmar no jogo, use “Reportar erro”.</li>)}
+              {b.variantes.filter((v) => v.nota).map((v) => <li><strong>* {v.nome.pt}:</strong> as fontes divergem. A tabela segue a Dreamlight Valley Wiki; {v.nota.replace(/^O DDV Tracker indica/, 'o DDV Tracker indica')}. Se você confirmar no jogo, use “Reportar erro”.</li>)}
             </ul>
           )}
           <div style="display:flex;justify-content:space-between;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center">
@@ -89,6 +89,8 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
   .favorita small { display: block; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); }
   .agenda td { font-size: .82rem; white-space: nowrap; }
   .agenda td.off { color: var(--ink-3); }
+  .agenda tr.rara td { background: color-mix(in srgb, var(--gold-soft) 55%, transparent); }
+  .agenda .selo--mini { margin-left: 6px; }
   .check-bichinho { width: 32px; height: 32px; }
   .check-bichinho svg { width: 16px; height: 16px; }
   .marca-divergencia { color: var(--warn); font-weight: 800; cursor: help; }

@@ -40,6 +40,11 @@ export function ligarBotoes(raiz: ParentNode = document) {
     for (const b of raiz.querySelectorAll<HTMLElement>('[data-pessoal][data-chave]')) {
       b.setAttribute('aria-pressed', String(!!e[b.dataset.pessoal as Lista]?.[b.dataset.chave!]));
     }
+    // Contadores "X de Y feitas": [data-contagem="chave1 chave2 ..."]
+    for (const c of raiz.querySelectorAll<HTMLElement>('[data-contagem]')) {
+      const chaves = c.dataset.contagem!.split(' ').filter(Boolean);
+      c.textContent = String(chaves.filter((k) => e.feito[k]).length);
+    }
   };
   raiz.addEventListener('click', (ev) => {
     const b = (ev.target as HTMLElement).closest<HTMLElement>('[data-pessoal][data-chave]');

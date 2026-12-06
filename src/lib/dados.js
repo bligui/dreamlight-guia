@@ -128,12 +128,37 @@ export const itensDoGenerico = (gid) => itens.filter((i) => i.categoria === gid)
 /** Bichinhos e personagens (arquivos opcionais até a coleta rodar). */
 const notasBichinhos = deDvt('bichinhos-notas', {});
 const opcional = import.meta.glob('../../data/wiki/{bichinhos,personagens}.json', { eager: true, import: 'default' });
-export const bichinhos = juntar(deDdvt('bichinhos'), opcional['../../data/wiki/bichinhos.json'] || [])
+// Junta DDV Tracker e wiki por espécie e por cor: a wiki vence em horários, cor rara e alimentações;
+// a comida favorita de cada cor (beija-flor) vem do DDV Tracker. Horário diferente entre as fontes vira nota.
+const DIAS_PT = { dom: 'dom', seg: 'seg', ter: 'ter', qua: 'qua', qui: 'qui', sex: 'sex', sab: 'sáb' };
+const bichinhosWiki = Object.fromEntries((opcional['../../data/wiki/bichinhos.json'] || []).map((b) => [b.id, b]));
+function juntarBichinho(d) {
+  const w = bichinhosWiki[d.id];
+  if (!w) return { ...d, variantes: d.variantes.map((v) => ({ ...v, nota: notasBichinhos[v.id] || null })) };
+  const ids = [...new Set([...d.variantes, ...w.variantes].map((v) => v.id))];
+  return {
+    ...d, ...w,
+    comidaFavorita: w.comidaFavorita || d.comidaFavorita,
+    imagem: d.imagem || w.imagem,
+    variantes: ids.map((id) => {
+      const dv = d.variantes.find((v) => v.id === id) || {};
+      const wv = w.variantes.find((v) => v.id === id) || {};
+      const difs = dv.agenda && wv.agenda ? Object.keys(DIAS_PT).filter((k) => (dv.agenda[k] || null) !== (wv.agenda[k] || null)) : [];
+      return {
+        ...dv, ...wv,
+        imagem: wv.imagem || dv.imagem || null,
+        comidaFavoritaEn: dv.comidaFavoritaEn || null,
+        nota: difs.length ? 'O DDV Tracker indica: ' + difs.map((k) => `${DIAS_PT[k]} ${dv.agenda[k] || 'não aparece'}`).join(', ') : null,
+      };
+    }),
+  };
+}
+export const bichinhos = deDdvt('bichinhos').map(juntarBichinho)
   .map((b) => ({
     ...b,
     nome: nome(b.nomeEn),
     comidaFavorita: b.comidaFavorita ? { ...b.comidaFavorita, nome: nome(b.comidaFavorita.nomeEn) } : null,
-    variantes: b.variantes.map((v) => ({ ...v, nome: nome(v.nomeEn), comidaFavorita: v.comidaFavoritaEn ? nome(v.comidaFavoritaEn) : null, nota: notasBichinhos[v.id] || null })),
+    variantes: b.variantes.map((v) => ({ ...v, nome: nome(v.nomeEn), comidaFavorita: v.comidaFavoritaEn ? nome(v.comidaFavoritaEn) : null })),
   }))
   .sort((a, b) => (biomaPorId[a.biomas[0]]?.ordem ?? 99) - (biomaPorId[b.biomas[0]]?.ordem ?? 99));
 export const personagens = juntar(deDvt('personagens'), opcional['../../data/wiki/personagens.json'] || [])

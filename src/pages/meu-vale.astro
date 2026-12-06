@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Icone from '../components/Icone.astro';
 import { url, urlImagem } from '../lib/config.js';
 import { itens, receitas, bichinhos, rotaItem, rotaReceita } from '../lib/dados.js';
-import { personagens, rotaPersonagem } from '../lib/missoes.js';
+import { personagens, rotaPersonagem, todasMissoes } from '../lib/missoes.js';
 
 // Tudo que pode ser favoritado ou marcado, com nome, link e imagem.
 const catalogo = {};
@@ -13,6 +13,7 @@ for (const b of bichinhos) {
   catalogo[`bichinho:${b.id}`] = { n: b.nome.pt, u: url(`bichinhos/#${b.id}`), img: b.imagem && urlImagem(b.imagem), g: 'bichinho' };
   for (const v of b.variantes) catalogo[`bichinho:${v.id}`] = { n: v.nome.pt, u: url(`bichinhos/#${b.id}`), img: v.imagem && urlImagem(v.imagem), g: 'cor' };
 }
+for (const m of todasMissoes) catalogo[m.chave] = { n: m.titulo, u: url(m.link), img: null, g: m.grupo };
 for (const p of personagens) catalogo[`personagem:${p.id}`] = { n: p.nome.pt, u: url(rotaPersonagem(p.id)), img: null, g: 'personagem' };
 
 const totais = {
@@ -21,6 +22,12 @@ const totais = {
   personagem: personagens.length,
   item: itens.length,
 };
+const contar = (g) => todasMissoes.filter((m) => m.grupo === g).length;
+const barrasMissoes = [
+  { g: 'historia', rot: 'História principal', icone: 'livro', link: url('missoes/#historia'), total: contar('historia') },
+  { g: 'reino', rot: 'Missões dos reinos', icone: 'brilho', link: url('missoes/'), total: contar('reino') },
+  { g: 'amizade', rot: 'Missões de amizade', icone: 'coracao', link: url('personagens/'), total: contar('amizade') },
+];
 const barras = [
   { g: 'receita', rot: 'Receitas cozinhadas', icone: 'panela', link: url('receitas/') },
   { g: 'cor', rot: 'Cores de bichinhos domadas', icone: 'pata', link: url('bichinhos/') },
@@ -32,10 +39,27 @@ const barras = [
   <div class="container">
     <header class="cabecalho-pagina">
       <h1>Meu Vale</h1>
-      <p>Seus favoritos e o seu progresso. Marque com <Icone nome="coracao" class="inline" /> e <Icone nome="check" class="inline" /> nas páginas de receitas, itens, bichinhos e personagens. Tudo fica salvo só neste aparelho.</p>
+      <p>Seus favoritos e o seu progresso. Marque com <Icone nome="coracao" class="inline" /> e <Icone nome="check" class="inline" /> nas páginas de receitas, itens, bichinhos, personagens e missões. Tudo fica salvo só neste aparelho.</p>
     </header>
 
-    <section class="bloco" aria-labelledby="t-prog">
+    <section class="bloco" aria-labelledby="t-missoes">
+      <h2 id="t-missoes"><Icone nome="livro" /> Missões</h2>
+      <div class="geral" data-geral={['historia', 'reino', 'amizade'].join(' ')} data-total={todasMissoes.length}>
+        <strong class="geral__pct"><span data-pct>0</span>%</strong>
+        <span>das missões do jogo feitas, contando história, reinos e amizade (<span data-n>0</span> de {todasMissoes.length}).</span>
+      </div>
+      <div class="barras">
+        {barrasMissoes.map((b) => (
+          <a class="barra" href={b.link} data-barra={b.g} data-total={b.total}>
+            <span class="barra__topo"><span><Icone nome={b.icone} /> {b.rot}</span><strong><span data-n>0</span> de {b.total}</strong></span>
+            <span class="barra__trilho"><span class="barra__cheio" data-cheio style="width:0%"></span></span>
+          </a>
+        ))}
+      </div>
+      <p class="vazio" style="margin:12px 0 0;font-size:.9rem">Marque o círculo ✓ de cada missão na página <a href={url('missoes/')}>Missões</a> e nos perfis dos personagens.</p>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-prog" style="margin-top:20px">
       <h2 id="t-prog"><Icone nome="brilho" /> Progresso</h2>
       <div class="barras">
         {barras.map((b) => (
@@ -83,6 +107,15 @@ const barras = [
       el.querySelector('[data-n]')!.textContent = String(n);
       (el.querySelector('[data-cheio]') as HTMLElement).style.width = `${Math.round((n / total) * 100)}%`;
     }
+    const geral = document.querySelector<HTMLElement>('[data-geral]');
+    if (geral) {
+      const grupos = geral.dataset.geral!.split(' ');
+      const n = Object.keys(e.feito).filter((k) => grupos.includes(catalogo[k]?.g)).length;
+      const total = Number(geral.dataset.total) || 1;
+      geral.querySelector('[data-n]')!.textContent = String(n);
+      const pct = (n / total) * 100;
+      geral.querySelector('[data-pct]')!.textContent = n === total ? '100' : pct < 10 ? (Math.floor(pct * 10) / 10).toLocaleString('pt-BR') : String(Math.floor(pct));
+    }
     const favs = Object.keys(e.fav).filter((k) => catalogo[k]);
     document.getElementById('sem-fav')!.hidden = favs.length > 0;
     const lista = document.getElementById('lista-fav')!;
@@ -113,6 +146,8 @@ const barras = [
 
 <style>
   .inline { width: 1em; height: 1em; vertical-align: -0.12em; }
+  .geral { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; color: var(--ink-2); }
+  .geral__pct { font-family: var(--font-display); font-size: 3rem; line-height: 1; color: var(--ink); flex-shrink: 0; }
   .barras { display: grid; gap: 14px; }
   .barra { display: grid; gap: 6px; text-decoration: none; color: var(--ink); }
   .barra__topo { display: flex; justify-content: space-between; gap: 10px; font-weight: 700; font-size: .95rem; }

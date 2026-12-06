@@ -9,7 +9,7 @@ import { historia, reinos } from '../lib/missoes.js';
   <div class="container">
     <header class="cabecalho-pagina">
       <h1>Missões</h1>
-      <p>A história principal de Dreamlight Valley, na ordem em que acontece, e as missões de cada reino do Castelo dos Sonhos. Toque numa missão para ver o passo a passo e, quando houver, as dicas para quando travar. As missões de amizade ficam no perfil de cada <a href={url('personagens/')}>personagem</a>.</p>
+      <p>A história principal de Dreamlight Valley, na ordem em que acontece, e as missões de cada reino do Castelo dos Sonhos. Marque o círculo <strong>✓</strong> das que você já fez para acompanhar o progresso no <a href={url('meu-vale/')}>Meu Vale</a>. Toque numa missão para ver o passo a passo e, quando houver, as dicas para quando travar. As missões de amizade ficam no perfil de cada <a href={url('personagens/')}>personagem</a>.</p>
     </header>
     <div class="aviso aviso--info" style="margin-bottom:22px"><Icone nome="info" />
       <span>Só o jogo base e as atualizações gratuitas. Os títulos das missões foram traduzidos por este site e podem ser um pouco diferentes no jogo; o nome em inglês aparece em cada uma.</span>
@@ -21,7 +21,7 @@ import { historia, reinos } from '../lib/missoes.js';
     </nav>
 
     <section id="historia" class="grupo">
-      <h2><Icone nome="livro" /> História principal <small>{historia.length} missões</small></h2>
+      <h2><Icone nome="livro" /> História principal <small><span data-contagem={historia.map((m) => m.chave).join(' ')}>0</span> de {historia.length} feitas</small></h2>
       {historia.map((m, k) => <Missao m={m} numero={k + 1} mostrarPersonagem />)}
     </section>
 
@@ -30,7 +30,7 @@ import { historia, reinos } from '../lib/missoes.js';
       <p class="nota">Cada reino abre com Dreamlight, numa porta do Castelo dos Sonhos. As missões estão na ordem em que aparecem.</p>
       {reinos.map((r) => (
         <div id={`reino-${r.id}`} class="reino">
-          <h3>{r.nome} <small>{r.missoes.length} {r.missoes.length === 1 ? 'missão' : 'missões'}</small></h3>
+          <h3>{r.nome} <small><span data-contagem={r.missoes.map((m) => m.chave).join(' ')}>0</span> de {r.missoes.length} feitas</small></h3>
           {r.missoes.map((m, k) => <Missao m={m} numero={k + 1} mostrarPersonagem />)}
         </div>
       ))}

@@ -18,6 +18,7 @@ const { m, nivel = null, numero = null, mostrarPersonagem = false } = Astro.prop
         {m.dicas.length > 0 && <> · <span class="missao__tem-dica">tem dica</span></>}
       </small>
     </span>
+    <button type="button" class="missao__feito" data-pessoal="feito" data-chave={m.chave} aria-pressed="false" aria-label={`Já fiz: ${m.titulo}`} title="Marcar como feita (fica salvo neste aparelho)"><Icone nome="check" /></button>
     <Icone nome="seta" class="missao__seta" />
   </summary>
   <div class="missao__corpo">
@@ -52,6 +53,11 @@ const { m, nivel = null, numero = null, mostrarPersonagem = false } = Astro.prop
   .missao__titulo { flex: 1; display: flex; flex-direction: column; line-height: 1.3; }
   .missao__titulo small { color: var(--ink-3); font-size: .85rem; }
   .missao__tem-dica { color: var(--accent); font-weight: 700; }
+  .missao__feito { width: 34px; height: 34px; flex-shrink: 0; display: grid; place-items: center; border-radius: 50%; border: 2px solid var(--line); background: var(--surface); color: transparent; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
+  .missao__feito svg { width: 18px; height: 18px; }
+  .missao__feito:hover { border-color: var(--mint); color: var(--mint); }
+  .missao__feito[aria-pressed='true'] { background: var(--mint); border-color: var(--mint); color: #fff; }
+  .missao:has(.missao__feito[aria-pressed='true']) .missao__titulo strong { text-decoration: line-through; text-decoration-color: var(--mint); opacity: .7; }
   .missao__seta { width: 18px; height: 18px; color: var(--ink-3); transition: transform .2s; flex-shrink: 0; }
   .missao[open] .missao__seta { transform: rotate(90deg); }
   .missao:target { outline: 3px solid var(--accent-soft); }
