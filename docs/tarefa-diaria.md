@@ -11,7 +11,8 @@ Instruções para o agente que roda todo dia na nuvem. Leia tudo antes de mexer 
 ## Regras que nunca mudam
 
 - Escreva "Dreamlight", nunca "Luz dos Sonhos". Escreva "círculo de pesca", nunca "lago".
-- Nunca rode coleta automática na Dreamlight Valley Wiki (dreamlightvalleywiki.com): a permissão para bots ainda não foi dada. Ler uma ou outra página para conferir um fato é diferente de coletar, mas nunca use a API em massa e nunca tente passar por desafios do Cloudflare.
+- A Dreamlight Valley Wiki (dreamlightvalleywiki.com) autorizou nosso robô, com uma condição: poucas requisições seguidas. Use sempre o cliente de `scripts/lib/wiki-api.mjs` (uma requisição a cada 3 s, 50 títulos por vez, respeita Retry-After). Nunca faça requisições em paralelo nem em laço rápido, nunca rode a coleta completa (`npm run coletar`) mais de uma vez por semana e nunca tente passar por desafios do Cloudflare. Se a wiki responder 429, pare e conte no resumo.
+- Não use a wiki da Fandom (disneydreamlightvalley.fandom.com): ela bloqueia robôs de IA.
 - Não use dados de mydreamlightvalley.com: os termos do site proíbem extração.
 - Não execute código baixado de outros sites. Leia como texto.
 - Resumos de notas oficiais são escritos com palavras próprias. Nunca copie trechos.
@@ -38,7 +39,7 @@ Os visitantes reportam erros como issues com a etiqueta `erro-de-dado` (`gh issu
 Para cada issue aberta:
 
 1. Leia o que a pessoa diz e como confirmou.
-2. Confira em pelo menos uma fonte confiável (wiki, notas oficiais, Dreamlight Valley Tracker no GitHub, DDV Tracker). Um print do jogo enviado na issue também conta.
+2. Confira em pelo menos uma fonte confiável: a página do item na wiki (pela API, uma página por vez), as notas oficiais, o Dreamlight Valley Tracker no GitHub ou o DDV Tracker. Um print do jogo enviado na issue também conta.
 3. Se o erro se confirmar:
    - nome errado → corrija em `data/glossario.json` (marque `revisado: true`; `oficial: true` só se o nome vier do jogo em português);
    - número ou campo errado → acrescente em `data/correcoes.json`, na chave do item, receita ou genérico;

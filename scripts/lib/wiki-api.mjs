@@ -6,12 +6,28 @@ import crypto from 'node:crypto';
 
 export const WIKI = 'https://dreamlightvalleywiki.com';
 const API = WIKI + '/api.php';
-const UA = 'dreamlight-guia-fansite/0.1 (site de fã sem fins lucrativos; github.com/bligui/dreamlight-guia)';
+const UA = 'DreamlightGuiaBR/1.0 (site de fã sem fins lucrativos; https://github.com/bligui/dreamlight-guia)';
+// Chave de acesso dada pela wiki: vem do segredo WIKI_ACCESS_KEY (GitHub Actions/nuvem)
+// ou do arquivo .env local (que não vai para o Git). Nunca escreva a chave no código.
+try { process.loadEnvFile('.env'); } catch {}
+const CHAVE = process.env.WIKI_ACCESS_KEY || '';
+export const temChave = !!CHAVE;
+const CABECALHOS = { 'User-Agent': UA, ...(CHAVE ? { 'X-Wiki-Access-Key': CHAVE } : {}) };
 const CACHE = path.resolve('.cache/wiki');
-const PAUSA_MS = 1500;
+// A wiki autorizou o robô pedindo poucas requisições seguidas. Por isso:
+//  * uma requisição a cada 6 s;
+//  * no máximo LIMITE requisições por execução (padrão 45; mude com WIKI_LIMITE);
+//  * qualquer 429 ("vá mais devagar") encerra a execução na hora, sem tentar de novo.
+const PAUSA_MS = 6000;
+const LIMITE = Number(process.env.WIKI_LIMITE) || 45;
+let feitas = 0;
+export const requisicoesFeitas = () => feitas;
+export class LimiteWiki extends Error {}
 let ultima = 0;
 
 async function esperar() {
+  if (feitas >= LIMITE) throw new LimiteWiki(`Limite de ${LIMITE} requisições desta execução atingido. Rode de novo outro dia para continuar.`);
+  feitas++;
   const falta = ultima + PAUSA_MS - Date.now();
   if (falta > 0) await new Promise((r) => setTimeout(r, falta));
   ultima = Date.now();
@@ -25,20 +41,12 @@ async function getJson(params, { usarCache = true } = {}) {
   if (usarCache) {
     try { return JSON.parse(await fs.readFile(file, 'utf8')); } catch {}
   }
-  let res, txt;
-  for (let tentativa = 1; ; tentativa++) {
-    await esperar();
-    res = await fetch(url, { headers: { 'User-Agent': UA } });
-    txt = await res.text();
-    // 429 = "vá mais devagar": respeitamos o tempo pedido pela wiki e tentamos de novo (até 5 vezes).
-    if (res.status === 429 && tentativa < 5) {
-      const seg = Number(res.headers.get('retry-after')) || 30 * tentativa;
-      if (seg > 180) throw new Error(`A wiki pediu uma pausa de ${Math.round(seg / 60)} min (limite de pedidos). Nada foi gravado; rode de novo depois desse prazo.`);
-      console.warn(`  (a wiki pediu uma pausa; aguardando ${seg}s)`);
-      await new Promise((r) => setTimeout(r, seg * 1000));
-      continue;
-    }
-    break;
+  await esperar();
+  const res = await fetch(url, { headers: CABECALHOS });
+  const txt = await res.text();
+  if (res.status === 429) {
+    const seg = Number(res.headers.get('retry-after')) || 3600;
+    throw new LimiteWiki(`A wiki pediu uma pausa de ${Math.max(1, Math.round(seg / 60))} min. Parei na hora; não tente de novo antes disso.`);
   }
   if (!res.ok || txt.startsWith('<')) {
     throw new Error(`A wiki recusou a requisição (${res.status}) para ${params.page || params.titles || ''}. ` +
@@ -117,7 +125,7 @@ export async function urlsDeArquivos(nomes, opts) {
 
 export async function baixar(url) {
   await esperar();
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
+  const res = await fetch(url, { headers: CABECALHOS });
   if (!res.ok) throw new Error(`Falha ao baixar ${url}: ${res.status}`);
   const tipo = res.headers.get('content-type') || '';
   if (!tipo.startsWith('image/')) throw new Error(`Resposta não é imagem (${tipo}) para ${url}`);

@@ -3,6 +3,8 @@
 //   node scripts/coletar-wiki.mjs --amostra     -> coleta só a amostra definida abaixo
 //   node scripts/coletar-wiki.mjs               -> coleta tudo (etapa 2)
 //   opções: --sem-cache  (ignora o cache local e busca de novo)
+//           --imagens N  (baixa no máximo N ícones que faltam; sem isso, não baixa imagens)
+//   A wiki autorizou o robô pedindo poucas requisições seguidas: ver scripts/lib/wiki-api.mjs.
 //
 // Regras de segurança dos dados:
 //  * Escreve SOMENTE em data/wiki/*.json, public/img/** e acrescenta termos novos em data/glossario.json.
@@ -16,7 +18,9 @@ import { infobox, portugueseName, clean, cleanList, num, findTemplate, parseTemp
 import { titulosDaLista } from './lib/listas.mjs';
 import { BIOMAS_BASE, CATEGORIAS, GENERICOS, ORIGENS, LAGOS, CATEGORIAS_RECEITA } from './lib/mapas.mjs';
 
-const args = new Set(process.argv.slice(2));
+const argv = process.argv.slice(2);
+const args = new Set(argv);
+const MAX_IMAGENS = args.has('--imagens') ? Number(argv[argv.indexOf('--imagens') + 1]) || 20 : 0;
 const usarCache = !args.has('--sem-cache');
 const HOJE = new Date().toISOString().slice(0, 10);
 const DATA = path.resolve('data');
@@ -75,6 +79,14 @@ function imagemDe(tipo, id, arquivoWiki) {
   return rel;
 }
 async function processarImagens(anteriores) {
+  // Só pergunta pela imagem quando o arquivo ainda não existe no site (nunca rebaixa ícone que já temos).
+  const existe = async (rel) => fs.access(path.join(IMG, rel)).then(() => true, () => false);
+  const faltando = [];
+  for (const p of pendentesImg) if (!(await existe(p.rel))) faltando.push(p);
+  const fila = faltando.slice(0, MAX_IMAGENS);
+  console.log(`Ícones que faltam: ${faltando.length}; nesta execução: ${fila.length}`);
+  if (!fila.length) return {};
+  pendentesImg.length = 0; pendentesImg.push(...fila);
   const nomes = [...new Set(pendentesImg.map((p) => p.arquivoWiki))];
   const urls = await urlsDeArquivos(nomes, { usarCache });
   const shas = {};
@@ -146,7 +158,7 @@ function ingredientesDe(valor) {
 
 // ---------- coleta ----------
 async function coletarItem(titulo) {
-  const p = await pagina(titulo, { usarCache });
+  const p = await pagina(titulo); // já veio no lote do prefetch
   if (!p) { console.warn(`  ! página não existe: ${titulo}`); return null; }
   const ib = infobox(p.wikitext);
   if (!ib) { console.warn(`  ! sem infobox: ${titulo}`); return null; }
@@ -194,7 +206,7 @@ async function coletarItem(titulo) {
 }
 
 async function coletarReceita(titulo) {
-  const p = await pagina(titulo, { usarCache });
+  const p = await pagina(titulo); // já veio no lote do prefetch
   if (!p) { console.warn(`  ! página não existe: ${titulo}`); return null; }
   const ib = infobox(p.wikitext);
   if (!ib || !/meal/i.test(ib.type || '')) { console.warn(`  ! não parece receita: ${titulo}`); return null; }
@@ -331,6 +343,9 @@ const mItens = mesclar(antItens, itens, new Set(itens.map((i) => i.id)));
 const mRec = mesclar(antRec, receitas, new Set(receitas.map((i) => i.id)));
 
 const shas = await processarImagens(shasAnteriores);
+// Ícone que ainda não foi baixado fica nulo (o site mostra a inicial, ou a foto posta à mão).
+const temImg = async (rel) => fs.access(path.join(IMG, rel)).then(() => true, () => false);
+for (const x of [...mItens.lista, ...mRec.lista, ...genericos]) if (x.imagem && !(await temImg(x.imagem))) x.imagem = null;
 
 await gravarJson(path.join(DATA, 'wiki/itens.json'), mItens.lista);
 await gravarJson(path.join(DATA, 'wiki/receitas.json'), mRec.lista);
