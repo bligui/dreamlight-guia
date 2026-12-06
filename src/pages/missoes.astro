@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import Missao from '../components/Missao.astro';
+import { url } from '../lib/config.js';
+import { historia, reinos } from '../lib/missoes.js';
+---
+<Base titulo="Missões" descricao="Missões da história principal e dos reinos de Disney Dreamlight Valley, em ordem e com passo a passo em português.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Missões</h1>
+      <p>A história principal de Dreamlight Valley, na ordem em que acontece, e as missões de cada reino do Castelo dos Sonhos. Toque numa missão para ver o passo a passo e, quando houver, as dicas para quando travar. As missões de amizade ficam no perfil de cada <a href={url('personagens/')}>personagem</a>.</p>
+    </header>
+    <div class="aviso aviso--info" style="margin-bottom:22px"><Icone nome="info" />
+      <span>Só o jogo base e as atualizações gratuitas. Os títulos das missões foram traduzidos por este site e podem ser um pouco diferentes no jogo; o nome em inglês aparece em cada uma.</span>
+    </div>
+
+    <nav class="chips" aria-label="Ir para">
+      <a class="chip" href="#historia">História principal</a>
+      {reinos.map((r) => <a class="chip" href={`#reino-${r.id}`}>{r.nome}</a>)}
+    </nav>
+
+    <section id="historia" class="grupo">
+      <h2><Icone nome="livro" /> História principal <small>{historia.length} missões</small></h2>
+      {historia.map((m, k) => <Missao m={m} numero={k + 1} mostrarPersonagem />)}
+    </section>
+
+    <section class="grupo">
+      <h2><Icone nome="brilho" /> Reinos do Castelo dos Sonhos</h2>
+      <p class="nota">Cada reino abre com Dreamlight, numa porta do Castelo dos Sonhos. As missões estão na ordem em que aparecem.</p>
+      {reinos.map((r) => (
+        <div id={`reino-${r.id}`} class="reino">
+          <h3>{r.nome} <small>{r.missoes.length} {r.missoes.length === 1 ? 'missão' : 'missões'}</small></h3>
+          {r.missoes.map((m, k) => <Missao m={m} numero={k + 1} mostrarPersonagem />)}
+        </div>
+      ))}
+    </section>
+  </div>
+</Base>
+
+<script>
+  const abrir = () => { const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el instanceof HTMLDetailsElement) el.open = true; };
+  abrir();
+  addEventListener('hashchange', abrir);
+</script>
+
+<style>
+  .grupo { margin-top: 26px; scroll-margin-top: 90px; }
+  .grupo h2 { display: flex; align-items: center; gap: 10px; }
+  .grupo h2 svg { width: 22px; height: 22px; color: var(--accent); }
+  .grupo h2 small, .reino h3 small { font-size: .85rem; color: var(--ink-3); font-weight: 600; }
+  .reino { scroll-margin-top: 90px; margin-top: 22px; }
+  .reino h3 { font-size: 1.15rem; margin-bottom: 10px; }
+  .nota { color: var(--ink-2); }
+  .chips a { text-decoration: none; }
+</style>

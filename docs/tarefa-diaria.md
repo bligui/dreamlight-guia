@@ -27,7 +27,7 @@ Instruções para o agente que roda todo dia na nuvem. Leia tudo antes de mexer 
 | Correções manuais de números e campos (sobrepõem tudo) | `data/correcoes.json` |
 | Atualizações oficiais do jogo | `data/atualizacoes.json` |
 | Problemas conhecidos do jogo | `data/problemas.json` |
-| Novidades do site (changelog) | `data/novidades.json` |
+| Histórico interno de mudanças (não aparece no site) | `data/novidades.json` |
 | Dados importados (não edite à mão) | `data/ddvt/`, `data/dvt/`, `data/wiki/` |
 
 O formato de cada arquivo está em `scripts/esquemas.mjs`. `npm run validar` confere tudo.
@@ -60,7 +60,7 @@ Comentários nas issues: curtos, em português, educados, dizendo o que foi feit
 ## Antes de publicar
 
 1. `npm ci` (só na primeira vez) e `npm run build`. Precisa terminar com "Validação: 0 erro(s)" e "Complete!".
-2. Se mudou algo que o visitante vê, acrescente uma entrada no topo de `data/novidades.json` (`tipo`: "dados", "jogo" ou "site"; `fonte` pode ser `null`).
+2. Se mudou algo que o visitante vê, acrescente uma entrada no topo de `data/novidades.json` (histórico interno; o site não tem mais página de novidades) (`tipo`: "dados", "jogo" ou "site"; `fonte` pode ser `null`).
 3. Commit em português, explicando o que mudou e citando as issues (`Corrige #12`).
 4. Se não houver nada novo, não faça commit. Só termine dizendo que estava tudo em dia.
 

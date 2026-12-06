@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import Icone from '../components/Icone.astro';
 import { url, urlImagem } from '../lib/config.js';
-import { itens, receitas, bichinhos, personagens, rotaItem, rotaReceita } from '../lib/dados.js';
+import { itens, receitas, bichinhos, rotaItem, rotaReceita } from '../lib/dados.js';
+import { personagens, rotaPersonagem } from '../lib/missoes.js';
 
 // Tudo que pode ser favoritado ou marcado, com nome, link e imagem.
 const catalogo = {};
@@ -12,7 +13,7 @@ for (const b of bichinhos) {
   catalogo[`bichinho:${b.id}`] = { n: b.nome.pt, u: url(`bichinhos/#${b.id}`), img: b.imagem && urlImagem(b.imagem), g: 'bichinho' };
   for (const v of b.variantes) catalogo[`bichinho:${v.id}`] = { n: v.nome.pt, u: url(`bichinhos/#${b.id}`), img: v.imagem && urlImagem(v.imagem), g: 'cor' };
 }
-for (const p of personagens) catalogo[`personagem:${p.id}`] = { n: p.nome.pt, u: url(`personagens/#${p.id}`), img: null, g: 'personagem' };
+for (const p of personagens) catalogo[`personagem:${p.id}`] = { n: p.nome.pt, u: url(rotaPersonagem(p.id)), img: null, g: 'personagem' };
 
 const totais = {
   receita: receitas.length,

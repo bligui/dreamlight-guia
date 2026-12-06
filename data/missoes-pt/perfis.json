@@ -1,0 +1,389 @@
+{
+  "_rotina": {
+    "Wandering the Valley or visiting his home.": "Passeando pelo Vale ou em casa.",
+    "Wandering the Valley or visiting her home.": "Passeando pelo Vale ou em casa.",
+    "Wandering the Valley or visiting their home.": "Passeando pelo Vale ou em casa.",
+    "Scrooge's Store browsing clothing and furniture items for sale.": "Na loja do Tio Patinhas, olhando roupas e móveis.",
+    "|Scrooge's Store browsing clothing and furniture items for sale.": "Na loja do Tio Patinhas, olhando roupas e móveis.",
+    "Chez Remy or Tiana's Palace eating inside the Restaurant.": "Comendo no Chez Remy ou no Palácio da Tiana.",
+    "Inside his home.": "Em casa.",
+    "Inside her home.": "Em casa.",
+    "Unavailable. Inside her home.": "Indisponível: fica em casa.",
+    "Chez Remy eating inside the Restaurant.": "Comendo no Chez Remy.",
+    "Chez Remy eating inside the Restaurant.-->": "Comendo no Chez Remy.",
+    "The Grand Exhibition looking at the exhibits.": "Na Grande Exposição, olhando as peças.",
+    "Chez Remy working inside the Restaurant": "Trabalhando no Chez Remy.",
+    "Tiana's Palace working inside the Restaurant.": "Trabalhando no Palácio da Tiana."
+  },
+  "_desbloqueio": {
+    "aladdin": [
+      "Abra a porta do reino de Aladdin no Castelo dos Sonhos usando Dreamlight. A missão [[The Ancient Revealed]] começa sozinha.",
+      "Conclua as missões do reino nesta ordem: [[The Ancient Revealed]], [[Brave the Storm]], [[Monkey Business]], [[Breaking Through]] e [[Wish Magic]].",
+      "Comece [[Carpet Diem]]. Nela, coloque a casa do Aladdin e da Jasmine e pague as moedas estelares da construção.",
+      "O Aladdin e a Jasmine se mudam para o Vale quando a obra termina."
+    ],
+    "alice": [
+      "Abra a porta do reino de Alice no País das Maravilhas no Castelo dos Sonhos usando Dreamlight. A missão [[Wonders of Wonderland]] começa sozinha.",
+      "Conclua as missões do reino nesta ordem: [[Wonders of Wonderland]], [[The Queen's Maze]] e [[Teeny, Tiny Problems]].",
+      "Comece [[Leaving Wonderland]]. Nela, coloque a casa da Alice e pague as moedas estelares da construção.",
+      "A Alice se muda para o Vale quando a obra termina."
+    ],
+    "anna": [
+      "Abra a porta do reino de Frozen no Castelo dos Sonhos usando Dreamlight. A missão [[The Spirits of Nature]] começa sozinha.",
+      "Conclua [[The Spirits of Nature]] e depois a missão de reino da Elsa, [[Chasing The Wind]].",
+      "A missão [[Welcoming Anna]] começa sozinha. Ao concluí-la, a Anna se muda para o Vale."
+    ],
+    "ariel": [
+      "Libere a Praia Deslumbrante e pegue o remo misterioso perto da Pedra da Caveira. A missão [[The Mysterious Wreck]] começa sozinha.",
+      "Leve o remo ao Pateta. Ele pede 30 madeiras-de-lei, 7 cordas, 25 argilas e 10 barras de ferro para consertar a jangada naufragada da praia.",
+      "Entregue os materiais ao Pateta e volte à Praia Deslumbrante: a jangada estará consertada.",
+      "Interaja com a jangada para começar [[The Lonely Island]].",
+      "Durante a missão, construa o castelo marinho da Ariel (precisa ficar na água) e ela se muda para o Vale."
+    ],
+    "belle": [
+      "Abra a porta do reino de A Bela e a Fera no Castelo dos Sonhos usando Dreamlight. A missão [[Into the West Wing!]] começa sozinha.",
+      "Conclua [[Into the West Wing!]].",
+      "Comece a missão da Fera [[A Prince in Disguise]]. Nela, coloque o castelo da Fera e pague as moedas estelares da construção.",
+      "A Bela e a Fera se mudam para o Vale quando a obra termina."
+    ],
+    "buzz-lightyear": [
+      "Abra a porta do reino de Toy Story no Castelo dos Sonhos. A missão [[A Secret Mission in Uncharted Space]] começa sozinha.",
+      "Durante essa missão, coloque o trailer do Buzz e pague as moedas estelares da construção.",
+      "O Buzz Lightyear se muda para o Vale quando a obra termina."
+    ],
+    "cheshire-cat": [
+      "Abra o reino de Alice no País das Maravilhas e conclua todas as missões dele, até [[Leaving Wonderland]], para liberar a Alice.",
+      "Entre na loja do Tio Patinhas. A missão [[Mannequin Madness]] começa sozinha; conclua.",
+      "Fale com o Remy dentro do restaurante para começar [[Chaos in the Kitchen]] e conclua.",
+      "Garanta que a missão de amizade nível 2 da Moana, [[Fixing the Boat]], esteja concluída (o barco de pesca dela precisa estar consertado).",
+      "Fale com a Moana para começar [[Cat Tree Catastrophe]].",
+      "Durante a missão, a árvore do Gato de Cheshire é colocada no Vale.",
+      "O Gato de Cheshire se muda para o Vale depois que a árvore dele é colocada."
+    ],
+    "cinderella": [
+      "Conclua a missão da história [[Miracles Take Time]], que libera a Fada Madrinha. Você também precisa ter concluído [[What's Left Behind]] para entregar o sapato depois.",
+      "Leia a carta da Fada Madrinha no correio. Um sapato perdido aparece na Praça: pegue para começar [[The Pumpkin and the Princess]].",
+      "Entregue o sapato à Fada Madrinha. Ela dá uma abóbora encantada: regue e colha.",
+      "Na mesma missão, coloque a casa da Cinderela e pague as moedas estelares da construção.",
+      "A Cinderela se muda para o Vale quando a obra termina."
+    ],
+    "cogsworth": [
+      "Abra a porta do reino de A Bela e a Fera no Castelo dos Sonhos usando Dreamlight. A missão [[Into the West Wing!]] começa sozinha.",
+      "Conclua [[Into the West Wing!]] e [[A Prince in Disguise]] para liberar a Bela e a Fera.",
+      "Leia a carta da Fera no correio. A missão [[The Haunting of Beast's Castle]] começa sozinha e leva você de volta ao reino de A Bela e a Fera.",
+      "Conclua as missões do reino nesta ordem: [[The Haunting of Beast's Castle]], [[A Growing Mystery]] e [[Belle, Book, and Candle]].",
+      "Comece [[A Guide to Better Castle-Keeping]]. Durante ela, o Horloge e o Lumière se mudam para o castelo da Fera, no Vale."
+    ],
+    "daisy-duck": [
+      "Libere a Vanellope na missão [[Faith, Trust, and Pixel Dust]].",
+      "Conclua [[Valley Visits!]] colocando a Estação de Visitas ao Vale.",
+      "Fale com o Mickey para começar [[You Have Mail!]]. Ele entrega a casa da Margarida.",
+      "Coloque a casa da Margarida e pague as moedas estelares da construção.",
+      "A Margarida se muda para o Vale quando a obra termina."
+    ],
+    "donald-duck": [
+      "Conclua a missão da história do Merlin [[Friendship Is Everything]] e libere a Floresta da Bravura.",
+      "Encontre o Kristoff ao lado de um portal estranho na Floresta da Bravura e fale com ele. A missão [[Lost in the Dark Grove]] começa sozinha.",
+      "Entre no portal, pegue a pena no chão e mostre ao Kristoff.",
+      "Mostre a pena ao Merlin. Junte para ele 2 esmeraldas, 1 planta do Bosque Sombrio (dentro do portal) e 4 fragmentos de sonho, para ele encantar a pena do Donald.",
+      "Volte pelo portal com a pena encantada e siga-a pela névoa até achar o Pato Donald. Ele entrega o Orbe da Coragem.",
+      "Volte ao Vale pelo portal e coloque o orbe no Pilar da Coragem.",
+      "Depois disso, o Donald e o Kristoff se mudam para o Vale."
+    ],
+    "elsa": [
+      "Abra a porta do reino de Frozen no Castelo dos Sonhos usando Dreamlight.",
+      "Conclua as missões do reino até liberar a Anna (a última é [[Welcoming Anna]]).",
+      "Chegue à amizade nível 2 com a Anna e conclua a missão de amizade dela [[An Icy Invitation]].",
+      "A missão [[Welcoming Elsa]] começa sozinha: volte ao reino de Frozen.",
+      "Fale com a Elsa e ela se muda para o Vale."
+    ],
+    "fairy-godmother": [
+      "Restaure os seis primeiros pilares dos biomas de Dreamlight Valley, devolvendo os orbes:",
+      "Pilar da Amizade (Prado Pacífico)",
+      "Pilar do Poder (Praia Deslumbrante)",
+      "Pilar da Confiança (Clareira da Confiança)",
+      "Pilar do Cuidado (Planalto Ensolarado)",
+      "Pilar da Coragem (Floresta da Bravura)",
+      "Pilar do Amor (Picos Congelados)",
+      "Libere a Minnie e as Terras Esquecidas. A missão [[Miracles Take Time]] começa sozinha e a Fada Madrinha aparece na casa de abóbora dela.",
+      "Avance em [[Miracles Take Time]] e a Fada Madrinha se muda para o Vale. A história dela continua numa sequência curta de missões que termina em [[What's Left Behind]]."
+    ],
+    "goofy": [
+      "Comece um jogo novo. O Pateta já vem liberado e a casa dele fica no Prado Pacífico.",
+      "Para chegar até ele, pegue a picareta real na missão do Merlin [[The Royal Tools]] e quebre as pedras grandes que bloqueiam a escada da Praça."
+    ],
+    "hercules": [
+      "Abra a porta do reino de Hércules no Castelo dos Sonhos usando Dreamlight. A missão [[Moonlighting as a Hero]] começa sozinha.",
+      "Conclua as missões do reino [[Moonlighting as a Hero]], [[Speedrun Crash Course]] e [[Thunderstruck]].",
+      "Comece a missão de reino do Fil [[A Real Godly Mess]]. Nela, coloque a mansão do Hércules e pague as moedas estelares da construção.",
+      "O Hércules se muda para o Vale quando a obra termina."
+    ],
+    "jack-skellington": [
+      "Conclua a missão da história [[Miracles Take Time]], que libera a Fada Madrinha.",
+      "Uma árvore com uma abóbora entalhada aparece nas Terras Esquecidas, e 4 bonecas russas surgem em lugares aleatórios do Vale.",
+      "Pegue a primeira boneca e a missão [[Something Comes A'Knocking]] começa sozinha.",
+      "Durante a missão, coloque a casa do Jack Esqueleto e pague as moedas estelares da construção.",
+      "O Jack Esqueleto se muda para o Vale quando a obra termina."
+    ],
+    "jasmine": [
+      "Abra a porta do reino de Aladdin no Castelo dos Sonhos usando Dreamlight. A missão [[The Ancient Revealed]] começa sozinha.",
+      "Conclua as missões do reino nesta ordem: [[The Ancient Revealed]], [[Brave the Storm]], [[Monkey Business]], [[Breaking Through]] e [[Wish Magic]].",
+      "Comece [[Carpet Diem]]. Nela, coloque a casa do Aladdin e da Jasmine e pague as moedas estelares da construção.",
+      "O Aladdin e a Jasmine se mudam para o Vale quando a obra termina."
+    ],
+    "joy": [
+      "Abra a porta do reino de Divertida Mente, no 4º andar do Castelo dos Sonhos, usando Dreamlight. A missão [[Emotional Rescue]] começa sozinha.",
+      "Conclua [[Emotional Rescue]] e a missão de reino seguinte, [[Out of the Blue]].",
+      "Comece [[Dream On!]]. Nela, coloque o Quartel-General das Emoções e pague as moedas estelares da construção.",
+      "A Alegria se muda para o Vale quando a obra termina."
+    ],
+    "kristoff": [
+      "Conclua a missão da história do Merlin [[Friendship Is Everything]] e libere a Floresta da Bravura.",
+      "Encontre o Kristoff ao lado de um portal estranho na Floresta da Bravura e fale com ele. A missão [[Lost in the Dark Grove]] começa sozinha.",
+      "Entre no portal, pegue a pena no chão e mostre ao Kristoff.",
+      "Mostre a pena ao Merlin. Junte para ele 2 esmeraldas, 1 planta do Bosque Sombrio (dentro do portal) e 4 fragmentos de sonho, para ele encantar a pena do Donald.",
+      "Volte pelo portal com a pena encantada e siga-a pela névoa até achar o Pato Donald. Ele entrega o Orbe da Coragem.",
+      "Volte ao Vale pelo portal e coloque o orbe no Pilar da Coragem.",
+      "Depois disso, o Donald e o Kristoff se mudam para o Vale."
+    ],
+    "lady": [
+      "Abra o reino de A Dama e o Vagabundo, no 4º andar do Castelo dos Sonhos, usando Dreamlight. A missão [[Canine Courtship]] começa sozinha.",
+      "Conclua as missões do reino [[Canine Courtship]] e [[The Jailbreak]].",
+      "Comece a missão de reino do Vagabundo [[Meatballs]]. Nela, coloque a casa da Dama e do Vagabundo e pague as moedas estelares da construção. Quando a obra termina, o Vagabundo se muda para o Vale.",
+      "Conclua a missão de reino seguinte, [[Critters and Compassion]].",
+      "A Dama se muda para o Vale ao final dessa missão."
+    ],
+    "lumiere": [
+      "Abra a porta do reino de A Bela e a Fera no Castelo dos Sonhos usando Dreamlight. A missão [[Into the West Wing!]] começa sozinha.",
+      "Conclua [[Into the West Wing!]] e [[A Prince in Disguise]] para liberar a Bela e a Fera.",
+      "Leia a carta da Fera no correio. A missão [[The Haunting of Beast's Castle]] começa sozinha e leva você de volta ao reino de A Bela e a Fera.",
+      "Conclua as missões do reino nesta ordem: [[The Haunting of Beast's Castle]], [[A Growing Mystery]] e [[Belle, Book, and Candle]].",
+      "Comece [[A Guide to Better Castle-Keeping]]. Durante ela, o Horloge e o Lumière se mudam para o castelo da Fera, no Vale."
+    ],
+    "maui": [
+      "Abra o reino de Moana, uma das três primeiras portas do Castelo dos Sonhos.",
+      "Conclua as missões do reino [[After the Storm]] e [[The Great Maui]].",
+      "Conclua [[How Far You'll Go]], colocando a casa da Moana e pagando as moedas estelares. A Moana se muda para o Vale quando a obra termina.",
+      "Comece a missão de reino [[A Feast Worthy Of A Demigod]]. Dê ao Maui 3 pratos de 3 estrelas ou mais (opções fáceis no começo: sopa de frutos do mar, legumes grelhados ou salada reforçada).",
+      "Coloque a casa dele na água e pague as moedas estelares da construção.",
+      "O Maui se muda para o Vale quando a obra termina."
+    ],
+    "merlin": [
+      "Comece um jogo novo. O Merlin já vem liberado e a torre dele fica no Prado Pacífico."
+    ],
+    "mickey-mouse": [
+      "Comece um jogo novo. O Mickey já vem liberado e a casa dele fica na Praça."
+    ],
+    "mike-wazowski": [
+      "Abra a porta do reino de Monstros S.A. no Castelo dos Sonhos usando Dreamlight.",
+      "Conclua a missão de reino do Sulley [[Escape Claws]].",
+      "Comece a missão de reino [[Eye on the Prize]] e, nela, coloque o apartamento do Mike e do Sulley e pague as moedas estelares da construção.",
+      "O Mike Wazowski e o Sulley se mudam para o Vale quando a obra termina."
+    ],
+    "minnie-mouse": [
+      "Libere a Floresta da Bravura e chegue à amizade nível 8 com o Mickey.",
+      "Comece a missão do Mickey [[Memory Magnification]] e crie uma lupa Dreamlight.",
+      "Durante a missão, coloque a casa da Minnie e pague as moedas estelares da construção.",
+      "A Minnie se muda para o Vale quando a obra termina."
+    ],
+    "mirabel": [
+      "Pegue a maçaneta dourada no chão, no lado leste do Prado Pacífico. A missão [[The Golden Doorknob]] começa sozinha.",
+      "Durante a missão, você coloca e constrói a Mini-Casita.",
+      "A Mirabel se muda para o Vale quando a obra termina."
+    ],
+    "moana": [
+      "Abra o reino de Moana usando Dreamlight. É uma das três primeiras portas do Castelo dos Sonhos.",
+      "Conclua as missões do reino [[After the Storm]] e [[The Great Maui]].",
+      "Comece a missão de reino [[How Far You'll Go]], coloque a casa da Moana e pague as moedas estelares da construção.",
+      "A Moana se muda para o Vale quando a obra termina."
+    ],
+    "mother-gothel": [
+      "Conclua a missão da história do Merlin [[With Great Power...]], que libera a Úrsula.",
+      "Libere a Floresta da Bravura e conclua a missão do Kristoff [[Lost in the Dark Grove]], que libera o Kristoff e o Pato Donald.",
+      "Abra o caminho para a Clareira da Confiança usando Dreamlight.",
+      "Conclua [[The Curse]]. Nela você encontra a Mamãe Gothel no Salgueiro Gigante da Clareira da Confiança, e ela se junta ao Vale."
+    ],
+    "mulan": [
+      "Abra a porta do reino de Mulan no Castelo dos Sonhos usando Dreamlight. A missão [[A New Recruit]] começa sozinha.",
+      "Conclua as missões de reino do Mushu [[A New Recruit]] e [[The Dragon Army]].",
+      "Comece a missão de reino [[Protecting the Camp]], coloque a casa da Mulan e pague as moedas estelares da construção.",
+      "A Mulan se muda para o Vale quando a obra termina."
+    ],
+    "mushu": [
+      "Abra a porta do reino de Mulan no Castelo dos Sonhos usando Dreamlight. A missão [[A New Recruit]] começa sozinha.",
+      "Conclua as missões do reino [[A New Recruit]] e [[The Dragon Army]].",
+      "Comece [[Clearing the Road]]. Durante essa missão, o Mushu se muda para o Vale."
+    ],
+    "nala": [
+      "Abra a porta do reino de O Rei Leão no Castelo dos Sonhos usando Dreamlight.",
+      "A missão de reino [[Eyes in the Dark]] começa sozinha. Nela, coloque a Pedra do Reino e pague as moedas estelares da construção.",
+      "A Nala se muda para o Vale quando a obra termina."
+    ],
+    "olaf": [
+      "Conclua a missão da história [[The Curse]] e libere a Mamãe Gothel.",
+      "Libere os Picos Congelados.",
+      "Comece [[The Great Blizzard]], encontre o Olaf na câmara secreta e restaure o Pilar do Amor nos Picos Congelados.",
+      "O Olaf se muda para o Vale quando o orbe volta e o pilar é restaurado."
+    ],
+    "peter-pan": [
+      "Conclua as missões de amizade do Esquecido até [[Poetic License]].",
+      "Uns 20 minutos depois, a missão [[A Forgotten Name]] começa sozinha (a Ariel precisa estar liberada). Conclua.",
+      "A missão [[Shadows on the Wall]] começa sozinha dentro da Pedra da Caveira. Conclua, e depois a seguinte, [[A Ship of Gold]].",
+      "Comece [[The Music's on the Walls]], coloque o esconderijo do Peter Pan e pague as moedas estelares da construção.",
+      "O Peter Pan se muda para o Vale quando a obra termina."
+    ],
+    "phil": [
+      "Abra o reino de Hércules no Castelo dos Sonhos usando Dreamlight. A missão [[Moonlighting as a Hero]] começa sozinha.",
+      "Conclua as missões do reino [[Moonlighting as a Hero]], [[Speedrun Crash Course]] e [[Thunderstruck]].",
+      "Comece a missão de reino [[A Real Godly Mess]] e, nela, coloque a mansão do Hércules e pague as moedas estelares da construção. O Hércules se muda para o Vale.",
+      "Cozinhe um prato de 5 estrelas e leve para o Fil no reino de Hércules.",
+      "Depois de receber o prato, o Fil se muda para a mansão do Hércules, no Vale."
+    ],
+    "pocahontas": [
+      "Libere a Moana e abra a Praia Deslumbrante e a Floresta da Bravura.",
+      "A Moana manda uma carta dizendo que achou algo estranho. Pegue a alga brilhante na Praia Deslumbrante para começar [[Whispers in the Wind]].",
+      "Durante a missão, viaje até a Ilha Misteriosa, junte alguns recursos e coloque e construa a yehakin da Pocahontas no Vale (essa construção não custa moedas estelares).",
+      "A Pocahontas se muda para o Vale quando a obra termina."
+    ],
+    "prince-eric": [
+      "Libere a Ariel e a Úrsula.",
+      "Chegue à amizade nível 10 com a Úrsula e conclua [[A Deal with Ursula]]. No fim, a Úrsula entrega o \"pobre Eric infeliz\" e a missão [[Poor Unfortunate Prince]] começa sozinha.",
+      "Entregue o pobre Eric infeliz à Ariel. Ela pede que você procure o Merlin para ajudar.",
+      "Coloque o castelo do Príncipe Eric e pague as moedas estelares da construção.",
+      "Pegue a flauta brilhante na mesa dentro do castelo e leve para a Ariel.",
+      "Com a flauta, a Ariel quebra o feitiço e o Eric se muda para o Vale."
+    ],
+    "pumbaa": [
+      "Libere o reino de O Rei Leão no Castelo dos Sonhos usando Dreamlight.",
+      "Conclua as missões do reino para liberar o Simba e a Nala.",
+      "Chegue à amizade nível 10 com o Simba e com a Nala.",
+      "Fale com o Simba para começar [[Finding Old Friends]]. A missão leva você de volta ao reino de O Rei Leão.",
+      "Conclua [[Finding Old Friends]] e [[Relax!]].",
+      "Comece [[Where's Pumbaa?]].",
+      "No fim dessa missão, o Timão e o Pumba se mudam para a Pedra do Reino, com o Simba e a Nala."
+    ],
+    "ralph": [
+      "Libere o Esquecido e o Peter Pan (missão [[The Music's on the Walls]]).",
+      "Um fliperama brilhante e com defeito aparece na ponte para o Castelo dos Sonhos, na Praça. Interaja com ele para começar [[Continue?]].",
+      "Avance na missão para ajudar a Vanellope a tirar o Ralph da máquina. Nela, coloque a casa do Ralph e pague as moedas estelares da construção.",
+      "O Ralph se muda para o Vale quando a obra termina."
+    ],
+    "remy": [
+      "Abra a porta do reino de Ratatouille no Castelo dos Sonhos usando Dreamlight. A missão [[An Important Night at the Restaurant]] começa sozinha.",
+      "Continue a missão. Nela, coloque a casa do Remy e pague as moedas estelares da construção.",
+      "O Remy se muda para o Vale quando a obra termina."
+    ],
+    "sadness": [
+      "Abra o reino de Divertida Mente, no 4º andar do Castelo dos Sonhos, usando Dreamlight. A missão [[Emotional Rescue]] começa sozinha.",
+      "Conclua as missões do reino [[Emotional Rescue]] e [[Out of the Blue]].",
+      "Conclua [[Dream On!]]. Nela, coloque o Quartel-General das Emoções e pague as moedas estelares da construção. A Alegria se muda para o Vale.",
+      "Comece a missão de reino seguinte, [[Get Up and Glow!]]. Durante ela, a Tristeza se muda para o Vale."
+    ],
+    "sally": [
+      "Libere o Jack Esqueleto (missão [[Something Comes A'Knocking]]) e a Vanellope.",
+      "Conclua a missão da história [[Odds & Ends...]] e a missão de amizade nível 2 da Mirabel, [[Healing House]].",
+      "O Jack manda uma carta sobre aranhas no castelo da Anna. Depois de receber, entre no castelo da Anna e a missão [[The Woven Bridge]] começa sozinha.",
+      "Conclua [[The Woven Bridge]]. A Sally é liberada durante essa missão."
+    ],
+    "scar": [
+      "Siga as missões da história principal e conclua [[The Curse]] (da Mamãe Gothel).",
+      "Restaure os pilares da Amizade, da Coragem, do Poder e da Confiança.",
+      "Libere o Planalto Ensolarado usando Dreamlight. O caminho para a caverna do Scar fica livre.",
+      "Comece [[Nature & Nurture]], que restaura o pilar do Planalto Ensolarado. O orbe que você planta leva pelo menos uma hora para crescer (regue quando secar).",
+      "Depois de devolver o orbe e concluir a missão, o Scar se muda para o Vale."
+    ],
+    "scrooge-mcduck": [
+      "Comece um jogo novo. O Tio Patinhas já vem liberado; você o encontra primeiro do lado de fora da loja fechada, na Praça.",
+      "Conclua a missão da história [[Making Cents of Things]] para reabrir a loja."
+    ],
+    "simba": [
+      "Abra a porta do reino de O Rei Leão no Castelo dos Sonhos usando Dreamlight.",
+      "Conclua a missão de reino [[Eyes in the Dark]]. Coloque a Pedra do Reino e pague as moedas estelares: a Nala se muda para o Vale.",
+      "Avance na missão de reino [[Stars to Guide Us]].",
+      "No fim da missão, o Simba se muda para a Pedra do Reino, no Vale."
+    ],
+    "stitch": [
+      "Libere o Pato Donald e conserte o barco do Donald.",
+      "Pegue a meia gosmenta na Praia Deslumbrante para começar [[The Mystery of the Stolen Socks]] e leve ao Donald.",
+      "Pegue a meia mastigada no Prado Pacífico para começar [[The Sock-Stealing Space Alien Strikes Again!]], siga as pistas e conte ao Donald.",
+      "Pegue a meia laranja de tricô na Floresta da Bravura para começar [[Built to Destroy!]]. Leve ao Merlin e depois fale com o Donald.",
+      "Coloque o farol de localização na Praia Deslumbrante: a nave do Stitch cai ali.",
+      "Coloque a casa do Stitch e pague as moedas estelares da construção.",
+      "O Stitch se muda para o Vale quando a obra termina."
+    ],
+    "sulley": [
+      "Abra a porta do reino de Monstros S.A. no Castelo dos Sonhos usando Dreamlight.",
+      "Conclua a missão de reino [[Escape Claws]].",
+      "Comece a missão de reino [[Eye on the Prize]] e, nela, coloque o apartamento do Mike e do Sulley e pague as moedas estelares da construção.",
+      "O Mike Wazowski e o Sulley se mudam para o Vale quando a obra termina."
+    ],
+    "the-beast": [
+      "Abra a porta do reino de A Bela e a Fera no Castelo dos Sonhos usando Dreamlight. A missão [[Into the West Wing!]] começa sozinha.",
+      "Conclua [[Into the West Wing!]].",
+      "Comece a missão de reino [[A Prince in Disguise]]. Nela, coloque o castelo da Fera e pague as moedas estelares da construção.",
+      "A Bela se muda para o Vale quando a obra termina.",
+      "Fale com a Bela para pegar um bilhete.",
+      "A Fera se muda para o Vale depois que você entrega o bilhete da Bela a ela."
+    ],
+    "the-forgotten": [
+      "Avance nas missões da história principal até [[The Dark Castle]]. Um portal para o Castelo Sombrio se abre.",
+      "Enfrente o Esquecido lá e conclua [[The Remembered]]. O Esquecido volta com você para o Vale.",
+      "Conclua [[Odds & Ends...]]. As missões de amizade do Esquecido [[The Magic in Everything]], [[Acts of Care]] e [[Poetic License]] vêm em seguida, cada uma uns 20 minutos depois da anterior.",
+      "Uns 20 minutos depois de concluir [[Poetic License]], começa [[A Forgotten Name]] (a Ariel precisa estar liberada).",
+      "Avance nessa missão e o Esquecido vira morador: dá para passar tempo junto, ganhar recompensas de amizade e escolher um nome novo para ele."
+    ],
+    "tiana": [
+      "Libere a Moana e o Remy, abra o Chez Remy e libere os ingredientes arroz, cebola e leite.",
+      "Restaure o pilar da Clareira da Confiança.",
+      "Um livro misterioso de receitas cajun aparece no chão da Clareira da Confiança. Pegue para começar [[A Taste for Literature]].",
+      "Avance na missão. A Tiana é liberada antes de a casa dela ficar pronta; mais adiante na missão, coloque a casa da Tiana e pague as moedas estelares da construção."
+    ],
+    "timon": [
+      "Libere o reino de O Rei Leão no Castelo dos Sonhos usando Dreamlight.",
+      "Conclua as missões do reino para liberar o Simba e a Nala.",
+      "Chegue à amizade nível 10 com o Simba e com a Nala.",
+      "Fale com o Simba para começar [[Finding Old Friends]]. A missão leva você de volta ao reino de O Rei Leão.",
+      "Conclua [[Finding Old Friends]] e [[Relax!]].",
+      "Comece [[Where's Pumbaa?]].",
+      "No fim dessa missão, o Timão e o Pumba se mudam para a Pedra do Reino, com o Simba e a Nala."
+    ],
+    "tramp": [
+      "Abra o reino de A Dama e o Vagabundo, no 4º andar do Castelo dos Sonhos, usando Dreamlight. A missão [[Canine Courtship]] começa sozinha.",
+      "Conclua as missões do reino [[Canine Courtship]] e [[The Jailbreak]].",
+      "Comece a missão de reino do Vagabundo [[Meatballs]]. Nela, coloque a casa da Dama e do Vagabundo e pague as moedas estelares da construção.",
+      "O Vagabundo se muda para o Vale quando a obra termina."
+    ],
+    "ursula": [
+      "Conclua a missão da história do Merlin [[Friendship Is Everything]] e libere a Praia Deslumbrante.",
+      "Comece [[With Great Power...]], visite a Caverna Misteriosa e devolva o orbe ao pilar da Praia.",
+      "Depois de restaurar o pilar, a Úrsula é liberada.",
+      "A casa dela é construída depois, na missão de amizade [[Lair Sweet Lair]]: coloque o covil da Úrsula na água e pague as moedas estelares da construção."
+    ],
+    "vanellope": [
+      "Chegue ao nível 5.",
+      "Conclua a missão da história do Tio Patinhas [[The Haunting of Dreamlight Valley]].",
+      "Comece [[Faith, Trust, and Pixel Dust]] e participe do seu primeiro desafio DreamSnaps.",
+      "Coloque o esconderijo da Vanellope e pague as moedas estelares da construção.",
+      "A Vanellope se muda para o Vale quando a obra termina."
+    ],
+    "wall-e": [
+      "Abra a porta do reino de WALL-E no Castelo dos Sonhos usando Dreamlight. A missão [[The Shy Little Robot]] começa: limpe os destroços lá dentro até encontrar o WALL-E.",
+      "Pegue a esteira do robô dentro da geladeira perto dele.",
+      "Limpe todos os montes de destroços para juntar 60 entulhos, faça 6 cubos de lixo numa bancada de criação e entregue ao WALL-E.",
+      "Plante as 8 sementes especiais, regue e fale com o WALL-E de novo.",
+      "Saia do reino e fale com o Merlin, que sugere dar presentes ao WALL-E.",
+      "Junte três presentes:",
+      "Um extintor de incêndio do Tio Patinhas, na loja, trocado por 2 granadas (mineradas na Praça e no Prado Pacífico);",
+      "Uma bola da casa do Mickey;",
+      "A bota com broto, pescada num círculo de pesca do Prado Pacífico com a vara de pesca (dica do Pateta).",
+      "Entregue os presentes ao WALL-E, coloque a casa dele no Vale e pague as moedas estelares da construção.",
+      "O WALL-E se muda para o Vale quando a obra termina."
+    ],
+    "woody": [
+      "Abra a porta do reino de Toy Story no Castelo dos Sonhos usando Dreamlight.",
+      "Conclua a missão do Buzz Lightyear [[A Secret Mission in Uncharted Space]].",
+      "A missão seguinte, [[You're My Favorite Deputy]], começa sozinha. Nela, coloque o carrossel do Woody e pague as moedas estelares da construção.",
+      "O Woody se muda para o Vale quando a obra termina."
+    ]
+  }
+}

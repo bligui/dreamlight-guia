@@ -1,0 +1,80 @@
+﻿---
+import Base from '../../layouts/Base.astro';
+import Icone from '../../components/Icone.astro';
+import { url } from '../../lib/config.js';
+import { fotoPersonagem } from '../../lib/fotos.js';
+import { filme } from '../../lib/filmes.js';
+import { perfis, rotaPersonagem } from '../../lib/missoes.js';
+
+const inicial = (n) => n.replace(/^(O|A|Os|As|Pato|Tio|Príncipe|Mamãe|Fada)\s+/, '').charAt(0);
+const norm = (t) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+// Endereços antigos (personagens/#id) levam ao perfil novo.
+const redirecionar = Object.fromEntries(perfis.map((p) => [p.id, url(rotaPersonagem(p.id))]));
+---
+<Base titulo="Personagens" descricao="Moradores do jogo base de Disney Dreamlight Valley: como desbloquear cada um, rotina e passo a passo das missões de amizade.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Personagens</h1>
+      <p>Os {perfis.length} moradores do jogo base e das atualizações gratuitas. Cada perfil explica como desbloquear o personagem, a rotina dele (quando a informação existe) e o passo a passo das missões de amizade, com dicas para quando travar.</p>
+    </header>
+    <div class="aviso aviso--info" style="margin-bottom:22px"><Icone nome="info" />
+      <span>Os presentes favoritos mudam todo dia no jogo, por isso não aparecem aqui. Qualquer morador pode assumir qualquer papel (pesca, mineração, jardinagem…). As missões da história principal e dos reinos estão em <a href={url('missoes/')}>Missões</a>.</span>
+    </div>
+
+    <div class="busca-local">
+      <Icone nome="busca" />
+      <input type="search" id="filtro-personagem" placeholder="Buscar personagem ou filme…" aria-label="Buscar personagem ou filme" autocomplete="off" />
+    </div>
+
+    <ul class="grade-personagens" id="lista-personagens">
+      {perfis.map((p) => (
+        <li class="personagem" data-busca={norm(`${p.nome.pt} ${p.nomeEn} ${filme(p.filmeEn)} ${p.filmeEn}`)}>
+          <a class="bloco personagem__link" href={url(rotaPersonagem(p.id))}>
+            {fotoPersonagem(p.id) ? <img class="personagem__avatar personagem__avatar--foto" src={fotoPersonagem(p.id)} alt="" width="48" height="48" loading="lazy" /> : <span class="personagem__avatar" aria-hidden="true">{inicial(p.nome.pt)}</span>}
+            <span class="personagem__nome">
+              <strong>{p.nome.pt}</strong>
+              <small>{filme(p.filmeEn)} · {p.amizade.length} {p.amizade.length === 1 ? 'missão de amizade' : 'missões de amizade'}</small>
+            </span>
+            <Icone nome="seta" class="personagem__seta" />
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p id="sem-personagem" class="bloco" hidden style="text-align:center;color:var(--ink-2)">Nenhum personagem encontrado.</p>
+  </div>
+</Base>
+
+<script is:inline define:vars={{ redirecionar }}>
+  const alvo = location.hash && redirecionar[decodeURIComponent(location.hash.slice(1))];
+  if (alvo) location.replace(alvo);
+</script>
+
+<script>
+  const campo = document.getElementById('filtro-personagem') as HTMLInputElement | null;
+  const itens = [...document.querySelectorAll<HTMLElement>('#lista-personagens .personagem')];
+  const vazio = document.getElementById('sem-personagem');
+  const norm = (t: string) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  campo?.addEventListener('input', () => {
+    const q = norm(campo.value.trim());
+    let n = 0;
+    for (const el of itens) { const ok = !q || (el.dataset.busca || '').includes(q); el.hidden = !ok; if (ok) n++; }
+    if (vazio) vazio.hidden = n > 0;
+  });
+</script>
+
+<style>
+  .busca-local { position: relative; max-width: 420px; margin-bottom: 18px; }
+  .busca-local svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; color: var(--ink-3); }
+  .busca-local input { width: 100%; height: 46px; padding: 0 14px 0 42px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; }
+  .busca-local input:focus { outline: 3px solid var(--accent-soft); border-color: var(--accent); }
+  .grade-personagens { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+  .personagem[hidden] { display: none; }
+  .personagem__link { display: flex; align-items: center; gap: 14px; padding: 14px 16px; color: var(--ink); text-decoration: none; height: 100%; transition: border-color .2s, transform .2s; }
+  .personagem__link:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .personagem__avatar { width: 48px; height: 48px; flex-shrink: 0; display: grid; place-items: center; border-radius: 16px; object-fit: cover;
+    font-family: var(--font-display); font-size: 1.4rem; font-weight: 650; color: #fff;
+    background: linear-gradient(135deg, var(--p-indigo), var(--p-twilight) 60%, var(--p-lavender)); }
+  .personagem__nome { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
+  .personagem__nome small { color: var(--ink-3); font-size: .85rem; }
+  .personagem__seta { width: 18px; height: 18px; color: var(--ink-3); }
+</style>

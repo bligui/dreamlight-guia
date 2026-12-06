@@ -1,6 +1,18 @@
 [
   {
     "data": "2026-12-06",
+    "titulo": "Perfis dos personagens e página de Missões",
+    "tipo": "site",
+    "itens": [
+      "Cada personagem ganhou um perfil próprio: como desbloquear, rotina por horário (quando a informação existe) e o passo a passo de cada missão de amizade, com dicas para quando travar.",
+      "Nova aba Missões no menu, com a história principal em ordem e as missões de cada reino do Castelo dos Sonhos.",
+      "395 missões traduzidas para o português, sem as da expansão paga e dos passes de estrela (o Gaston saiu da lista de personagens).",
+      "A página de novidades saiu do site."
+    ],
+    "fonte": null
+  },
+  {
+    "data": "2026-12-06",
     "titulo": "Lucro das receitas pelo gasto real",
     "tipo": "site",
     "itens": [

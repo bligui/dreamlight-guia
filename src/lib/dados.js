@@ -24,7 +24,6 @@ import biomasBase from '../../data/biomas.json';
 import glossario from '../../data/glossario.json';
 import rotulos from '../../data/rotulos.json';
 import correcoes from '../../data/correcoes.json';
-import novidadesBase from '../../data/novidades.json';
 import atualizacoesBase from '../../data/atualizacoes.json';
 import problemasBase from '../../data/problemas.json';
 
@@ -148,7 +147,6 @@ export const personagens = juntar(deDvt('personagens'), opcional['../../data/wik
   .sort((a, b) => a.nome.pt.localeCompare(b.nome.pt, 'pt-BR'));
 export const personagensWiki = personagens;
 
-export const novidades =[...novidadesBase].sort((a, b) => b.data.localeCompare(a.data));
 
 export const categoriaPt = (c) => rotulos.categorias[c] || { pt: c, oficial: false };
 export const origemPt = (o) => rotulos.origens[o] || o;

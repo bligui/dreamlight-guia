@@ -1,0 +1,134 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icone from '../../components/Icone.astro';
+import Missao from '../../components/Missao.astro';
+import SeloTraducao from '../../components/SeloTraducao.astro';
+import SeloVerificado from '../../components/SeloVerificado.astro';
+import BotaoReportar from '../../components/BotaoReportar.astro';
+import BotoesPessoais from '../../components/BotoesPessoais.astro';
+import { url } from '../../lib/config.js';
+import { fotoPersonagem } from '../../lib/fotos.js';
+import { filme } from '../../lib/filmes.js';
+import { perfis, comLinks } from '../../lib/missoes.js';
+
+export function getStaticPaths() {
+  return perfis.map((p) => ({ params: { id: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const foto = fotoPersonagem(p.id);
+const base = url();
+const daqui = p.amizade.filter((a) => a.aqui);
+const deOutrasPaginas = p.amizade.filter((a) => !a.aqui);
+---
+<Base titulo={p.nome.pt} descricao={`${p.nome.pt} em Disney Dreamlight Valley: como desbloquear, rotina e passo a passo das missões de amizade.`}>
+  <div class="container">
+    <header class="cabecalho-pagina perfil">
+      <nav class="migalhas" aria-label="Você está em"><a href={url()}>Início</a> › <a href={url('personagens/')}>Personagens</a> › <span>{p.nome.pt}</span></nav>
+      <div class="perfil__topo">
+        {foto ? <img class="perfil__foto" src={foto} alt="" width="96" height="96" /> : <span class="perfil__foto perfil__foto--vazia" aria-hidden="true">{p.nome.pt.charAt(0)}</span>}
+        <div>
+          <h1>{p.nome.pt}</h1>
+          <p class="perfil__filme">{filme(p.filmeEn)}</p>
+          {p.nome.en !== p.nome.pt && <p class="nome-en">Em inglês: {p.nome.en}</p>}
+          <div class="detalhe__selos" style="margin:8px 0 0">
+            <SeloTraducao nome={p.nome} />
+            <SeloVerificado data={p.verificadoEm} fonte={p.fonte} />
+          </div>
+        </div>
+      </div>
+      <nav class="perfil__atalhos" aria-label="Nesta página">
+        <a class="chip" href="#desbloquear">Como desbloquear</a>
+        {p.rotina.length > 0 && <a class="chip" href="#rotina">Rotina</a>}
+        {p.amizade.length > 0 && <a class="chip" href="#amizade">Missões de amizade</a>}
+        {p.outras.length > 0 && <a class="chip" href="#outras">História e reino</a>}
+      </nav>
+    </header>
+
+    <section class="bloco" id="desbloquear">
+      <h2><Icone nome="info" /> Como desbloquear</h2>
+      <ol class="perfil__passos">
+        {p.desbloqueio.map((l) => <li set:html={comLinks(l, base)} />)}
+      </ol>
+    </section>
+
+    {p.rotina.length > 0 && (
+      <section class="bloco" id="rotina">
+        <h2><Icone nome="relogio" /> Rotina</h2>
+        <p class="perfil__nota">Onde {p.nome.pt} costuma estar em cada horário do jogo (o relógio segue a hora do seu aparelho). Missões e eventos podem mudar isso.</p>
+        <div class="tabela-wrap">
+          <table>
+            <thead><tr><th>Horário</th><th>Onde</th></tr></thead>
+            <tbody>
+              {p.rotina.map((r) => <tr><td style="white-space:nowrap">{r.de} – {r.ate}</td><td>{r.onde}</td></tr>)}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    {p.amizade.length > 0 && (
+      <section id="amizade" style="margin-top:24px">
+        <h2>Missões de amizade</h2>
+        <p class="perfil__nota">Toque numa missão para ver o passo a passo. Quando houver uma armadilha comum, aparece o quadro <strong>Se travar</strong>.</p>
+        {daqui.map((a, k) => <Missao m={a.missao} nivel={a.nivel} numero={k + 1} />)}
+        {deOutrasPaginas.length > 0 && (
+          <div class="bloco">
+            <p style="margin:0 0 8px">Também fazem parte da amizade com {p.nome.pt}, explicadas em outra página:</p>
+            <ul class="perfil__links">
+              {deOutrasPaginas.map((a) => <li><a href={url(a.missao.link)}>{a.missao.titulo}</a>{a.nivel != null && <small> · nível {a.nivel}</small>}</li>)}
+            </ul>
+          </div>
+        )}
+      </section>
+    )}
+
+    {p.outras.length > 0 && (
+      <section class="bloco" id="outras">
+        <h2><Icone nome="brilho" /> Missões de história e de reino com {p.nome.pt}</h2>
+        <ul class="perfil__links">
+          {p.outras.map((m) => <li><a href={url(m.link)}>{m.titulo}</a> <small>· {m.categoria}</small></li>)}
+        </ul>
+      </section>
+    )}
+
+    {p.itensMissao.length > 0 && (
+      <section class="bloco">
+        <h2>Itens que as missões pedem</h2>
+        <ul class="perfil__links">
+          {p.itensMissao.map((i) => <li><strong>{i.nome.pt}</strong>: {i.ingredientes.map((x) => x.pt).join(', ')}</li>)}
+        </ul>
+      </section>
+    )}
+
+    <div class="perfil__rodape">
+      <span>Fonte: <a href={p.fonte.url} target="_blank" rel="noopener">{p.fonte.nome}</a>{p.fonte.licenca && ` (${p.fonte.licenca})`} e <a href="https://dreamlightvalleywiki.com/" target="_blank" rel="noopener">Dreamlight Valley Wiki</a> (CC BY-NC-SA 4.0)</span>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><BotoesPessoais tipo="personagem" id={p.id} /><BotaoReportar tipo="personagem" id={p.id} nome={p.nome.pt} /></div>
+    </div>
+  </div>
+</Base>
+
+<script>
+  // Link direto para uma missão (#id) abre o passo a passo dela.
+  const abrir = () => { const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el instanceof HTMLDetailsElement) el.open = true; };
+  abrir();
+  addEventListener('hashchange', abrir);
+</script>
+
+<style>
+  .perfil { padding-bottom: 12px; }
+  .perfil__topo { display: flex; gap: 20px; align-items: center; }
+  .perfil__topo h1 { margin: 0; }
+  .perfil__foto { width: 96px; height: 96px; border-radius: 28px; object-fit: cover; flex-shrink: 0; background: var(--surface-2); }
+  .perfil__foto--vazia { display: grid; place-items: center; font-family: var(--font-display); font-size: 2.6rem; font-weight: 650; color: #fff;
+    background: linear-gradient(135deg, var(--p-indigo), var(--p-twilight) 60%, var(--p-lavender)); }
+  .perfil__filme { margin: 2px 0 0; color: var(--ink-2); }
+  .perfil__atalhos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .perfil__atalhos .chip { text-decoration: none; }
+  section { scroll-margin-top: 90px; }
+  section.bloco { margin-top: 18px; }
+  .perfil__passos { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+  .perfil__nota { color: var(--ink-2); font-size: .94rem; }
+  .perfil__links { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+  .perfil__links small { color: var(--ink-3); }
+  .perfil__rodape { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; margin: 22px 0 10px; font-size: .85rem; color: var(--ink-3); }
+</style>
