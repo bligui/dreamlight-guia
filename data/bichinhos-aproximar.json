@@ -1,0 +1,43 @@
+{
+  "_fonte": "Resumo próprio das seções \"Feeding Method\" e \"liked foods\" das páginas de cada espécie na Dreamlight Valley Wiki (CC BY-NC-SA 4.0).",
+  "squirrel": {
+    "estilo": "Sem segredo",
+    "como": "É só chegar perto e dar a comida. O esquilo não foge.",
+    "aceita": "Frutas colhidas de arbustos e árvores. Couve-de-bruxelas, noz-moscada e fisális também contam."
+  },
+  "rabbit": {
+    "estilo": "Pega-pega",
+    "como": "Quando o coelho perceber você, ele sai correndo. Vá atrás até ele parar: aí aparece a opção de dar comida.",
+    "aceita": "Grãos, temperos e ervas, e legumes (os da aba Ingredientes da Coleção; baunilha conta, alga não)."
+  },
+  "sea-turtle": {
+    "estilo": "Paciência",
+    "como": "Ela se esconde no casco. Espere até ela sair, sem pressa. Atalho: solte uma comida (alga, por exemplo) na frente dela e ela sai na hora.",
+    "aceita": "Qualquer fruto do mar, menos a lula festiva."
+  },
+  "raccoon": {
+    "estilo": "Estátua",
+    "como": "Repare na postura. Chegue perto só quando ele estiver tranquilo. Se ele levantar a cabeça, alerta, pare e fique parado: se você se mexer, ele foge para outro lugar.",
+    "aceita": "Groselha, framboesa e morango."
+  },
+  "crocodile": {
+    "estilo": "Estátua",
+    "como": "Repare na postura. Chegue perto só quando ele estiver tranquilo. Se ele levantar a cabeça, alerta, pare e fique parado: se você se mexer, ele foge para outro lugar.",
+    "aceita": "Peixes e frutos do mar pescados na Clareira da Confiança."
+  },
+  "sunbird": {
+    "estilo": "Sem segredo",
+    "como": "É só chegar perto e dar a comida. A favorita de cada um é a flor da mesma cor das penas.",
+    "aceita": "Flores de qualquer outra cor."
+  },
+  "fox": {
+    "estilo": "Pega-pega",
+    "como": "Quando a raposa perceber você, ela sai correndo. Vá atrás até ela parar: aí aparece a opção de dar comida.",
+    "aceita": "Peixes e frutos do mar pescados nos Picos Congelados."
+  },
+  "raven": {
+    "estilo": "Espere ele pousar",
+    "como": "Chegue perto e espere alguns segundos. O corvo dá umas voltas no ar e depois desce; só então dá para se aproximar.",
+    "aceita": "Pratos de 3 e 4 estrelas (o favorito é qualquer prato de 5 estrelas)."
+  }
+}

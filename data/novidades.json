@@ -1,6 +1,16 @@
 [
   {
     "data": "2026-12-06",
+    "titulo": "Como se aproximar de cada bichinho",
+    "tipo": "site",
+    "itens": [
+      "Cada bichinho ganhou o quadro \"Como se aproximar\": pega-pega (coelho e raposa), estátua (guaxinim e crocodilo), paciência (tartaruga), esperar pousar (corvo) ou sem segredo (esquilo e pássaro-sol).",
+      "O quadro também diz que outras comidas cada espécie aceita."
+    ],
+    "fonte": null
+  },
+  {
+    "data": "2026-12-06",
     "titulo": "Progresso das missões e cores raras dos bichinhos",
     "tipo": "site",
     "itens": [

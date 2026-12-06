@@ -7,6 +7,7 @@ import BotaoReportar from '../components/BotaoReportar.astro';
 import BotoesPessoais from '../components/BotoesPessoais.astro';
 import { url, urlImagem } from '../lib/config.js';
 import { bichinhos, biomaPorId, itemPorId, rotaItem } from '../lib/dados.js';
+import aproximar from '../../data/bichinhos-aproximar.json';
 const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['qui', 'Qui'], ['sex', 'Sex'], ['sab', 'Sáb']];
 ---
 <Base titulo="Bichinhos" descricao="Bichinhos (companheiros) do jogo base de Disney Dreamlight Valley: bioma, horários e comida favorita.">
@@ -48,6 +49,13 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
               </a>
             )}
           </div>
+          {aproximar[b.id] && (
+            <div class="aproximar">
+              <p><strong>Como se aproximar</strong> <span class="selo selo--neutro selo--mini">{aproximar[b.id].estilo}</span></p>
+              <p>{aproximar[b.id].como}</p>
+              <p class="aproximar__aceita"><strong>Também aceita:</strong> {aproximar[b.id].aceita}</p>
+            </div>
+          )}
           {b.variantes.length > 0 && (
             <div class="tabela-wrap" style="margin-top:14px">
               <table class="agenda">
@@ -88,6 +96,10 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
   .favorita img { width: 56px; height: 56px; object-fit: contain; }
   .favorita small { display: block; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); }
   .agenda td { font-size: .82rem; white-space: nowrap; }
+  .aproximar { margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); border: 1px solid var(--line); display: grid; gap: 4px; }
+  .aproximar p { margin: 0; }
+  .aproximar .selo { margin-left: 6px; vertical-align: 1px; }
+  .aproximar__aceita { font-size: .9rem; color: var(--ink-2); }
   .agenda td.off { color: var(--ink-3); }
   .agenda tr.rara td { background: color-mix(in srgb, var(--gold-soft) 55%, transparent); }
   .agenda .selo--mini { margin-left: 6px; }
