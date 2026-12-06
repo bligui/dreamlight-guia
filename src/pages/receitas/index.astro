@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import CardReceita from '../../components/CardReceita.astro';
 import ScriptFiltro from '../../components/ScriptFiltro.astro';
+import Icone from '../../components/Icone.astro';
+import IconeCategoria from '../../components/IconeCategoria.astro';
 import { receitas, categoriaReceitaPt } from '../../lib/dados.js';
 import { url } from '../../lib/config.js';
 const categorias = ['entrada', 'prato-principal', 'sobremesa'].filter((c) => receitas.some((r) => r.categoria === c));
@@ -14,16 +16,23 @@ const categorias = ['entrada', 'prato-principal', 'sobremesa'].filter((c) => rec
       <a class="botao-destaque" href={url('receitas/cozinhar/')}>O que dá para cozinhar com o que eu tenho? →</a>
     </header>
     <section data-grade-filtravel data-singular="receita" data-plural="receitas">
-      <div class="filtros filtros--listas">
-        <label class="filtro-campo"><span class="filtros__rotulo">Tipo</span><select class="seletor" data-filtro="categoria"><option value="">Todos</option>{categorias.map((c) => <option value={c}>{categoriaReceitaPt(c).pt}</option>)}</select></label>
+      <div class="chips" role="group" aria-label="Tipo" data-chips="categoria">
+        <button type="button" class="chip" data-valor="" aria-pressed="true">Todas</button>
+        {categorias.map((c) => <button type="button" class="chip" data-valor={c} aria-pressed="false"><IconeCategoria categoria={c} />{categoriaReceitaPt(c).pt}</button>)}
+      </div>
+      <button type="button" class="botao-filtros" data-abrir-filtros aria-expanded="false"><Icone nome="filtro" /> Filtros e ordem</button>
+      <div class="filtros filtros--listas" data-painel-filtros>
         <label class="filtro-campo"><span class="filtros__rotulo">Estrelas</span><select class="seletor" data-filtro="estrelas"><option value="">Todas</option>{[1, 2, 3, 4, 5].map((n) => <option value={String(n)}>{'★'.repeat(n)}</option>)}</select></label>
+        <label class="filtro-campo"><span class="filtros__rotulo">Eventos</span><select class="seletor" data-filtro="evento"><option value="nao">Só jogo base</option><option value="">Mostrar todas</option><option value="sim">Só de evento</option></select></label>
         <label class="filtro-campo"><span class="filtros__rotulo">Ordenar</span><select class="seletor" data-ordenar>
           <option value="nome:az">Ordem alfabética (A–Z)</option>
           <option value="nome:za">Ordem alfabética (Z–A)</option>
           <option value="venda:mais">Mais moedas</option>
           <option value="venda:menos">Menos moedas</option>
+          <option value="lucro:mais">Mais lucro (ingredientes de loja)</option>
           <option value="energia:mais">Mais energia</option>
           <option value="energia:menos">Menos energia</option>
+          <option value="eni:mais">Mais energia por ingrediente</option>
         </select></label>
       </div>
       <p class="contagem" data-contagem aria-live="polite"></p>

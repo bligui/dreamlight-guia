@@ -337,13 +337,19 @@
       "revisado": false
     },
     "Anglerfish": {
-      "pt": "Peixe-pescador",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Tamboril",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Anna": {
       "pt": "Anna",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Any Dairy and Oil": {
+      "pt": "Qualquer laticínio ou óleo",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -372,6 +378,12 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Any Grains": {
+      "pt": "Qualquer grão",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Any Ice": {
       "pt": "Qualquer gelo",
       "oficial": false,
@@ -390,7 +402,19 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Any Spices": {
+      "pt": "Qualquer tempero",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Any Sweet": {
+      "pt": "Qualquer adoçante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Any Sweets": {
       "pt": "Qualquer adoçante",
       "oficial": false,
       "fonte": "tradução não oficial",
@@ -542,8 +566,8 @@
     },
     "Bass": {
       "pt": "Robalo",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Battle of the Coaches": {
@@ -799,9 +823,9 @@
       "revisado": false
     },
     "Bream": {
-      "pt": "Dourada",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Dourado",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Bring Your Own Carpet": {
@@ -914,8 +938,8 @@
     },
     "Carp": {
       "pt": "Carpa",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Carp Salad": {
@@ -950,8 +974,8 @@
     },
     "Catfish": {
       "pt": "Bagre",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Center of Attention": {
@@ -1009,6 +1033,12 @@
       "revisado": false
     },
     "Cheshire Cat Tail": {
+      "pt": "Rabo do Gato de Cheshire",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Cheshire Cat Tail (2)": {
       "pt": "Rabo do Gato de Cheshire",
       "oficial": false,
       "fonte": "tradução não oficial",
@@ -1190,8 +1220,8 @@
     },
     "Cod": {
       "pt": "Bacalhau",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Coffee": {
@@ -1470,6 +1500,12 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Dream Shard": {
+      "pt": "Fragmento de sonho",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Dreamlight": {
       "pt": "Dreamlight",
       "oficial": true,
@@ -1591,15 +1627,15 @@
       "revisado": false
     },
     "Festive Anglerfish": {
-      "pt": "Peixe-pescador festivo",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Tamboril Festivo",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Festive Bass": {
-      "pt": "Robalo festivo",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Robalo Festivo",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Festive Blueberry Hot Cocoa": {
@@ -1621,9 +1657,9 @@
       "revisado": false
     },
     "Festive Fugu": {
-      "pt": "Baiacu festivo",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Baiacu Festivo",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Festive Mint Hot Cocoa": {
@@ -1633,15 +1669,15 @@
       "revisado": false
     },
     "Festive Salmon": {
-      "pt": "Salmão festivo",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Salmão Festivo",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Festive Squid": {
-      "pt": "Lula festiva",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Lula Festiva",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Fine Arts for Warthogs": {
@@ -1722,8 +1758,20 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Fishy Green Egg": {
+      "pt": "Ovo verde de peixe",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Fixing the Boat": {
       "pt": "Consertando o barco",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Flower Button": {
+      "pt": "Botão-de-flor",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -1808,8 +1856,8 @@
     },
     "Fugu": {
       "pt": "Baiacu",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Fugu Sushi": {
@@ -2132,8 +2180,8 @@
     },
     "Herring": {
       "pt": "Arenque",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Hors d'Oeuvres": {
@@ -2239,9 +2287,9 @@
       "revisado": false
     },
     "Kingfish": {
-      "pt": "Olho-de-boi",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Cavala Real",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Kristoff": {
@@ -2276,8 +2324,8 @@
     },
     "Lancetfish": {
       "pt": "Peixe-lanceta",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Lancetfish Paella": {
@@ -2378,8 +2426,8 @@
     },
     "Lobster": {
       "pt": "Lagosta",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Lobster Roll": {
@@ -2960,8 +3008,8 @@
     },
     "Perch": {
       "pt": "Perca",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Peridot": {
@@ -3008,8 +3056,8 @@
     },
     "Pike": {
       "pt": "Lúcio",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Pink and Purple Flowers": {
@@ -3198,10 +3246,16 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
-    "Purple Falling Penstemon": {
-      "pt": "Penstemon pendente roxo",
+    "Purple Button": {
+      "pt": "Botão roxo",
       "oficial": false,
       "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Purple Falling Penstemon": {
+      "pt": "Penstemon Roxo Cadente",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Purple Hydrangea": {
@@ -3265,9 +3319,9 @@
       "revisado": false
     },
     "Rainbow Trout": {
-      "pt": "Truta-arco-íris",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Truta Arco-íris",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Ralph": {
@@ -3432,6 +3486,12 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Rich Soil": {
+      "pt": "Terra fértil",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Roasted Asparagus": {
       "pt": "Aspargos assados",
       "oficial": false,
@@ -3446,6 +3506,12 @@
     },
     "Root Beer": {
       "pt": "Root beer",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Ruby": {
+      "pt": "Rubi",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -3500,6 +3566,12 @@
     },
     "Sand": {
       "pt": "Areia",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Sapphire": {
+      "pt": "Safira",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false
@@ -3666,6 +3738,72 @@
       "fonte": "tradução não oficial",
       "revisado": false
     },
+    "Shiny Amethyst": {
+      "pt": "Ametista brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Aquamarine": {
+      "pt": "Água-marinha brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Citrine": {
+      "pt": "Citrino brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Diamond": {
+      "pt": "Diamante brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Emerald": {
+      "pt": "Esmeralda brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Garnet": {
+      "pt": "Granada brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Peridot": {
+      "pt": "Peridoto brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Ruby": {
+      "pt": "Rubi brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Sapphire": {
+      "pt": "Safira brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Topaz": {
+      "pt": "Topázio brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Shiny Tourmaline": {
+      "pt": "Turmalina brilhante",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
     "Shrimp": {
       "pt": "Camarão",
       "oficial": true,
@@ -3722,8 +3860,8 @@
     },
     "Sole": {
       "pt": "Linguado",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Sole Meunière": {
@@ -3830,8 +3968,8 @@
     },
     "Squid": {
       "pt": "Lula",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Squirrel": {
@@ -3968,8 +4106,8 @@
     },
     "Swordfish": {
       "pt": "Peixe-espada",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Tamagoyaki": {
@@ -4586,8 +4724,8 @@
     },
     "Tuna": {
       "pt": "Atum",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Tuna Burger": {
@@ -4795,9 +4933,9 @@
       "revisado": false
     },
     "Walleye": {
-      "pt": "Lúcio-perca",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Lucioperca Americana",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Walleye en Papillote": {
@@ -4957,9 +5095,9 @@
       "revisado": false
     },
     "White Sturgeon": {
-      "pt": "Esturjão-branco",
-      "oficial": false,
-      "fonte": "tradução não oficial",
+      "pt": "Esturjão Branco",
+      "oficial": true,
+      "fonte": "wiki: Names in Other Languages (Por)",
       "revisado": false
     },
     "Wild Spring Egg": {
@@ -4994,6 +5132,12 @@
     },
     "Working Together": {
       "pt": "Trabalhando juntos",
+      "oficial": false,
+      "fonte": "tradução não oficial",
+      "revisado": false
+    },
+    "Wrought Iron": {
+      "pt": "Ferro forjado",
       "oficial": false,
       "fonte": "tradução não oficial",
       "revisado": false

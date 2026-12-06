@@ -522,3 +522,31 @@ a.celula-item:hover { color: var(--accent); }
 .card-bioma--foto .ordem { opacity: .5; }
 .cabecalho-bioma--foto { background: linear-gradient(90deg, var(--bg-2) 35%, color-mix(in srgb, var(--bg-2) 40%, transparent)), var(--foto) center / cover; }
 .personagem__avatar--foto { object-fit: cover; padding: 0; }
+
+.valor--varia { font-size: .85em; font-weight: 700; opacity: .8; }
+.sem-foto--linha { width: 48px; height: 48px; font-size: 1.2rem; flex-shrink: 0; }
+.selo--evento { background: var(--p-aurora); color: var(--p-cosmic); font-weight: 800; }
+
+/* ============ Chips de categoria e gaveta de filtros ============ */
+.chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 10px 0 4px; margin-bottom: 4px; -webkit-overflow-scrolling: touch; }
+.chips::-webkit-scrollbar { display: none; }
+.chips .chip { cursor: pointer; }
+.chips .chip[hidden] { display: none; }
+.icone-categoria { width: 18px; height: 18px; flex-shrink: 0; }
+.botao-filtros { display: none; }
+@media (min-width: 761px) {
+  .chips { flex-wrap: wrap; overflow: visible; }
+}
+@media (max-width: 760px) {
+  .botao-filtros {
+    display: inline-flex; align-items: center; gap: 8px; margin: 6px 0 10px;
+    font: inherit; font-weight: 800; font-size: .92rem; padding: 8px 16px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); cursor: pointer;
+  }
+  .botao-filtros svg { width: 18px; height: 18px; }
+  .botao-filtros[aria-expanded='true'] { border-color: var(--accent); color: var(--ink); }
+  .filtros[data-painel-filtros] { position: static; display: none; padding: 12px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); backdrop-filter: none; }
+  .filtros[data-painel-filtros].aberto { display: flex; }
+  .filtros[data-painel-filtros] .filtro-campo { max-width: none; }
+}
+.sem-foto .icone-categoria { width: 48%; height: 48%; }

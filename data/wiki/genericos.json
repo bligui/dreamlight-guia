@@ -1,14 +1,25 @@
 [
   {
-    "id": "peixe",
-    "nomeEn": "Fish",
-    "termo": "Any Fish",
-    "imagem": "genericos/peixe.webp",
+    "id": "especiaria",
+    "nomeEn": "Spices",
+    "termo": "Any Spices",
+    "imagem": null,
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
-      "url": "https://dreamlightvalleywiki.com/Category:Fish"
+      "url": "https://dreamlightvalleywiki.com/Category:Spices"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "grao",
+    "nomeEn": "Grains",
+    "termo": "Any Grains",
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Category:Grains"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "vegetal",
@@ -19,7 +30,7 @@
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Category:Vegetables"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "fruto-do-mar",
@@ -30,7 +41,29 @@
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Category:Seafood"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "peixe",
+    "nomeEn": "Fish",
+    "termo": "Any Fish",
+    "imagem": "genericos/peixe.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Category:Fish"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "adocante",
+    "nomeEn": "Sweets",
+    "termo": "Any Sweets",
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Category:Sweets"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "fruta",
@@ -41,6 +74,17 @@
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Category:Fruit"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "laticinio",
+    "nomeEn": "Dairy and Oil",
+    "termo": "Any Dairy and Oil",
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Category:Dairy%20and%20Oil"
+    },
+    "verificadoEm": "2026-12-06"
   }
 ]

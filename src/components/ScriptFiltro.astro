@@ -2,6 +2,7 @@
 // Filtro genérico para grades de cards.
 // Listas: <select data-filtro="categoria"> com <option value="">Todas</option> (valor vazio = todos)
 // Campos de lista nos cards (ex.: data-biomas="a b") combinam por "contém".
+// Botões: <div data-chips="categoria"> com <button data-valor="">Todas</button> e um botão por valor (data-tipo esconde fora da aba).
 // Ordenação: <select data-ordenar> com valores "campo:direção", ex.: "nome:az", "venda:mais", "energia:menos".
 // Cards sem o valor (campo vazio) vão sempre para o fim.
 ---
@@ -34,6 +35,26 @@
       estado[sel.dataset.filtro] = sel.value;
     });
 
+    // Botões (chips): <div data-chips="campo"><button data-valor="">Todas</button>...</div>
+    const grupos = [...raiz.querySelectorAll('[data-chips]')];
+    const marcar = (grupo, valor) => {
+      estado[grupo.dataset.chips] = valor;
+      grupo.querySelectorAll('[data-valor]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.valor === valor)));
+    };
+    grupos.forEach((g) => {
+      g.addEventListener('click', (ev) => { const b = ev.target.closest('[data-valor]'); if (b) { marcar(g, b.dataset.valor); aplicar(); } });
+      marcar(g, '');
+    });
+
+    // Celular: botão "Filtros e ordem" abre e fecha o painel com as listas.
+    const botaoPainel = raiz.querySelector('[data-abrir-filtros]');
+    const painel = raiz.querySelector('[data-painel-filtros]');
+    botaoPainel?.addEventListener('click', () => {
+      const aberto = botaoPainel.getAttribute('aria-expanded') !== 'true';
+      botaoPainel.setAttribute('aria-expanded', String(aberto));
+      painel?.classList.toggle('aberto', aberto);
+    });
+
     const ordenar = (valor) => {
       const [campo, dir] = valor.split(':');
       const num = (c) => (c.dataset[campo] === '' || c.dataset[campo] == null ? null : Number(c.dataset[campo]));
@@ -50,6 +71,10 @@
     const escolherAba = (aba) => {
       estado.tipo = aba.dataset.aba;
       abas.forEach((a) => a.setAttribute('aria-selected', String(a === aba)));
+      grupos.forEach((g) => {
+        g.querySelectorAll('[data-tipo]').forEach((b) => { b.hidden = b.dataset.tipo !== estado.tipo; });
+        if (g.querySelector(`[data-valor="${CSS.escape(estado[g.dataset.chips] || '')}"]`)?.hidden) marcar(g, '');
+      });
       raiz.querySelectorAll('option[data-tipo]').forEach((o) => {
         o.hidden = o.dataset.tipo !== estado.tipo;
         const sel = o.parentElement;

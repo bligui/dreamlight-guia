@@ -6,7 +6,7 @@ import SeloVerificado from '../components/SeloVerificado.astro';
 import BotaoReportar from '../components/BotaoReportar.astro';
 import BotoesPessoais from '../components/BotoesPessoais.astro';
 import { url, urlImagem } from '../lib/config.js';
-import { bichinhos, biomaPorId, itemPorId } from '../lib/dados.js';
+import { bichinhos, biomaPorId, itemPorId, rotaItem } from '../lib/dados.js';
 const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['qui', 'Qui'], ['sex', 'Sex'], ['sab', 'Sáb']];
 ---
 <Base titulo="Bichinhos" descricao="Bichinhos (companheiros) do jogo base de Disney Dreamlight Valley: bioma, horários e comida favorita.">
@@ -42,7 +42,7 @@ const DIAS = [['dom', 'Dom'], ['seg', 'Seg'], ['ter', 'Ter'], ['qua', 'Qua'], ['
               {b.alimentacoesMin && <p style="margin:0;color:var(--ink-2);font-size:.95rem">Alimente pelo menos {b.alimentacoesMin} vezes para virar companheiro.</p>}
             </div>
             {b.comidaFavorita && (
-              <a class="favorita" href={fav ? url(`itens/${fav.id}/`) : undefined}>
+              <a class="favorita" href={fav ? url(rotaItem(fav.id)) : undefined}>
                 {fav?.imagem && <img src={urlImagem(fav.imagem)} alt="" width="56" height="56" loading="lazy" />}
                 <span><small>Comida favorita</small><strong>{b.comidaFavorita.nome.pt}</strong></span>
               </a>

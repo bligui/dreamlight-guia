@@ -1,0 +1,56 @@
+---
+// "Agora no Vale": bichinhos que aparecem neste momento, pelo relógio do aparelho (o jogo usa a hora local).
+import Icone from './Icone.astro';
+import { bichinhos, biomaPorId } from '../lib/dados.js';
+import { url, urlImagem } from '../lib/config.js';
+const lista = bichinhos.flatMap((b) => b.variantes.filter((v) => v.agenda).map((v) => ({
+  n: v.nome.pt, b: b.biomas.map((id) => biomaPorId[id]?.nome.pt).filter(Boolean).join(', '),
+  c: v.comidaFavorita?.pt || b.comidaFavorita?.nome.pt || '', i: v.imagem ? urlImagem(v.imagem) : null, a: v.agenda,
+})));
+---
+<section class="secao agora" data-agora data-lista={JSON.stringify(lista)}>
+  <div class="secao__topo"><h2><Icone nome="relogio" /> Agora no Vale</h2><a href={url('bichinhos/')}>Todos os bichinhos →</a></div>
+  <p class="agora__quando" data-agora-quando>Bichinhos raros que aparecem agora, pela hora do seu aparelho.</p>
+  <div class="agora__grade" data-agora-grade></div>
+  <p class="nota-conferir">O jogo usa a hora do seu console ou computador. Variantes raras só aparecem nos dias e horários marcados; as comuns aparecem sempre.</p>
+</section>
+
+<script>
+  const DIAS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'];
+  const NOMES = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+  const dentro = (faixa, h) => {
+    if (!faixa) return false;
+    if (/dia todo/i.test(faixa)) return true;
+    const m = faixa.match(/(\d+)h\D+(\d+)h/);
+    if (!m) return false;
+    const ini = Number(m[1]), fim = Number(m[2]) || 24;
+    return ini <= fim ? h >= ini && h < fim : h >= ini || h < fim;
+  };
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  document.querySelectorAll('[data-agora]').forEach((raiz) => {
+    const lista = JSON.parse(raiz.dataset.lista);
+    const desenhar = () => {
+      const agora = new Date(), dia = DIAS[agora.getDay()], h = agora.getHours();
+      const ja = lista.filter((x) => dentro(x.a[dia], h));
+      const hora = agora.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+      raiz.querySelector('[data-agora-quando]').textContent = `${NOMES[agora.getDay()]}, ${hora}: ${ja.length} variante(s) de bichinho aparecendo agora.`;
+      raiz.querySelector('[data-agora-grade]').innerHTML = ja.length
+        ? ja.map((x) => `<div class="agora__item">${x.i ? `<img src="${esc(x.i)}" alt="" width="48" height="48" loading="lazy">` : '<span class="sem-foto sem-foto--linha" aria-hidden="true">•</span>'}<div><strong>${esc(x.n)}</strong><span>${esc(x.b)}${x.c ? ` · gosta de ${esc(x.c)}` : ''}</span></div></div>`).join('')
+        : '<p>Nenhuma variante rara neste horário. Volte mais tarde!</p>';
+    };
+    desenhar();
+    setInterval(desenhar, 60000);
+  });
+</script>
+
+<style>
+  .agora h2 { display: inline-flex; align-items: center; gap: 8px; }
+  .agora h2 :global(svg) { width: 22px; height: 22px; }
+  .agora__quando { color: var(--ink-2); margin: 0 0 10px; }
+  .agora__quando::first-letter { text-transform: uppercase; }
+  .agora__grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+  .agora__grade :global(.agora__item) { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); }
+  .agora__grade :global(.agora__item img) { width: 48px; height: 48px; object-fit: contain; }
+  .agora__grade :global(.agora__item div) { display: flex; flex-direction: column; min-width: 0; }
+  .agora__grade :global(.agora__item span) { font-size: .85rem; color: var(--ink-2); }
+</style>

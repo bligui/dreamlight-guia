@@ -2,12 +2,12 @@
 import Base from '../layouts/Base.astro';
 import Icone from '../components/Icone.astro';
 import { url, urlImagem } from '../lib/config.js';
-import { itens, receitas, bichinhos, personagens } from '../lib/dados.js';
+import { itens, receitas, bichinhos, personagens, rotaItem, rotaReceita } from '../lib/dados.js';
 
 // Tudo que pode ser favoritado ou marcado, com nome, link e imagem.
 const catalogo = {};
-for (const i of itens) catalogo[`item:${i.id}`] = { n: i.nome.pt, u: url(`itens/${i.id}/`), img: i.imagem && urlImagem(i.imagem), g: 'item' };
-for (const r of receitas) catalogo[`receita:${r.id}`] = { n: r.nome.pt, u: url(`receitas/${r.id}/`), img: r.imagem && urlImagem(r.imagem), g: 'receita' };
+for (const i of itens) catalogo[`item:${i.id}`] = { n: i.nome.pt, u: url(rotaItem(i.id)), img: i.imagem && urlImagem(i.imagem), g: 'item' };
+for (const r of receitas) catalogo[`receita:${r.id}`] = { n: r.nome.pt, u: url(rotaReceita(r.id)), img: r.imagem && urlImagem(r.imagem), g: 'receita' };
 for (const b of bichinhos) {
   catalogo[`bichinho:${b.id}`] = { n: b.nome.pt, u: url(`bichinhos/#${b.id}`), img: b.imagem && urlImagem(b.imagem), g: 'bichinho' };
   for (const v of b.variantes) catalogo[`bichinho:${v.id}`] = { n: v.nome.pt, u: url(`bichinhos/#${b.id}`), img: v.imagem && urlImagem(v.imagem), g: 'cor' };

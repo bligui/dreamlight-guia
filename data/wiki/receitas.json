@@ -1,5 +1,46 @@
 [
   {
+    "id": "my-hero-cookie",
+    "nomeEn": "\"My Hero\" Cookie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 679,
+    "precoVenda": 294,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Sweets",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/my-hero-cookie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/%22My_Hero%22_Cookie",
+      "revisao": 174925,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
     "id": "apple-pie",
     "nomeEn": "Apple Pie",
     "categoria": "sobremesa",
@@ -38,7 +79,717 @@
       "revisao": 134565,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "apple-sorbet",
+    "nomeEn": "Apple Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1077,
+    "precoVenda": 271,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/apple-sorbet.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Apple_Sorbet",
+      "revisao": 134567,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "apple-cider-glazed-salmon",
+    "nomeEn": "Apple-Cider-Glazed Salmon",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1572,
+    "precoVenda": 271,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "salmon",
+        "nomeEn": "Salmon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/apple-cider-glazed-salmon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Apple-Cider-Glazed_Salmon",
+      "revisao": 134569,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "arendellian-pickled-herring",
+    "nomeEn": "Arendellian Pickled Herring",
+    "categoria": "entrada",
+    "estrelas": 5,
+    "energia": 1962,
+    "precoVenda": 532,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "herring",
+        "nomeEn": "Herring",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/arendellian-pickled-herring.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Arendellian_Pickled_Herring",
+      "revisao": 134583,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "auroras-cake",
+    "nomeEn": "Aurora's Cake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1572,
+    "precoVenda": 767,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/auroras-cake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Aurora's_Cake",
+      "revisao": 134617,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "baked-carp",
+    "nomeEn": "Baked Carp",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 1894,
+    "precoVenda": 767,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "carp",
+        "nomeEn": "Carp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/baked-carp.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Baked_Carp",
+      "revisao": 134637,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "banana-ice-cream",
+    "nomeEn": "Banana Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1884,
+    "precoVenda": 641,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "banana",
+        "nomeEn": "Banana",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/banana-ice-cream.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Banana_Ice_Cream",
+      "revisao": 134645,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "banana-pie",
+    "nomeEn": "Banana Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1227,
+    "precoVenda": 308,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "banana",
+        "nomeEn": "Banana",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/banana-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Banana_Pie",
+      "revisao": 134646,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "banana-split",
+    "nomeEn": "Banana Split",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2074,
+    "precoVenda": 714,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "banana",
+        "nomeEn": "Banana",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Sweets",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/banana-split.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Banana_Split",
+      "revisao": 134647,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "basil-omelet",
+    "nomeEn": "Basil Omelet",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 2035,
+    "precoVenda": 1020,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/basil-omelet.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Basil_Omelet",
+      "revisao": 137255,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "beignets",
+    "nomeEn": "Beignets",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 912,
+    "precoVenda": 524,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/beignets.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Beignets",
+      "revisao": 137298,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "bell-pepper-puffs",
+    "nomeEn": "Bell Pepper Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1272,
+    "precoVenda": 606,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "bell-pepper",
+        "nomeEn": "Bell Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/bell-pepper-puffs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Bell_Pepper_Puffs",
+      "revisao": 137300,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "berry-salad",
+    "nomeEn": "Berry Salad",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 2255,
+    "precoVenda": 139,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "gooseberry",
+        "nomeEn": "Gooseberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/berry-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Berry_Salad",
+      "revisao": 137305,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "birthday-cake",
+    "nomeEn": "Birthday Cake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2310,
+    "precoVenda": 749,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/birthday-cake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Birthday_Cake",
+      "revisao": 137323,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "biscuits",
+    "nomeEn": "Biscuits",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 679,
+    "precoVenda": 294,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/biscuits.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Biscuits",
+      "revisao": 137326,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "blueberry-pie",
+    "nomeEn": "Blueberry Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1227,
+    "precoVenda": 308,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/blueberry-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Blueberry_Pie",
+      "revisao": 137536,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "boba-tea",
+    "nomeEn": "Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 714,
+    "precoVenda": 323,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/boba-tea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Boba_Tea",
+      "revisao": 176601,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "bouillabaisse",
@@ -85,7 +836,306 @@
       "revisao": 168328,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "brandade-de-morue",
+    "nomeEn": "Brandade de Morue",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 2336,
+    "precoVenda": 757,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cod",
+        "nomeEn": "Cod",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/brandade-de-morue.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Brandade_de_Morue",
+      "revisao": 137566,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "bunuelos",
+    "nomeEn": "Buñuelos",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1881,
+    "precoVenda": 948,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/bunuelos.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Bu%C3%B1uelos",
+      "revisao": 137621,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "candy",
+    "nomeEn": "Candy",
+    "categoria": "sobremesa",
+    "estrelas": 1,
+    "energia": 123,
+    "precoVenda": 22,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Sweets",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/candy.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Candy",
+      "revisao": 143455,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cannoli",
+    "nomeEn": "Cannoli",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1482,
+    "precoVenda": 678,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cannoli.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cannoli",
+      "revisao": 145855,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "caramel-apples",
+    "nomeEn": "Caramel Apples",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 638,
+    "precoVenda": 56,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/caramel-apples.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Caramel_Apples",
+      "revisao": 137658,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "carp-salad",
+    "nomeEn": "Carp Salad",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 2310,
+    "precoVenda": 617,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "carp",
+        "nomeEn": "Carp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/carp-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Carp_Salad",
+      "revisao": 137669,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "carrot-cake",
+    "nomeEn": "Carrot Cake",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 908,
+    "precoVenda": 427,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "carrot",
+        "nomeEn": "Carrot",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/carrot-cake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Carrot_Cake",
+      "revisao": 137702,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "cheese-platter",
@@ -114,7 +1164,582 @@
       "revisao": 137749,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cheesecake",
+    "nomeEn": "Cheesecake",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 725,
+    "precoVenda": 314,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cheesecake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cheesecake",
+      "revisao": 137752,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cheesy-crispy-baked-cod",
+    "nomeEn": "Cheesy Crispy Baked Cod",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 840,
+    "precoVenda": 303,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cod",
+        "nomeEn": "Cod",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cheesy-crispy-baked-cod.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cheesy_Crispy_Baked_Cod",
+      "revisao": 137753,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cherry-pie",
+    "nomeEn": "Cherry Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1497,
+    "precoVenda": 326,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cherry",
+        "nomeEn": "Cherry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/cherry-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cherry_Pie",
+      "revisao": 137756,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cheshire-cat-tail-2",
+    "nomeEn": "Cheshire Cat Tail (2)",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1655,
+    "precoVenda": 418,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cheshire_Cat_Tail_(2)",
+      "revisao": 137758,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "chili-pepper-puffs",
+    "nomeEn": "Chili Pepper Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1382,
+    "precoVenda": 669,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chili-pepper-puffs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Chili_Pepper_Puffs",
+      "revisao": 137770,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "chocolate-chip-cookies",
+    "nomeEn": "Chocolate Chip Cookies",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1569,
+    "precoVenda": 373,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chocolate-chip-cookies.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Chocolate_Chip_Cookies",
+      "revisao": 137775,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "chocolate-ice-cream",
+    "nomeEn": "Chocolate Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2074,
+    "precoVenda": 655,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chocolate-ice-cream.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Chocolate_Ice_Cream",
+      "revisao": 137776,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "chocolate-waffles",
+    "nomeEn": "Chocolate Waffles",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2223,
+    "precoVenda": 735,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chocolate-waffles.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Chocolate_Waffles",
+      "revisao": 137778,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "chowder",
+    "nomeEn": "Chowder",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1186,
+    "precoVenda": 547,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chowder.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Chowder",
+      "revisao": 137779,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "chrysanthemum-tea",
+    "nomeEn": "Chrysanthemum Tea",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 687,
+    "precoVenda": 69,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "chrysanthemum-tea-leaves",
+        "nomeEn": "Chrysanthemum Tea Leaves",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/chrysanthemum-tea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Chrysanthemum_Tea",
+      "revisao": 137783,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "coconut-boba-tea",
+    "nomeEn": "Coconut Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1653,
+    "precoVenda": 406,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/coconut-boba-tea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Coconut_Boba_Tea",
+      "revisao": 176604,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "coconut-cake",
+    "nomeEn": "Coconut Cake",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1750,
+    "precoVenda": 424,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/coconut-cake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Coconut_Cake",
+      "revisao": 137837,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "coconut-ice-cream",
+    "nomeEn": "Coconut Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2169,
+    "precoVenda": 661,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/coconut-ice-cream.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Coconut_Ice_Cream",
+      "revisao": 137839,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "coffee",
@@ -143,7 +1768,517 @@
       "revisao": 137843,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "crackers",
+    "nomeEn": "Crackers",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 80,
+    "precoVenda": 2,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "grao",
+        "nomeEn": "Grains",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/crackers.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Crackers",
+      "revisao": 166546,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "creamy-garlic-scallops",
+    "nomeEn": "Creamy Garlic Scallops",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1844,
+    "precoVenda": 484,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "scallop",
+        "nomeEn": "Scallop",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/creamy-garlic-scallops.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Creamy_Garlic_Scallops",
+      "revisao": 144169,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "creamy-soup",
+    "nomeEn": "Creamy Soup",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1005,
+    "precoVenda": 568,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/creamy-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Creamy_Soup",
+      "revisao": 137939,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "crepe",
+    "nomeEn": "Crepe",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1624,
+    "precoVenda": 753,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/crepe.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Crepe",
+      "revisao": 144041,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "crispy-baked-cod",
+    "nomeEn": "Crispy Baked Cod",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 337,
+    "precoVenda": 47,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cod",
+        "nomeEn": "Cod",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/crispy-baked-cod.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Crispy_Baked_Cod",
+      "revisao": 137946,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "crudites",
+    "nomeEn": "Crudités",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 83,
+    "precoVenda": 26,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/crudites.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Crudit%C3%A9s",
+      "revisao": 137954,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "dream-fizz",
+    "nomeEn": "Dream Fizz",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1550,
+    "precoVenda": 316,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/dream-fizz.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Dream_Fizz",
+      "revisao": 153041,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "dream-ice-cream",
+    "nomeEn": "Dream Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1976,
+    "precoVenda": 588,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/dream-ice-cream.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Dream_Ice_Cream",
+      "revisao": 138087,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "eggplant-puffs",
+    "nomeEn": "Eggplant Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1941,
+    "precoVenda": 991,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "eggplant",
+        "nomeEn": "Eggplant",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/eggplant-puffs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Eggplant_Puffs",
+      "revisao": 138134,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fish-n-chips",
+    "nomeEn": "Fish 'n' Chips",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 697,
+    "precoVenda": 356,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-n-chips.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_'n'_Chips",
+      "revisao": 138263,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fish-creole",
+    "nomeEn": "Fish Creole",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 822,
+    "precoVenda": 225,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-creole.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_Creole",
+      "revisao": 138264,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fish-pasta",
+    "nomeEn": "Fish Pasta",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1282,
+    "precoVenda": 424,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-pasta.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_Pasta",
+      "revisao": 138265,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "fish-pie",
@@ -184,7 +2319,329 @@
       "revisao": 138266,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fish-risotto",
+    "nomeEn": "Fish Risotto",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 939,
+    "precoVenda": 352,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-risotto.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_Risotto",
+      "revisao": 138267,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fish-salad",
+    "nomeEn": "Fish Salad",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1140,
+    "precoVenda": 58,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_Salad",
+      "revisao": 138268,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fish-sandwich",
+    "nomeEn": "Fish Sandwich",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 337,
+    "precoVenda": 3,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-sandwich.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_Sandwich",
+      "revisao": 138269,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fish-soup",
+    "nomeEn": "Fish Soup",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 978,
+    "precoVenda": 334,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_Soup",
+      "revisao": 138270,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fish-steak",
+    "nomeEn": "Fish Steak",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 537,
+    "precoVenda": 101,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-steak.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_Steak",
+      "revisao": 138271,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fish-tacos",
+    "nomeEn": "Fish Tacos",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1171,
+    "precoVenda": 412,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fish-tacos.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fish_Tacos",
+      "revisao": 138272,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "french-fries",
+    "nomeEn": "French Fries",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 342,
+    "precoVenda": 304,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/french-fries.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/French_Fries",
+      "revisao": 150395,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fruit-pie",
+    "nomeEn": "Fruit Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 634,
+    "precoVenda": 280,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fruit-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fruit_Pie",
+      "revisao": 138388,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "fruit-salad",
@@ -213,7 +2670,459 @@
       "revisao": 138389,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fruit-sorbet",
+    "nomeEn": "Fruit Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 467,
+    "precoVenda": 206,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fruit-sorbet.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fruit_Sorbet",
+      "revisao": 138390,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fruitcake",
+    "nomeEn": "Fruitcake",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 203,
+    "precoVenda": 42,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 3
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fruitcake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fruitcake",
+      "revisao": 138391,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fugu-sushi",
+    "nomeEn": "Fugu Sushi",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 3261,
+    "precoVenda": 1373,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "fugu",
+        "nomeEn": "Fugu",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/fugu-sushi.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fugu_Sushi",
+      "revisao": 138397,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "garlic-chocolate-tart",
+    "nomeEn": "Garlic Chocolate Tart",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2458,
+    "precoVenda": 783,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/garlic-chocolate-tart.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Garlic_Chocolate_Tart",
+      "revisao": 138455,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "gazpacho",
+    "nomeEn": "Gazpacho",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 688,
+    "precoVenda": 548,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cucumber",
+        "nomeEn": "Cucumber",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gazpacho.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Gazpacho",
+      "revisao": 145810,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "ghostly-fish-steak",
+    "nomeEn": "Ghostly Fish Steak",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 3282,
+    "precoVenda": 3596,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "here-and-there-fish",
+        "nomeEn": "Here and There Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "asparagus",
+        "nomeEn": "Asparagus",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "bell-pepper",
+        "nomeEn": "Bell Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "oregano",
+        "nomeEn": "Oregano",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/ghostly-fish-steak.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Ghostly_Fish_Steak",
+      "revisao": 182729,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "gingerbread-house",
+    "nomeEn": "Gingerbread House",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1460,
+    "precoVenda": 545,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gingerbread-house.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Gingerbread_House",
+      "revisao": 138676,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "gooseberry-boba-tea",
+    "nomeEn": "Gooseberry Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1833,
+    "precoVenda": 418,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "gooseberry",
+        "nomeEn": "Gooseberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gooseberry-boba-tea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Gooseberry_Boba_Tea",
+      "revisao": 176605,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "gray-stuff",
+    "nomeEn": "Gray Stuff",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 976,
+    "precoVenda": 87,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "laticinio",
+        "nomeEn": "Dairy and Oil",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gray-stuff.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Gray_Stuff",
+      "revisao": 145833,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "greek-pizza",
+    "nomeEn": "Greek Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1012,
+    "precoVenda": 622,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/greek-pizza.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Greek_Pizza",
+      "revisao": 168279,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "green-salad",
@@ -248,7 +3157,7 @@
       "revisao": 138833,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "grilled-fish",
@@ -256,7 +3165,7 @@
     "categoria": "prato-principal",
     "estrelas": 1,
     "energia": 290,
-    "precoVenda": 1,
+    "precoVenda": 30,
     "ingredientes": [
       {
         "tipo": "generico",
@@ -277,7 +3186,1969 @@
       "revisao": 138851,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "grilled-fish-entree",
+    "nomeEn": "Grilled Fish Entree",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 340,
+    "precoVenda": 11,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/grilled-fish-entree.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Grilled_Fish_Entree",
+      "revisao": 138852,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "grilled-vegetables",
+    "nomeEn": "Grilled Vegetables",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 83,
+    "precoVenda": 9,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/grilled-vegetables.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Grilled_Vegetables",
+      "revisao": 138854,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "grilled-veggie-platter",
+    "nomeEn": "Grilled Veggie Platter",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 161,
+    "precoVenda": 33,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 3
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/grilled-veggie-platter.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Grilled_Veggie_Platter",
+      "revisao": 138855,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "gumbo",
+    "nomeEn": "Gumbo",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 2226,
+    "precoVenda": 1093,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "okra",
+        "nomeEn": "Okra",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "shrimp",
+        "nomeEn": "Shrimp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/gumbo.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Gumbo",
+      "revisao": 138863,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "halloween-gingerbread-cookies",
+    "nomeEn": "Halloween Gingerbread Cookies",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 735,
+    "precoVenda": 1001,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "pumpkin",
+        "nomeEn": "Pumpkin",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/halloween-gingerbread-cookies.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Halloween_Gingerbread_Cookies",
+      "revisao": 138892,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "hard-boiled-eggs",
+    "nomeEn": "Hard-Boiled Eggs",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 578,
+    "precoVenda": 264,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/hard-boiled-eggs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Hard-Boiled_Eggs",
+      "revisao": 138912,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "hearty-salad",
+    "nomeEn": "Hearty Salad",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 224,
+    "precoVenda": 33,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 2
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/hearty-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Hearty_Salad",
+      "revisao": 138936,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "hors-doeuvres",
+    "nomeEn": "Hors d'Oeuvres",
+    "categoria": "prato-principal",
+    "estrelas": 1,
+    "energia": 90,
+    "precoVenda": 18,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/hors-doeuvres.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Hors_d'Oeuvres",
+      "revisao": 138973,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "hot-cocoa",
+    "nomeEn": "Hot Cocoa",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1563,
+    "precoVenda": 401,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/hot-cocoa.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Hot_Cocoa",
+      "revisao": 138974,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "ice-cream",
+    "nomeEn": "Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1158,
+    "precoVenda": 558,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/ice-cream.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Ice_Cream",
+      "revisao": 143680,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "jam-waffles",
+    "nomeEn": "Jam Waffles",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1407,
+    "precoVenda": 691,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/jam-waffles.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Jam_Waffles",
+      "revisao": 139267,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "jasmine-tea",
+    "nomeEn": "Jasmine Tea",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 170,
+    "precoVenda": 56,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "jasmine-tea-leaves",
+        "nomeEn": "Jasmine Tea Leaves",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/jasmine-tea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Jasmine_Tea",
+      "revisao": 139269,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "joyful-meal",
+    "nomeEn": "Joyful Meal",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1938,
+    "precoVenda": 120,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "banana",
+        "nomeEn": "Banana",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/joyful-meal.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Joyful_Meal",
+      "revisao": 134792,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "kappa-maki",
+    "nomeEn": "Kappa Maki",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 462,
+    "precoVenda": 335,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cucumber",
+        "nomeEn": "Cucumber",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/kappa-maki.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Kappa_Maki",
+      "revisao": 139285,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "kronks-spinach-puffs",
+    "nomeEn": "Kronk's Spinach Puffs",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 750,
+    "precoVenda": 461,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "spinach",
+        "nomeEn": "Spinach",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/kronks-spinach-puffs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Kronk's_Spinach_Puffs",
+      "revisao": 139301,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "lancetfish-paella",
+    "nomeEn": "Lancetfish Paella",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 4550,
+    "precoVenda": 1653,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lancetfish",
+        "nomeEn": "Lancetfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "shrimp",
+        "nomeEn": "Shrimp",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/lancetfish-paella.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Lancetfish_Paella",
+      "revisao": 166543,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "large-seafood-platter",
+    "nomeEn": "Large Seafood Platter",
+    "categoria": "entrada",
+    "estrelas": 5,
+    "energia": 1810,
+    "precoVenda": 56,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 4
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/large-seafood-platter.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Large_Seafood_Platter",
+      "revisao": 139403,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "latkes",
+    "nomeEn": "Latkes",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1280,
+    "precoVenda": 937,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/latkes.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Latkes",
+      "revisao": 139424,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "latte",
+    "nomeEn": "Latte",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 1358,
+    "precoVenda": 345,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "coffee-bean",
+        "nomeEn": "Coffee Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/latte.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Latte",
+      "revisao": 139425,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "leek-soup",
+    "nomeEn": "Leek Soup",
+    "categoria": "prato-principal",
+    "estrelas": 1,
+    "energia": 414,
+    "precoVenda": 370,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "leek",
+        "nomeEn": "Leek",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/leek-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Leek_Soup",
+      "revisao": 145834,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "lemon-garlic-swordfish",
+    "nomeEn": "Lemon Garlic Swordfish",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 3713,
+    "precoVenda": 1096,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "swordfish",
+        "nomeEn": "Swordfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/lemon-garlic-swordfish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Lemon_Garlic_Swordfish",
+      "revisao": 139470,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "lemon-sorbet",
+    "nomeEn": "Lemon Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 1112,
+    "precoVenda": 237,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/lemon-sorbet.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Lemon_Sorbet",
+      "revisao": 150391,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "lioness-feast",
+    "nomeEn": "Lioness Feast",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 2368,
+    "precoVenda": 3153,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "oregano",
+        "nomeEn": "Oregano",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "here-and-there-fish",
+        "nomeEn": "Here and There Fish",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/lioness-feast.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Lioness_Feast",
+      "revisao": 182727,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "lobster-roll",
+    "nomeEn": "Lobster Roll",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 4928,
+    "precoVenda": 1959,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lobster",
+        "nomeEn": "Lobster",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/lobster-roll.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Lobster_Roll",
+      "revisao": 168338,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "maguro-sushi",
+    "nomeEn": "Maguro Sushi",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1206,
+    "precoVenda": 338,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tuna",
+        "nomeEn": "Tuna",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/maguro-sushi.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Maguro_Sushi",
+      "revisao": 139590,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "maki",
+    "nomeEn": "Maki",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 471,
+    "precoVenda": 114,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/maki.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Maki",
+      "revisao": 139597,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "margherita-pizza",
+    "nomeEn": "Margherita Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 685,
+    "precoVenda": 328,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/margherita-pizza.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Margherita_Pizza",
+      "revisao": 139614,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "marvelous-jam",
+    "nomeEn": "Marvelous Jam",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 932,
+    "precoVenda": 54,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/marvelous-jam.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Marvelous_Jam",
+      "revisao": 139618,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mediterranean-salad",
+    "nomeEn": "Mediterranean Salad",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 836,
+    "precoVenda": 597,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cucumber",
+        "nomeEn": "Cucumber",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mediterranean-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mediterranean_Salad",
+      "revisao": 139630,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "meringue-pie",
+    "nomeEn": "Meringue Pie",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2014,
+    "precoVenda": 667,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/meringue-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Meringue_Pie",
+      "revisao": 139653,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mermaid-cupcake",
+    "nomeEn": "Mermaid Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1690,
+    "precoVenda": 785,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "scallop",
+        "nomeEn": "Scallop",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mermaid-cupcake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mermaid_Cupcake",
+      "revisao": 139657,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "minnie-cupcake",
+    "nomeEn": "Minnie Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2040,
+    "precoVenda": 745,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "apple",
+        "nomeEn": "Apple",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/minnie-cupcake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Minnie_Cupcake",
+      "revisao": 139866,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "minnies-gingerbread-cookies",
+    "nomeEn": "Minnie's Gingerbread Cookies",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 379,
+    "precoVenda": 67,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/minnies-gingerbread-cookies.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Minnie's_Gingerbread_Cookies",
+      "revisao": 139869,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mint-boba-tea",
+    "nomeEn": "Mint Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1032,
+    "precoVenda": 418,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mint-boba-tea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mint_Boba_Tea",
+      "revisao": 176606,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mint-candy",
+    "nomeEn": "Mint Candy",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 391,
+    "precoVenda": 89,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mint-candy.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mint_Candy",
+      "revisao": 139872,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mint-chocolate",
+    "nomeEn": "Mint Chocolate",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1827,
+    "precoVenda": 445,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mint-chocolate.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mint_Chocolate",
+      "revisao": 139873,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mint-sorbet",
+    "nomeEn": "Mint Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 695,
+    "precoVenda": 260,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mint-sorbet.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mint_Sorbet",
+      "revisao": 150401,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mocha",
+    "nomeEn": "Mocha",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 2246,
+    "precoVenda": 425,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "coffee-bean",
+        "nomeEn": "Coffee Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mocha.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mocha",
+      "revisao": 139887,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mushroom-pizza",
+    "nomeEn": "Mushroom Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 837,
+    "precoVenda": 351,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mushroom-pizza.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mushroom_Pizza",
+      "revisao": 139943,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mushus-congee",
+    "nomeEn": "Mushu's Congee",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1658,
+    "precoVenda": 657,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/mushus-congee.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mushu's_Congee",
+      "revisao": 139944,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "nachos",
+    "nomeEn": "Nachos",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 842,
+    "precoVenda": 383,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/nachos.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Nachos",
+      "revisao": 139988,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "okra-soup",
+    "nomeEn": "Okra Soup",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 99,
+    "precoVenda": 136,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "okra",
+        "nomeEn": "Okra",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/okra-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Okra_Soup",
+      "revisao": 140059,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "omelet",
+    "nomeEn": "Omelet",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1751,
+    "precoVenda": 882,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/omelet.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Omelet",
+      "revisao": 140074,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "onion-puffs",
+    "nomeEn": "Onion Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1392,
+    "precoVenda": 798,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/onion-puffs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Onion_Puffs",
+      "revisao": 140077,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "oolong-tea",
+    "nomeEn": "Oolong Tea",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 559,
+    "precoVenda": 59,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "oolong-tea-leaves",
+        "nomeEn": "Oolong Tea Leaves",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/oolong-tea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Oolong_Tea",
+      "revisao": 140081,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "oyster-platter",
+    "nomeEn": "Oyster Platter",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 1155,
+    "precoVenda": 107,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "oyster",
+        "nomeEn": "Oyster",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/oyster-platter.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Oyster_Platter",
+      "revisao": 140159,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pan-fried-angler-fish",
+    "nomeEn": "Pan-Fried Angler Fish",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 4194,
+    "precoVenda": 2550,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "anglerfish",
+        "nomeEn": "Anglerfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "zucchini",
+        "nomeEn": "Zucchini",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pan-fried-angler-fish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pan-Fried_Angler_Fish",
+      "revisao": 140320,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pan-seared-bass-and-vegetables",
+    "nomeEn": "Pan-Seared Bass & Vegetables",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 394,
+    "precoVenda": 57,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "bass",
+        "nomeEn": "Bass",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pan-seared-bass-and-vegetables.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pan-Seared_Bass_&_Vegetables",
+      "revisao": 140321,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "pan-seared-tilapia-and-vegetables",
@@ -312,7 +5183,1454 @@
       "revisao": 140322,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pasta",
+    "nomeEn": "Pasta",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 117,
+    "precoVenda": 30,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pasta.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pasta",
+      "revisao": 161030,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pasteis-de-nata",
+    "nomeEn": "Pastéis de Nata",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1645,
+    "precoVenda": 774,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pasteis-de-nata.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Past%C3%A9is_de_Nata",
+      "revisao": 140345,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pastry-cream-and-fruits",
+    "nomeEn": "Pastry Cream and Fruits",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 958,
+    "precoVenda": 440,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 3
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pastry-cream-and-fruits.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pastry_Cream_and_Fruits",
+      "revisao": 144042,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pawpsicle",
+    "nomeEn": "Pawpsicle",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 574,
+    "precoVenda": 248,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pawpsicle.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pawpsicle",
+      "revisao": 140347,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "peanut-butter-sandwich",
+    "nomeEn": "Peanut Butter Sandwich",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 592,
+    "precoVenda": 262,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "peanut",
+        "nomeEn": "Peanut",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/peanut-butter-sandwich.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Peanut_Butter_Sandwich",
+      "revisao": 140351,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "peanut-butter-waffles",
+    "nomeEn": "Peanut Butter Waffles",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1938,
+    "precoVenda": 978,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "peanut",
+        "nomeEn": "Peanut",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/peanut-butter-waffles.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Peanut_Butter_Waffles",
+      "revisao": 140352,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "peppermint-tea",
+    "nomeEn": "Peppermint Tea",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 993,
+    "precoVenda": 107,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "mint",
+        "nomeEn": "Mint",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/peppermint-tea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Peppermint_Tea",
+      "revisao": 143767,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pesto-with-linguine",
+    "nomeEn": "Pesto with Linguine",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1063,
+    "precoVenda": 438,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "oregano",
+        "nomeEn": "Oregano",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pesto-with-linguine.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pesto_with_Linguine",
+      "revisao": 140370,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pickled-herring",
+    "nomeEn": "Pickled Herring",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1609,
+    "precoVenda": 423,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "herring",
+        "nomeEn": "Herring",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pickled-herring.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pickled_Herring",
+      "revisao": 140384,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pizza",
+    "nomeEn": "Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 607,
+    "precoVenda": 284,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pizza.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pizza",
+      "revisao": 140460,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "plain-snow-cones",
+    "nomeEn": "Plain Snow Cones",
+    "categoria": "sobremesa",
+    "estrelas": 1,
+    "energia": 410,
+    "precoVenda": 180,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/plain-snow-cones.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Plain_Snow_Cones",
+      "revisao": 173328,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "poached-basil-butter-sturgeon",
+    "nomeEn": "Poached Basil-Butter Sturgeon",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 4961,
+    "precoVenda": 2284,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "white-sturgeon",
+        "nomeEn": "White Sturgeon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/poached-basil-butter-sturgeon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Poached_Basil-Butter_Sturgeon",
+      "revisao": 140478,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "potato-leek-soup",
+    "nomeEn": "Potato Leek Soup",
+    "categoria": "entrada",
+    "estrelas": 5,
+    "energia": 1984,
+    "precoVenda": 1415,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "leek",
+        "nomeEn": "Leek",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/potato-leek-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Potato_Leek_Soup",
+      "revisao": 140493,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "potato-puffs",
+    "nomeEn": "Potato Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1333,
+    "precoVenda": 736,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/potato-puffs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Potato_Puffs",
+      "revisao": 140494,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pottage",
+    "nomeEn": "Pottage",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 335,
+    "precoVenda": 208,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pottage.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pottage",
+      "revisao": 140497,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "poutine",
+    "nomeEn": "Poutine",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 845,
+    "precoVenda": 580,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/poutine.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Poutine",
+      "revisao": 140506,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "princess-aurora-raspberry-cupcake",
+    "nomeEn": "Princess Aurora Raspberry Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1990,
+    "precoVenda": 738,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/princess-aurora-raspberry-cupcake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Princess_Aurora_Raspberry_Cupcake",
+      "revisao": 140512,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pumpkin-puffs",
+    "nomeEn": "Pumpkin Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1466,
+    "precoVenda": 1489,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "pumpkin",
+        "nomeEn": "Pumpkin",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pumpkin-puffs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pumpkin_Puffs",
+      "revisao": 140529,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pumpkin-soup",
+    "nomeEn": "Pumpkin Soup",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1431,
+    "precoVenda": 1428,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "pumpkin",
+        "nomeEn": "Pumpkin",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/pumpkin-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pumpkin_Soup",
+      "revisao": 166539,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "puree",
+    "nomeEn": "Purée",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 230,
+    "precoVenda": 151,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/puree.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pur%C3%A9e",
+      "revisao": 140578,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "ranch-salad",
+    "nomeEn": "Ranch Salad",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 714,
+    "precoVenda": 396,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "bell-pepper",
+        "nomeEn": "Bell Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/ranch-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Ranch_Salad",
+      "revisao": 140817,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "raspberry-boba-tea",
+    "nomeEn": "Raspberry Boba Tea",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1248,
+    "precoVenda": 377,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/raspberry-boba-tea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Raspberry_Boba_Tea",
+      "revisao": 176607,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "ratatouille",
+    "nomeEn": "Ratatouille",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1432,
+    "precoVenda": 906,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "eggplant",
+        "nomeEn": "Eggplant",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "zucchini",
+        "nomeEn": "Zucchini",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/ratatouille.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Ratatouille",
+      "revisao": 140825,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "red-fruit-sorbet",
+    "nomeEn": "Red Fruit Sorbet",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2226,
+    "precoVenda": 359,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "raspberry",
+        "nomeEn": "Raspberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "gooseberry",
+        "nomeEn": "Gooseberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/red-fruit-sorbet.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Red_Fruit_Sorbet",
+      "revisao": 140882,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "red-velvet",
+    "nomeEn": "Red Velvet",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2458,
+    "precoVenda": 783,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/red-velvet.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Red_Velvet",
+      "revisao": 140922,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "roasted-asparagus",
+    "nomeEn": "Roasted Asparagus",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 221,
+    "precoVenda": 313,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "asparagus",
+        "nomeEn": "Asparagus",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "canola",
+        "nomeEn": "Canola",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/roasted-asparagus.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Roasted_Asparagus",
+      "revisao": 150394,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "root-beer",
+    "nomeEn": "Root Beer",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 690,
+    "precoVenda": 166,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/root-beer.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Root_Beer",
+      "revisao": 140995,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sake-maki",
+    "nomeEn": "Sake Maki",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1101,
+    "precoVenda": 323,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "salmon",
+        "nomeEn": "Salmon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sake-maki.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sake_Maki",
+      "revisao": 141121,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sake-sushi",
+    "nomeEn": "Sake Sushi",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 1000,
+    "precoVenda": 274,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "salmon",
+        "nomeEn": "Salmon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sake-sushi.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sake_Sushi",
+      "revisao": 141122,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "salad",
+    "nomeEn": "Salad",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 139,
+    "precoVenda": 9,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Salad",
+      "revisao": 141123,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sauteed-mushrooms",
+    "nomeEn": "Sautéed Mushrooms",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 712,
+    "precoVenda": 286,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sauteed-mushrooms.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Saut%C3%A9ed_Mushrooms",
+      "revisao": 141167,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "savory-fish",
+    "nomeEn": "Savory Fish",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 985,
+    "precoVenda": 43,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/savory-fish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Savory_Fish",
+      "revisao": 141174,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "scrambled-egg",
+    "nomeEn": "Scrambled Egg",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 1070,
+    "precoVenda": 520,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/scrambled-egg.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Scrambled_Egg",
+      "revisao": 141196,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "seafood-appetizer",
+    "nomeEn": "Seafood Appetizer",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 242,
+    "precoVenda": 1,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-appetizer.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Seafood_Appetizer",
+      "revisao": 166545,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "seafood-boil",
+    "nomeEn": "Seafood Boil",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 596,
+    "precoVenda": 236,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-boil.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Seafood_Boil",
+      "revisao": 141215,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "seafood-pasta",
@@ -353,6 +6671,2304 @@
       "revisao": 141216,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "seafood-pie",
+    "nomeEn": "Seafood Pie",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 813,
+    "precoVenda": 269,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Seafood_Pie",
+      "revisao": 166544,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "seafood-platter",
+    "nomeEn": "Seafood Platter",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 458,
+    "precoVenda": 2,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-platter.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Seafood_Platter",
+      "revisao": 141218,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "seafood-salad",
+    "nomeEn": "Seafood Salad",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 349,
+    "precoVenda": 11,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Seafood_Salad",
+      "revisao": 166541,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "seafood-soup",
+    "nomeEn": "Seafood Soup",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 340,
+    "precoVenda": 23,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seafood-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Seafood_Soup",
+      "revisao": 141220,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "seared-rainbow-trout",
+    "nomeEn": "Seared Rainbow Trout",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 889,
+    "precoVenda": 338,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "rainbow-trout",
+        "nomeEn": "Rainbow Trout",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/seared-rainbow-trout.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Seared_Rainbow_Trout",
+      "revisao": 141221,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sesame-balls",
+    "nomeEn": "Sesame Balls",
+    "categoria": "entrada",
+    "estrelas": 5,
+    "energia": 722,
+    "precoVenda": 322,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "soya",
+        "nomeEn": "Soya",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sesame-balls.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sesame_Balls",
+      "revisao": 141240,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shake",
+    "nomeEn": "Shake",
+    "categoria": "sobremesa",
+    "estrelas": 1,
+    "energia": 80,
+    "precoVenda": 7,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "laticinio",
+        "nomeEn": "Dairy and Oil",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/shake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shake",
+      "revisao": 141252,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "simple-fried-perch",
+    "nomeEn": "Simple Fried Perch",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 1317,
+    "precoVenda": 380,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "perch",
+        "nomeEn": "Perch",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/simple-fried-perch.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Simple_Fried_Perch",
+      "revisao": 141475,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "smoked-peanuts-and-anglerfish",
+    "nomeEn": "Smoked Peanuts and Anglerfish",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 3960,
+    "precoVenda": 2210,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "anglerfish",
+        "nomeEn": "Anglerfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "peanut",
+        "nomeEn": "Peanut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/smoked-peanuts-and-anglerfish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Smoked_Peanuts_and_Anglerfish",
+      "revisao": 141569,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "snow-whites-gooseberry-pie",
+    "nomeEn": "Snow White's Gooseberry Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1677,
+    "precoVenda": 338,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "gooseberry",
+        "nomeEn": "Gooseberry",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/snow-whites-gooseberry-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Snow_White's_Gooseberry_Pie",
+      "revisao": 141575,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sole-meuniere",
+    "nomeEn": "Sole Meunière",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 2337,
+    "precoVenda": 637,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "sole",
+        "nomeEn": "Sole",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sole-meuniere.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sole_Meuni%C3%A8re",
+      "revisao": 141587,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "souffle",
+    "nomeEn": "Soufflé",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 2386,
+    "precoVenda": 1230,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/souffle.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Souffl%C3%A9",
+      "revisao": 144168,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sour-snow-cones",
+    "nomeEn": "Sour Snow Cones",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1257,
+    "precoVenda": 282,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sour-snow-cones.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sour_Snow_Cones",
+      "revisao": 141595,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "spaceship-earth-cupcake",
+    "nomeEn": "Spaceship Earth Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2440,
+    "precoVenda": 772,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/spaceship-earth-cupcake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Spaceship_Earth_Cupcake",
+      "revisao": 166929,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "spaghetti-arrabbiata",
+    "nomeEn": "Spaghetti Arrabbiata",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 373,
+    "precoVenda": 141,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/spaghetti-arrabbiata.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Spaghetti_Arrabbiata",
+      "revisao": 141602,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "spicy-baked-bream",
+    "nomeEn": "Spicy Baked Bream",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 2075,
+    "precoVenda": 767,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "bream",
+        "nomeEn": "Bream",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/spicy-baked-bream.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Spicy_Baked_Bream",
+      "revisao": 141605,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "spring-chocolate",
+    "nomeEn": "Spring Chocolate",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1392,
+    "precoVenda": 254,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "spring-v-egg-etable",
+        "nomeEn": "Spring V-EGG-etable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/spring-chocolate.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Spring_Chocolate",
+      "revisao": 141631,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "spring-egg-bowl",
+    "nomeEn": "Spring Egg Bowl",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1942,
+    "precoVenda": 370,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg-cellent-fruit",
+        "nomeEn": "Egg-cellent Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "spring-v-egg-etable",
+        "nomeEn": "Spring V-EGG-etable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wild-spring-egg",
+        "nomeEn": "Wild Spring Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/spring-egg-bowl.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Spring_Egg_Bowl",
+      "revisao": 141634,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "spring-mimosa-eggs",
+    "nomeEn": "Spring Mimosa Eggs",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1095,
+    "precoVenda": 336,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "spring-v-egg-etable",
+        "nomeEn": "Spring V-EGG-etable",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wild-spring-egg",
+        "nomeEn": "Wild Spring Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg-cellent-fruit",
+        "nomeEn": "Egg-cellent Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/spring-mimosa-eggs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Spring_Mimosa_Eggs",
+      "revisao": 141638,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "steamed-fugu",
+    "nomeEn": "Steamed Fugu",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 3668,
+    "precoVenda": 1400,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "fugu",
+        "nomeEn": "Fugu",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "garlic",
+        "nomeEn": "Garlic",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/steamed-fugu.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Steamed_Fugu",
+      "revisao": 141684,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "stitch-cupcake",
+    "nomeEn": "Stitch Cupcake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 2140,
+    "precoVenda": 751,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "blueberry",
+        "nomeEn": "Blueberry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/stitch-cupcake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Stitch_Cupcake",
+      "revisao": 141755,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sushi",
+    "nomeEn": "Sushi",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 405,
+    "precoVenda": 80,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sushi.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sushi",
+      "revisao": 141975,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sweet-and-sour-kingfish-steak",
+    "nomeEn": "Sweet & Sour Kingfish Steak",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 2292,
+    "precoVenda": 702,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "kingfish",
+        "nomeEn": "Kingfish",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sweet-and-sour-kingfish-steak.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sweet_&_Sour_Kingfish_Steak",
+      "revisao": 141978,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sweet-herring",
+    "nomeEn": "Sweet Herring",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 723,
+    "precoVenda": 305,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "herring",
+        "nomeEn": "Herring",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sweet-herring.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sweet_Herring",
+      "revisao": 141982,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sweet-slush",
+    "nomeEn": "Sweet Slush",
+    "categoria": "sobremesa",
+    "estrelas": 2,
+    "energia": 510,
+    "precoVenda": 219,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Sweets",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sweet-slush.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sweet_Slush",
+      "revisao": 141984,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sweet-udon",
+    "nomeEn": "Sweet Udon",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 1427,
+    "precoVenda": 246,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruto-do-mar",
+        "nomeEn": "Seafood",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Sweets",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/sweet-udon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sweet_Udon",
+      "revisao": 141986,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tamagoyaki",
+    "nomeEn": "Tamagoyaki",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 689,
+    "precoVenda": 310,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tamagoyaki.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tamagoyaki",
+      "revisao": 150393,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tasty-salad",
+    "nomeEn": "Tasty Salad",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 517,
+    "precoVenda": 284,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "lettuce",
+        "nomeEn": "Lettuce",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cucumber",
+        "nomeEn": "Cucumber",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tasty-salad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tasty_Salad",
+      "revisao": 142018,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tasty-veggies",
+    "nomeEn": "Tasty Veggies",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 127,
+    "precoVenda": 29,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tasty-veggies.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tasty_Veggies",
+      "revisao": 142019,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tea-sandwiches",
+    "nomeEn": "Tea Sandwiches",
+    "categoria": "entrada",
+    "estrelas": 4,
+    "energia": 1378,
+    "precoVenda": 91,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cherry",
+        "nomeEn": "Cherry",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "peixe",
+        "nomeEn": "Fish",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tea-sandwiches.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tea_Sandwiches",
+      "revisao": 142023,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tekka-maki",
+    "nomeEn": "Tekka Maki",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 984,
+    "precoVenda": 366,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tuna",
+        "nomeEn": "Tuna",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "soya",
+        "nomeEn": "Soya",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "seaweed",
+        "nomeEn": "Seaweed",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tekka-maki.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tekka_Maki",
+      "revisao": 145849,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "teriyaki-salmon",
+    "nomeEn": "Teriyaki Salmon",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1726,
+    "precoVenda": 557,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "soya",
+        "nomeEn": "Soya",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "salmon",
+        "nomeEn": "Salmon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "rice",
+        "nomeEn": "Rice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "ginger",
+        "nomeEn": "Ginger",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/teriyaki-salmon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Teriyaki_Salmon",
+      "revisao": 142035,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tomato-soup",
+    "nomeEn": "Tomato Soup",
+    "categoria": "entrada",
+    "estrelas": 1,
+    "energia": 83,
+    "precoVenda": 26,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tomato-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tomato_Soup",
+      "revisao": 142094,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tropical-pop",
+    "nomeEn": "Tropical Pop",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1553,
+    "precoVenda": 329,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "coconut",
+        "nomeEn": "Coconut",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tropical-pop.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tropical_Pop",
+      "revisao": 142148,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tuna-burger",
+    "nomeEn": "Tuna Burger",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 1922,
+    "precoVenda": 491,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tuna",
+        "nomeEn": "Tuna",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "lemon",
+        "nomeEn": "Lemon",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/tuna-burger.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tuna_Burger",
+      "revisao": 142162,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "vanilla-ice-cream",
+    "nomeEn": "Vanilla Ice Cream",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1475,
+    "precoVenda": 673,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "slush-ice",
+        "nomeEn": "Slush Ice",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vanilla-ice-cream.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Vanilla_Ice_Cream",
+      "revisao": 142200,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "vegetable-soup",
+    "nomeEn": "Vegetable Soup",
+    "categoria": "entrada",
+    "estrelas": 2,
+    "energia": 120,
+    "precoVenda": 20,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 2
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vegetable-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Vegetable_Soup",
+      "revisao": 142204,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "vegetarian-pizza",
+    "nomeEn": "Vegetarian Pizza",
+    "categoria": "prato-principal",
+    "estrelas": 5,
+    "energia": 754,
+    "precoVenda": 350,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 2
+      },
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vegetarian-pizza.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Vegetarian_Pizza",
+      "revisao": 142206,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "vegetarian-stew",
+    "nomeEn": "Vegetarian Stew",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 617,
+    "precoVenda": 475,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "potato",
+        "nomeEn": "Potato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "carrot",
+        "nomeEn": "Carrot",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vegetarian-stew.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Vegetarian_Stew",
+      "revisao": 142207,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "vegetarian-taco",
+    "nomeEn": "Vegetarian Taco",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 925,
+    "precoVenda": 423,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "corn",
+        "nomeEn": "Corn",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "chili-pepper",
+        "nomeEn": "Chili Pepper",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/vegetarian-taco.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Vegetarian_Taco",
+      "revisao": 142208,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "veggie-casserole",
+    "nomeEn": "Veggie Casserole",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 688,
+    "precoVenda": 316,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 2
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "especiaria",
+        "nomeEn": "Spices",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/veggie-casserole.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Veggie_Casserole",
+      "revisao": 142210,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "veggie-pasta",
+    "nomeEn": "Veggie Pasta",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 158,
+    "precoVenda": 43,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "tomato",
+        "nomeEn": "Tomato",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/veggie-pasta.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Veggie_Pasta",
+      "revisao": 142211,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "veggie-pie",
+    "nomeEn": "Veggie Pie",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 634,
+    "precoVenda": 279,
+    "ingredientes": [
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/veggie-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Veggie_Pie",
+      "revisao": 142212,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "veggie-skewers",
+    "nomeEn": "Veggie Skewers",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 767,
+    "precoVenda": 427,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "mushroom",
+        "nomeEn": "Mushroom",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "zucchini",
+        "nomeEn": "Zucchini",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "bell-pepper",
+        "nomeEn": "Bell Pepper",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/veggie-skewers.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Veggie_Skewers",
+      "revisao": 142213,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "waffles",
+    "nomeEn": "Waffles",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 1455,
+    "precoVenda": 706,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "adocante",
+        "nomeEn": "Sweets",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/waffles.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Waffles",
+      "revisao": 142246,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "walleye-en-papillote",
+    "nomeEn": "Walleye en Papillote",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 3689,
+    "precoVenda": 1812,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "walleye",
+        "nomeEn": "Walleye",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "basil",
+        "nomeEn": "Basil",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "oregano",
+        "nomeEn": "Oregano",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "vegetal",
+        "nomeEn": "Vegetables",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/walleye-en-papillote.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Walleye_en_Papillote",
+      "revisao": 142259,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "wedding-cake",
+    "nomeEn": "Wedding Cake",
+    "categoria": "sobremesa",
+    "estrelas": 5,
+    "energia": 1680,
+    "precoVenda": 769,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wedding-cake.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Wedding_Cake",
+      "revisao": 142271,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "wheat-porridge",
+    "nomeEn": "Wheat Porridge",
+    "categoria": "prato-principal",
+    "estrelas": 2,
+    "energia": 668,
+    "precoVenda": 301,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wheat-porridge.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Wheat_Porridge",
+      "revisao": 142274,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "wheat-porridge-with-fruit",
+    "nomeEn": "Wheat Porridge with Fruit",
+    "categoria": "prato-principal",
+    "estrelas": 3,
+    "energia": 742,
+    "precoVenda": 336,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "milk",
+        "nomeEn": "Milk",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "generico",
+        "ref": "fruta",
+        "nomeEn": "Fruit",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": true,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wheat-porridge-with-fruit.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Wheat_Porridge_with_Fruit",
+      "revisao": 144160,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "whimsical-pie",
+    "nomeEn": "Whimsical Pie",
+    "categoria": "sobremesa",
+    "estrelas": 3,
+    "energia": 1497,
+    "precoVenda": 324,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "dreamlight-fruit",
+        "nomeEn": "Dreamlight Fruit",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/whimsical-pie.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Whimsical_Pie",
+      "revisao": 142277,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "wonderland-cookies",
+    "nomeEn": "Wonderland Cookies",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 970,
+    "precoVenda": 391,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "butter",
+        "nomeEn": "Butter",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "sugarcane",
+        "nomeEn": "Sugarcane",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wonderland-cookies.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Wonderland_Cookies",
+      "revisao": 142445,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "wonton-soup",
+    "nomeEn": "Wonton Soup",
+    "categoria": "prato-principal",
+    "estrelas": 4,
+    "energia": 2415,
+    "precoVenda": 1038,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "shrimp",
+        "nomeEn": "Shrimp",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "onion",
+        "nomeEn": "Onion",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/wonton-soup.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Wonton_Soup",
+      "revisao": 142447,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "yule-log",
+    "nomeEn": "Yule Log",
+    "categoria": "sobremesa",
+    "estrelas": 4,
+    "energia": 2147,
+    "precoVenda": 198,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "wheat",
+        "nomeEn": "Wheat",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cocoa-bean",
+        "nomeEn": "Cocoa Bean",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "vanilla",
+        "nomeEn": "Vanilla",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cherry",
+        "nomeEn": "Cherry",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/yule-log.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Yule_Log",
+      "revisao": 151029,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "zucchini-puffs",
+    "nomeEn": "Zucchini Puffs",
+    "categoria": "entrada",
+    "estrelas": 3,
+    "energia": 1216,
+    "precoVenda": 632,
+    "ingredientes": [
+      {
+        "tipo": "item",
+        "ref": "zucchini",
+        "nomeEn": "Zucchini",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "egg",
+        "nomeEn": "Egg",
+        "qtd": 1
+      },
+      {
+        "tipo": "item",
+        "ref": "cheese",
+        "nomeEn": "Cheese",
+        "qtd": 1
+      }
+    ],
+    "valoresMinimos": false,
+    "desbloqueio": {
+      "tipo": "cozinhar"
+    },
+    "plataformas": null,
+    "imagem": "receitas/zucchini-puffs.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Zucchini_Puffs",
+      "revisao": 142537,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   }
 ]

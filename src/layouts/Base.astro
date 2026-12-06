@@ -32,6 +32,14 @@ const ativo = (href) => caminho.startsWith(url(href));
   <meta property="og:title" content={tituloCompleto} />
   <meta property="og:description" content={descricao} />
   <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={SITE_NOME} />
+  <meta property="og:url" content={new URL(caminho, Astro.site)} />
+  <meta property="og:image" content={new URL(url('icones/compartilhar.png'), Astro.site)} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Guia do Vale: Disney Dreamlight Valley em português" />
+  <meta name="twitter:card" content="summary_large_image" />
   <script is:inline>
     // Aplica o tema salvo antes de desenhar a página (evita "piscar").
     try { const t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.tema = t; } catch {}

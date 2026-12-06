@@ -7,12 +7,16 @@ import SeloVerificado from '../../components/SeloVerificado.astro';
 import BotaoReportar from '../../components/BotaoReportar.astro';
 import BotoesPessoais from '../../components/BotoesPessoais.astro';
 import { url, urlImagem } from '../../lib/config.js';
-import { receitas, categoriaReceitaPt, itemPorId, itensDoGenerico, biomaPorId, origemPt } from '../../lib/dados.js';
+import { receitas, categoriaReceitaPt, itemPorId, itensDoGenerico, biomaPorId, origemPt, rotaItem, slugReceita, rotaReceita } from '../../lib/dados.js';
 
 export function getStaticPaths() {
-  return receitas.map((receita) => ({ params: { id: receita.id }, props: { receita } }));
+  return receitas.flatMap((receita) => [
+    { params: { id: slugReceita[receita.id] }, props: { receita } },
+    ...(slugReceita[receita.id] !== receita.id ? [{ params: { id: receita.id }, props: { receita, antiga: true } }] : []),
+  ]);
 }
-const { receita } = Astro.props;
+const { receita, antiga } = Astro.props;
+if (antiga) return Astro.redirect(url(rotaReceita(receita.id)), 301);
 const tons = { entrada: '#7fa6e6', 'prato-principal': '#687cc8', sobremesa: '#d8a6c6' };
 const total = receita.ingredientes.reduce((s, i) => s + i.qtd, 0);
 const ondeAchar = (ing) => {
@@ -57,6 +61,7 @@ const ondeAchar = (ing) => {
           {receita.nome.en !== receita.nome.pt && <p class="nome-en">Em inglês: {receita.nome.en}</p>}
           <div class="detalhe__selos">
             <span class="selo">{categoriaReceitaPt(receita.categoria).pt}</span>
+            {receita.evento && <span class="selo selo--evento">Receita de evento</span>}
             <SeloTraducao nome={receita.nome} />
           </div>
         </div>
@@ -74,7 +79,7 @@ const ondeAchar = (ing) => {
                 </>
               );
               return ing.tipo === 'item' && ing.existe
-                ? <a class="ingrediente" href={url(`itens/${ing.ref}/`)}>{conteudo}</a>
+                ? <a class="ingrediente" href={url(rotaItem(ing.ref))}>{conteudo}</a>
                 : <div class:list={['ingrediente', { 'ingrediente--generico': ing.tipo === 'generico' }]}>{conteudo}</div>;
             })}
           </div>
@@ -94,7 +99,7 @@ const ondeAchar = (ing) => {
                 {receita.ingredientes.map((ing) => (
                   <tr>
                     <td>{ing.tipo === 'item' && ing.existe
-                      ? <a class="celula-item" href={url(`itens/${ing.ref}/`)}>{ing.imagem && <img src={urlImagem(ing.imagem)} alt="" width="36" height="36" loading="lazy" />}{ing.nome.pt}{ing.qtd > 1 && ` ×${ing.qtd}`}</a>
+                      ? <a class="celula-item" href={url(rotaItem(ing.ref))}>{ing.imagem && <img src={urlImagem(ing.imagem)} alt="" width="36" height="36" loading="lazy" />}{ing.nome.pt}{ing.qtd > 1 && ` ×${ing.qtd}`}</a>
                       : <span class="celula-item">{ing.imagem && <img src={urlImagem(ing.imagem)} alt="" width="36" height="36" loading="lazy" />}{ing.nome.pt}{ing.qtd > 1 && ` ×${ing.qtd}`}</span>}</td>
                     <td style="color:var(--ink-2);font-size:.9rem">{ondeAchar(ing)}</td>
                   </tr>

@@ -9,7 +9,7 @@ const { tipo, valor, minimo = false, rotulo = false } = Astro.props;
       <svg viewBox="0 0 24 24" class={n > valor ? 'apagada' : ''} aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.7l-5.4 2.9 1.1-6.1-4.5-4.3 6.1-.8z"/></svg>
     ))}
   </span>
-) : valor == null ? null : (
+) : valor == null ? (minimo && tipo === 'moeda' ? <span class="valor valor--moeda valor--varia" title="O preço depende do ingrediente usado">varia</span> : null) : (
   <span class={`valor valor--${tipo}`} title={tipo === 'moeda' ? 'Moedas' : 'Energia'}>
     {tipo === 'moeda' ? (
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor"/><circle cx="12" cy="12" r="5.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/></svg>

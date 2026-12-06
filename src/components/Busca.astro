@@ -8,7 +8,7 @@ const { grande = false, id = 'busca' } = Astro.props;
   <Icone nome="busca" />
   <label class="sr-only" for={id}>Buscar no guia</label>
   <input id={id} type="search" autocomplete="off" spellcheck="false"
-    placeholder={grande ? 'Experimente: tilápia, trigo, torta…' : 'Buscar item, receita, bioma…'}
+    placeholder={grande ? 'Experimente: tilápia, trigo, torta…' : 'Buscar'}
     role="combobox" aria-expanded="false" aria-controls={`${id}-res`} aria-autocomplete="list" />
   <div class="busca__resultados" id={`${id}-res`} role="listbox" hidden></div>
 </div>

@@ -1,0 +1,27 @@
+---
+// Ícones próprios e simples para cada categoria (sem arte oficial do jogo).
+const { categoria, class: classe = '', ...resto } = Astro.props;
+const desenhos = {
+  peixe: '<path d="M3 12c3-4 7-5 11-5 3 0 5 2 7 5-2 3-4 5-7 5-4 0-8-1-11-5z"/><path d="M3 12 1 9M3 12l-2 3"/><circle cx="16" cy="11" r=".8" fill="currentColor"/>',
+  'fruto-do-mar': '<path d="M12 20c-5 0-8-3-8-7 0-4 4-9 8-9s8 5 8 9c0 4-3 7-8 7z"/><path d="M12 20V6M8 19l2-12M16 19l-2-12"/>',
+  fruta: '<path d="M12 8c-3-2-8-1-8 5 0 4 3 8 6 8 1 0 1.5-.5 2-.5s1 .5 2 .5c3 0 6-4 6-8 0-6-5-7-8-5z"/><path d="M12 8c0-2 1-4 3-5"/>',
+  vegetal: '<path d="M14 7 5 20c-1 1 0 2 1 1l13-9c2-2 0-6-2-6-1 0-2 0-3 1z"/><path d="M16 6c0-2 1-3 3-4M17 7c2 0 3 1 5 0"/>',
+  especiaria: '<path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19 13 11"/>',
+  grao: '<path d="M12 21V8"/><path d="M12 8c-2-1-3-3-3-5 2 1 3 3 3 5zM12 8c2-1 3-3 3-5-2 1-3 3-3 5zM12 13c-2-1-4-2-4-4 2 0 4 2 4 4zM12 13c2-1 4-2 4-4-2 0-4 2-4 4zM12 18c-2-1-4-2-4-4 2 0 4 2 4 4zM12 18c2-1 4-2 4-4-2 0-4 2-4 4z"/>',
+  laticinio: '<path d="M9 3h6v3l2 3v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V9l2-3z"/><path d="M7 12h10"/>',
+  adocante: '<path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/>',
+  carne: '<path d="M15 4c3 0 5 2 5 5 0 5-6 9-10 9-3 0-5-2-5-4 0-4 5-10 10-10z"/><path d="M7 17l-3 3"/><circle cx="14" cy="10" r="2"/>',
+  gelo: '<path d="M12 2v20M3 7l18 10M21 7 3 17"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2"/>',
+  noz: '<path d="M12 21c-4 0-6-3-6-7 0-3 2-6 6-6s6 3 6 6c0 4-2 7-6 7z"/><path d="M6 10c0-3 3-5 6-5s6 2 6 5"/><path d="M12 5V3"/>',
+  flor: '<circle cx="12" cy="9" r="2"/><path d="M12 7c-1-3 2-5 2-2M14 9c3-1 4 2 1 2M12 11c1 3-2 4-2 1M10 9c-3 1-4-2-1-2"/><path d="M12 11v10M12 17c-2-2-4-2-5-1M12 15c2-2 4-2 5-1"/>',
+  gema: '<path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3 7 9l5 12 5-12-2-6"/>',
+  mineral: '<path d="M3 18 7 8l5-3 6 4 3 9z"/><path d="m7 8 4 4 7-3M11 12l-2 6M11 12l6 6"/>',
+  material: '<ellipse cx="7" cy="12" rx="3" ry="5"/><path d="M7 7h11c2 0 3 2 3 5s-1 5-3 5H7"/><ellipse cx="7" cy="12" rx="1" ry="2"/>',
+  forrageavel: '<path d="M4 12c0-5 4-8 8-8s8 3 8 8z"/><path d="M10 12v7a2 2 0 0 0 4 0v-7"/><circle cx="9" cy="8" r=".8" fill="currentColor"/><circle cx="14" cy="7" r=".8" fill="currentColor"/>',
+  entrada: '<ellipse cx="12" cy="15" rx="9" ry="4"/><path d="M7 14c1-3 3-4 5-4s4 1 5 4"/>',
+  'prato-principal': '<path d="M4 11h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M2 11h2M20 11h2M9 4c0 1.5 1 1.5 1 3M13 4c0 1.5 1 1.5 1 3"/>',
+  sobremesa: '<path d="M4 20h16v-6H4z"/><path d="M4 14c2 0 2 2 4 2s2-2 4-2 2 2 4 2 2-2 4-2"/><path d="M12 10V7M12 5v.5"/><path d="M6 14v-3h12v3"/>',
+};
+const conteudo = desenhos[categoria] || '<circle cx="12" cy="12" r="7"/>';
+---
+<svg class={`icone-categoria ${classe}`} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" {...resto} set:html={conteudo} />

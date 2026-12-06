@@ -1,5 +1,21 @@
 [
   {
+    "data": "2026-12-06",
+    "titulo": "Agora no Vale, endereços em português e filtros mais práticos",
+    "tipo": "site",
+    "itens": [
+      "Nova caixa \"Agora no Vale\" na página inicial: mostra os bichinhos raros que aparecem neste momento, pela hora do seu aparelho.",
+      "Categorias de itens e tipos de receita viraram botões com ícone. No celular, as outras opções ficam no botão \"Filtros e ordem\".",
+      "Receitas podem ser ordenadas por lucro (preço de venda menos o custo dos ingredientes de loja) e por energia por ingrediente.",
+      "Receitas de evento ganharam a etiqueta \"Evento\" e ficam escondidas por padrão. Elas também saíram do destaque da página inicial.",
+      "Endereços em português, como itens/peixe-pescador/. Os endereços antigos continuam funcionando e levam para os novos.",
+      "Biomas completos com os dados da wiki, e esta página agora mostra quanto de cada bioma já está no guia.",
+      "Correções: preço mínimo errado em receitas com \"qualquer peixe\", Amendoim duplicado e Alga confirmada.",
+      "Prévia bonita ao compartilhar o link (WhatsApp, redes sociais) e busca do topo com texto curto."
+    ],
+    "fonte": null
+  },
+  {
     "data": "2026-12-05",
     "titulo": "Ingredientes e itens separados, novas ordenações e menu mais limpo",
     "tipo": "site",

@@ -1,5 +1,5 @@
 // Índice da busca global, gerado no build.
-import { itens, receitas, biomas, receitasComItem, categoriaPt, origemPt, categoriaReceitaPt, numero } from '../lib/dados.js';
+import { itens, receitas, biomas, receitasComItem, categoriaPt, origemPt, categoriaReceitaPt, numero, rotaItem, rotaReceita } from '../lib/dados.js';
 import { url, urlImagem } from '../lib/config.js';
 
 export function GET() {
@@ -11,14 +11,14 @@ export function GET() {
       return {
         tipo: categoriaPt(i.categoria).pt,
         nome: i.nome.pt, nomeEn: i.nomeEn,
-        url: url(`itens/${i.id}/`), img: urlImagem(i.imagem),
+        url: url(rotaItem(i.id)), img: urlImagem(i.imagem),
         resumo: [onde, i.precoVenda != null ? `${numero(i.precoVenda)} moedas` : null, usos ? `em ${usos} receita(s)` : null].filter(Boolean).join(' · '),
       };
     }),
     ...receitas.map((r) => ({
       tipo: `Receita · ${categoriaReceitaPt(r.categoria).pt}`,
       nome: r.nome.pt, nomeEn: r.nomeEn,
-      url: url(`receitas/${r.id}/`), img: urlImagem(r.imagem),
+      url: url(rotaReceita(r.id)), img: urlImagem(r.imagem),
       resumo: `${'★'.repeat(r.estrelas)} · ${numero(r.precoVenda)} moedas · ${r.ingredientes.map((x) => x.nome.pt).join(', ')}`,
       chaves: r.ingredientes.map((x) => `${x.nome.pt} ${x.nomeEn}`).join(' '),
     })),

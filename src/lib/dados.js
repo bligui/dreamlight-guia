@@ -46,8 +46,11 @@ export const LUZ = nome('Dreamlight');
 
 // Foto acrescentada à mão (npm run fotos) vale mesmo quando a fonte não tinha imagem.
 const fotoManual = (pasta, id) => (existsSync(join(process.cwd(), 'public', 'img', pasta, `${id}.webp`)) ? `${pasta}/${id}.webp` : null);
+// Mesmo item cadastrado com dois nomes em fontes diferentes: fica só o da wiki.
+const DUPLICADOS = new Set(['itens:peanuts']); // "Peanuts" (DDV Tracker) = "Peanut" (wiki)
 const corrigir =(lista, grupo) =>
   lista
+    .filter((r) => !DUPLICADOS.has(`${grupo}:${r.id}`))
     .filter((r) => !r.removidoDaFonte || correcoes[grupo]?.[r.id])
     .map((r) => ({ ...r, ...(correcoes[grupo]?.[r.id] || {}), corrigido: !!correcoes[grupo]?.[r.id] }))
     .map((r) => (r.imagem || !['itens', 'receitas'].includes(grupo) ? r : { ...r, imagem: fotoManual(grupo, r.id) }));
@@ -91,7 +94,16 @@ export const itens = corrigir(itensWiki, 'itens')
   .sort(porNome);
 export const itemPorId = Object.fromEntries(itens.map((i) => [i.id, i]));
 
+// Ingredientes que só existem durante eventos: receita com algum deles é "de evento".
+const ITENS_EVENTO = new Set(['egg-cellent-fruit', 'spring-v-egg-etable', 'wild-spring-egg', 'festive-cocoa-bean', 'blue-marshmallow', 'pink-marshmallow', 'here-and-there-fish', 'fishy-green-egg']);
 export const receitas = corrigir(receitasWiki, 'receitas')
+  .map((r) => {
+    const evento = r.ingredientes.some((i) => i.tipo === 'item' && ITENS_EVENTO.has(i.ref));
+    return evento ? { ...r, evento, desbloqueio: { tipo: 'especial', notaPt: 'Receita de evento: alguns ingredientes só aparecem durante um evento do jogo.' } } : { ...r, evento };
+  })
+  // Receita com "qualquer X" cujo mínimo da fonte é irreal (≤ 10 moedas, vindo de item de evento):
+  // em vez de um número errado, o site mostra "varia".
+  .map((r) => (r.valoresMinimos && r.precoVenda != null && r.precoVenda <= 10 ? { ...r, precoVenda: null } : r))
   .map((r) => ({
     ...r,
     nome: nome(r.nomeEn),
@@ -130,7 +142,7 @@ export const personagens = juntar(deDvt('personagens'), opcional['../../data/wik
     ...p,
     nome: nome(p.nomeEn),
     missoes: p.missoes.map((m) => ({ ...m, nome: nome(m.nomeEn) })),
-    itensMissao: (p.itensMissao || []).map((i) => ({ ...i, nome: nome(i.nomeEn), ingredientes: i.ingredientesEn.map((x) => nome(x.replace(/^d+s+/, ''))) })),
+    itensMissao: (p.itensMissao || []).map((i) => ({ ...i, nome: nome(i.nomeEn), ingredientes: i.ingredientesEn.map((x) => nome(x.replace(/^\d+\s+/, ''))) })),
   }))
   .sort((a, b) => a.nome.pt.localeCompare(b.nome.pt, 'pt-BR'));
 export const personagensWiki = personagens;
@@ -159,3 +171,47 @@ export const numero = (n) => (n == null ? '—' : n.toLocaleString('pt-BR'));
 // Como no jogo: comida (dá para cozinhar ou comer) é "ingrediente"; o resto é "item".
 const CATEGORIAS_INGREDIENTE = ['peixe', 'fruta', 'vegetal', 'especiaria', 'laticinio', 'fruto-do-mar', 'adocante', 'grao', 'noz', 'gelo', 'carne'];
 export const tipoItem = (i) => (CATEGORIAS_INGREDIENTE.includes(i.categoria) || (!i.categoria && i.energia > 0) ? 'ingrediente' : 'item');
+
+// Custo de uma receita comprando tudo nas lojas (o mais barato de cada ingrediente; "qualquer X" = o mais barato da categoria).
+// null quando algum ingrediente não é vendido em loja.
+const precoLoja = (it) => {
+  const p = (it?.compras || []).map((c) => c.preco).filter((x) => x != null);
+  return p.length ? Math.min(...p) : null;
+};
+const precoCategoria = {};
+for (const it of itens) {
+  const p = precoLoja(it);
+  if (p != null && it.categoria && (precoCategoria[it.categoria] == null || p < precoCategoria[it.categoria])) precoCategoria[it.categoria] = p;
+}
+export function custoLoja(r) {
+  let custo = 0;
+  for (const i of r.ingredientes) {
+    const p = i.tipo === 'item' ? precoLoja(itemPorId[i.ref]) : precoCategoria[i.ref] ?? null;
+    if (p == null) return null;
+    custo += p * i.qtd;
+  }
+  return custo;
+}
+export const lucroLoja = (r) => { const c = custoLoja(r); return c != null && r.precoVenda != null ? r.precoVenda - c : null; };
+export const energiaPorIngrediente = (r) => { const n = r.ingredientes.reduce((s, i) => s + i.qtd, 0); return r.energia != null && n ? Math.round(r.energia / n) : null; };
+
+// Endereços em português (ex.: itens/peixe-pescador/). Os endereços antigos, com o id em inglês, redirecionam.
+// Se um nome em português mudar no glossário, o endereço muda junto.
+const slugPt = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, 'e').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const fazerSlugs = (lista) => {
+  const ids = new Set(lista.map((x) => x.id));
+  const usados = new Set();
+  const mapa = {};
+  for (const x of lista) {
+    const base = slugPt(x.nome.pt) || x.id;
+    let s = base, n = 2;
+    while (usados.has(s) || (ids.has(s) && s !== x.id)) s = `${base}-${n++}`;
+    usados.add(s);
+    mapa[x.id] = s;
+  }
+  return mapa;
+};
+export const slugItem = fazerSlugs(itens);
+export const slugReceita = fazerSlugs(receitas);
+export const rotaItem = (id) => `itens/${slugItem[id] || id}/`;
+export const rotaReceita = (id) => `receitas/${slugReceita[id] || id}/`;

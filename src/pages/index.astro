@@ -4,10 +4,12 @@ import Busca from '../components/Busca.astro';
 import Icone from '../components/Icone.astro';
 import CardItem from '../components/CardItem.astro';
 import CardReceita from '../components/CardReceita.astro';
+import AgoraNoVale from '../components/AgoraNoVale.astro';
 import { url } from '../lib/config.js';
 import { itens, receitas, biomas, atualizacoes, formatarData } from '../lib/dados.js';
 
-const destaqueReceitas = [...receitas].sort((a, b) => b.precoVenda - a.precoVenda).slice(0, 4);
+// Só receitas do jogo base (sem ingrediente de evento) e com preço conhecido.
+const destaqueReceitas = receitas.filter((r) => !r.evento && r.precoVenda != null).sort((a, b) => b.precoVenda - a.precoVenda).slice(0, 4);
 const destaqueItens = [...itens].sort((a, b) => (b.precoVenda ?? 0) - (a.precoVenda ?? 0)).slice(0, 6);
 const ultima = atualizacoes[0];
 const atalhos = [
@@ -44,6 +46,8 @@ const atalhos = [
         </a>
       ))}
     </div>
+
+    <AgoraNoVale />
 
     <section class="secao">
       <div class="secao__topo"><h2>Receitas que mais rendem moedas</h2><a href={url('receitas/')}>Ver todas →</a></div>

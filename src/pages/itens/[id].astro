@@ -1,4 +1,5 @@
 ---
+import IconeCategoria from '../../components/IconeCategoria.astro';
 import Base from '../../layouts/Base.astro';
 import Icone from '../../components/Icone.astro';
 import Valor from '../../components/Valor.astro';
@@ -7,12 +8,17 @@ import SeloVerificado from '../../components/SeloVerificado.astro';
 import BotaoReportar from '../../components/BotaoReportar.astro';
 import BotoesPessoais from '../../components/BotoesPessoais.astro';
 import { url, urlImagem } from '../../lib/config.js';
-import { itens, biomaPorId, receitasComItem, categoriaPt, origemPt, lagoPt, formatarTempo, genericoPorId, numero } from '../../lib/dados.js';
+import { itens, biomaPorId, receitasComItem, categoriaPt, origemPt, lagoPt, formatarTempo, genericoPorId, numero, rotaReceita, slugItem, rotaItem } from '../../lib/dados.js';
 
 export function getStaticPaths() {
-  return itens.map((item) => ({ params: { id: item.id }, props: { item } }));
+  // Página no endereço em português + redirecionamento do endereço antigo (id em inglês).
+  return itens.flatMap((item) => [
+    { params: { id: slugItem[item.id] }, props: { item } },
+    ...(slugItem[item.id] !== item.id ? [{ params: { id: item.id }, props: { item, antigo: true } }] : []),
+  ]);
 }
-const { item } = Astro.props;
+const { item, antigo } = Astro.props;
+if (antigo) return Astro.redirect(url(rotaItem(item.id)), 301);
 const cat = categoriaPt(item.categoria);
 const tom = biomaPorId[item.biomas[0]]?.cor;
 const { diretas, genericas } = receitasComItem(item);
@@ -25,7 +31,7 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
     <div class="detalhe">
       <aside class="detalhe__vitrine" style={tom ? `--tom:${tom}` : undefined}>
         <div class="detalhe__foto">
-          {item.imagem ? <img src={urlImagem(item.imagem)} alt={item.nome.pt} width="128" height="128" /> : <span class="sem-foto sem-foto--grande" aria-hidden="true">{item.nome.pt.charAt(0)}</span>}
+          {item.imagem ? <img src={urlImagem(item.imagem)} alt={item.nome.pt} width="128" height="128" /> : <span class="sem-foto sem-foto--grande" aria-hidden="true"><IconeCategoria categoria={item.categoria} /></span>}
         </div>
         <dl class="detalhe__fatos">
           <div class="fato"><dt>Venda{conferir('precoVenda')}</dt><dd><Valor tipo="moeda" valor={item.precoVenda} />{item.precoVenda == null && '—'}</dd></div>
@@ -106,11 +112,11 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
 
         <section class="bloco">
           <h2><Icone nome="panela" /> Em quais receitas entra</h2>
-          {diretas.length === 0 && genericas.length === 0 && <p style="color:var(--ink-2)">Nenhuma receita da amostra usa este item.</p>}
+          {diretas.length === 0 && genericas.length === 0 && <p style="color:var(--ink-2)">Nenhuma receita do jogo base usa este item.</p>}
           {diretas.length > 0 && (
             <ul class="lista-linhas">
               {diretas.map((r) => (
-                <li><a class="linha" href={url(`receitas/${r.id}/`)}>
+                <li><a class="linha" href={url(rotaReceita(r.id))}>
                   <img src={urlImagem(r.imagem)} alt="" width="48" height="48" loading="lazy" />
                   <div><strong>{r.nome.pt}</strong><Valor tipo="estrelas" valor={r.estrelas} /></div>
                   <div class="linha__fim"><Valor tipo="moeda" valor={r.precoVenda} minimo={r.valoresMinimos} /><Valor tipo="energia" valor={r.energia} minimo={r.valoresMinimos} /></div>
@@ -123,7 +129,7 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
               <h3 style="margin-top:18px">Também serve como “{generico?.nome.pt.toLowerCase() || cat.pt.toLowerCase()}”</h3>
               <ul class="lista-linhas">
                 {genericas.map((r) => (
-                  <li><a class="linha" href={url(`receitas/${r.id}/`)}>
+                  <li><a class="linha" href={url(rotaReceita(r.id))}>
                     <img src={urlImagem(r.imagem)} alt="" width="48" height="48" loading="lazy" />
                     <div><strong>{r.nome.pt}</strong><Valor tipo="estrelas" valor={r.estrelas} /></div>
                     <div class="linha__fim"><Valor tipo="moeda" valor={r.precoVenda} minimo={r.valoresMinimos} /></div>

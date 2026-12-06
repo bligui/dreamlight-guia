@@ -145,15 +145,45 @@ function lagosDe(valor) {
 
 function ingredientesDe(valor) {
   const t = findTemplate(valor || '', 'IngredientList');
-  if (!t) return [];
-  const p = parseTemplate(t);
-  const nomes = (p.positional[0] || '').split(',').map((s) => s.trim()).filter(Boolean);
+  let nomes;
+  if (t) {
+    const p = parseTemplate(t);
+    nomes = (p.positional[0] || '').split(',').map((s) => s.trim()).filter(Boolean);
+  } else {
+    // Formato alternativo: uma linha por ingrediente, {{name|X}} ou {{ingredient|Categoria}}.
+    // Linhas com "*" são só exemplos do genérico; nomes em itálico ('') são alternativas → ambíguo.
+    const linhas = String(valor || '').split(/<br\s*\/?>|\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith('*'));
+    if (linhas.some((l) => l.startsWith("''"))) return null;
+    nomes = [];
+    for (const l of linhas) {
+      const g = l.match(/\{\{\s*ingredient\s*\|\s*([^}|]+)/i);
+      const n = l.match(/\{\{\s*name\s*\|\s*([^}|]+)/i);
+      if (g) nomes.push(g[1].trim()); else if (n) nomes.push(n[1].trim());
+    }
+  }
   const cont = new Map();
   for (const n of nomes) cont.set(n, (cont.get(n) || 0) + 1);
   return [...cont].map(([nomeEn, qtd]) => {
     const g = GENERICOS[nomeEn];
     return g ? { tipo: 'generico', ref: g, nomeEn, qtd } : { tipo: 'item', ref: slug(nomeEn), nomeEn, qtd };
   });
+}
+
+function minimosDasVariantes(wikitext) {
+  const i = wikitext.indexOf('Recipe Variants');
+  if (i < 0) return null;
+  const tabela = wikitext.slice(i, wikitext.indexOf('|}', i));
+  const linhas = tabela.split(/\n\|-/).slice(1);
+  let preco = null, energia = null;
+  for (const l of linhas) {
+    if (/\|\s*''\{\{name/.test(l)) continue; // itálico = item de evento
+    const p = Number((l.match(/\{\{price\|([\d,]+)/) || [])[1]?.replace(/,/g, ''));
+    const e = Number((l.match(/\{\{energy\|([\d,]+)/) || [])[1]?.replace(/,/g, ''));
+    if (!p || p <= 1) continue;
+    if (preco == null || p < preco) preco = p;
+    if (e && (energia == null || e < energia)) energia = e;
+  }
+  return preco == null ? null : { preco, energia };
 }
 
 // ---------- coleta ----------
@@ -219,14 +249,19 @@ async function coletarReceita(titulo) {
   registrarTermo(nomeEn, portugueseName(p.wikitext), 'wiki: Names in Other Languages (Por)');
   // Desbloqueio: na wiki, receitas sem observação especial são aprendidas ao cozinhar a combinação.
   const ingredientes = ingredientesDe(ib.ingredients);
+  if (!ingredientes?.length) { console.warn(`  ! ingredientes ambíguos ou não lidos, fica a outra fonte: ${titulo}`); return null; }
+  // Receita com ingrediente "qualquer X": a wiki lista as variantes. O mínimo do infobox às vezes
+  // vem de um ingrediente de evento (ex.: peixes "Festive", que valem 1 moeda); aqui o mínimo
+  // considera só variantes do jogo base (linhas sem itálico e com preço maior que 1).
+  const minimos = minimosDasVariantes(p.wikitext);
   const textoDesbloqueio =(p.wikitext.match(/[^.\n]*\b(unlock|learn|purchas)[^.\n]*\./i) || [null])[0];
   return {
     id,
     nomeEn,
     categoria: CATEGORIAS_RECEITA[clean(ib.category)] || null,
     estrelas: num(ib.stars),
-    energia: num(ib.energy),
-    precoVenda: num(ib.sellprice),
+    energia: minimos?.energia ?? num(ib.energy),
+    precoVenda: minimos?.preco ?? num(ib.sellprice),
     ingredientes,
     // Com ingredientes genéricos, energia e preço dependem do que você usa: a wiki mostra o mínimo.
     valoresMinimos: ingredientes.some((i) => i.tipo === 'generico'),

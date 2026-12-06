@@ -1,5 +1,67 @@
 [
   {
+    "id": "amethyst",
+    "nomeEn": "Amethyst",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 500,
+    "precoCompra": 600,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/amethyst.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Amethyst",
+      "revisao": 159777,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "anglerfish",
+    "nomeEn": "Anglerfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 2000,
+    "precoVenda": 1500,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/anglerfish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Anglerfish",
+      "revisao": 188623,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
     "id": "apple",
     "nomeEn": "Apple",
     "tipo": "ingredient",
@@ -29,7 +91,75 @@
       "revisao": 177928,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "aquamarine",
+    "nomeEn": "Aquamarine",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "praia-deslumbrante",
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 250,
+    "precoCompra": 300,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/aquamarine.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Aquamarine",
+      "revisao": 184090,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "asparagus",
+    "nomeEn": "Asparagus",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 42,
+    "precoVenda": 133,
+    "precoCompra": 200,
+    "semente": "Asparagus Seed",
+    "tempoCrescimentoMin": 135,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/asparagus.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Asparagus",
+      "revisao": 177893,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "banana",
@@ -69,7 +199,7 @@
       "revisao": 177929,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "basil",
@@ -99,7 +229,363 @@
       "revisao": 177997,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "bass",
+    "nomeEn": "Bass",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico",
+      "floresta-da-bravura",
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Glittering Dunes",
+      "Wild Tangle",
+      "Honeyglow Woods"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "none",
+      "branco"
+    ],
+    "energia": 150,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/bass.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Bass",
+      "revisao": 188624,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "bell-pepper",
+    "nomeEn": "Bell Pepper",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 79,
+    "precoVenda": 33,
+    "precoCompra": 50,
+    "semente": "Bell Pepper Seed",
+    "tempoCrescimentoMin": 15,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/bell-pepper.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Bell_Pepper",
+      "revisao": 186546,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "black-passion-lily",
+    "nomeEn": "Black Passion Lily",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 79,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 60,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/black-passion-lily.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Black_Passion_Lily",
+      "revisao": 184666,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "blue-button",
+    "nomeEn": "Blue Button",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "prado-pacifico",
+      "praia-deslumbrante"
+    ],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/blue-button.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Blue_Button",
+      "revisao": 180416,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "blue-falling-penstemon",
+    "nomeEn": "Blue Falling Penstemon",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 23,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/blue-falling-penstemon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Blue_Falling_Penstemon",
+      "revisao": 184651,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "blue-hydrangea",
+    "nomeEn": "Blue Hydrangea",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 28,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/blue-hydrangea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Blue_Hydrangea",
+      "revisao": 176587,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "blue-marsh-milkweed",
+    "nomeEn": "Blue Marsh Milkweed",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 48,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 40,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/blue-marsh-milkweed.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Blue_Marsh_Milkweed",
+      "revisao": 184647,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "blue-passion-lily",
+    "nomeEn": "Blue Passion Lily",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 56,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 40,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/blue-passion-lily.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Blue_Passion_Lily",
+      "revisao": 184600,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "blue-star-lily",
+    "nomeEn": "Blue Star Lily",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/blue-star-lily.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Blue_Star_Lily",
+      "revisao": 184646,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "blueberry",
+    "nomeEn": "Blueberry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "praia-deslumbrante",
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "coleta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 350,
+    "precoVenda": 29,
+    "precoCompra": 58,
+    "semente": null,
+    "tempoCrescimentoMin": 23,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/blueberry.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Blueberry",
+      "revisao": 177930,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "bream",
+    "nomeEn": "Bream",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "azul",
+      "branco"
+    ],
+    "energia": 700,
+    "precoVenda": 280,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/bream.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Bream",
+      "revisao": 188625,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "butter",
@@ -127,7 +613,80 @@
       "revisao": 196297,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "canola",
+    "nomeEn": "Canola",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Ancient's Landing"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 59,
+    "precoVenda": 109,
+    "precoCompra": 164,
+    "semente": "Canola Seed",
+    "tempoCrescimentoMin": 35,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/canola.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Canola",
+      "revisao": 177974,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "carp",
+    "nomeEn": "Carp",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "floresta-da-bravura",
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "azul",
+      "branco"
+    ],
+    "energia": 800,
+    "precoVenda": 400,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/carp.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Carp",
+      "revisao": 188626,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "carrot",
@@ -163,7 +722,37 @@
       "revisao": 177901,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "catfish",
+    "nomeEn": "Catfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1200,
+    "precoVenda": 550,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/catfish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Catfish",
+      "revisao": 188627,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "cheese",
@@ -191,7 +780,318 @@
       "revisao": 192068,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cherry",
+    "nomeEn": "Cherry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "coleta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": 42,
+    "precoCompra": 83,
+    "semente": null,
+    "tempoCrescimentoMin": 33,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cherry.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cherry",
+      "revisao": 177934,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "chili-pepper",
+    "nomeEn": "Chili Pepper",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Glittering Dunes"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "planalto-ensolarado"
+      }
+    ],
+    "lagos": [],
+    "energia": 140,
+    "precoVenda": 78,
+    "precoCompra": 117,
+    "semente": "Chili Pepper Seed",
+    "tempoCrescimentoMin": 45,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/chili-pepper.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Chili_Pepper",
+      "revisao": 177904,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "chrysanthemum-tea-leaves",
+    "nomeEn": "Chrysanthemum Tea Leaves",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": 25,
+    "precoVenda": 25,
+    "precoCompra": 0,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/chrysanthemum-tea-leaves.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Chrysanthemum_Tea_Leaves",
+      "revisao": 178000,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "citrine",
+    "nomeEn": "Citrine",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "clareira-da-confianca",
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 380,
+    "precoCompra": 460,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/citrine.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Citrine",
+      "revisao": 186365,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "clam",
+    "nomeEn": "Clam",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 120,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/clam.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Clam",
+      "revisao": 177985,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "clay",
+    "nomeEn": "Clay",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "clareira-da-confianca",
+      "planalto-ensolarado",
+      "terras-esquecidas"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Pixie Acres"
+    ],
+    "origens": [
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 20,
+    "precoCompra": 20,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/clay.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Clay",
+      "revisao": 185869,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cocoa-bean",
+    "nomeEn": "Cocoa Bean",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [
+      "clareira-da-confianca",
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "coleta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "planalto-ensolarado"
+      }
+    ],
+    "lagos": [],
+    "energia": 450,
+    "precoVenda": 38,
+    "precoCompra": 75,
+    "semente": null,
+    "tempoCrescimentoMin": 30,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cocoa-bean.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cocoa_Bean",
+      "revisao": 192029,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "coconut",
+    "nomeEn": "Coconut",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "_biomasForaDoJogoBase": [
+      "(After Burying the Eel)",
+      "Moana Realm"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": 42,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": 33,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/coconut.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Coconut",
+      "revisao": 177936,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cod",
+    "nomeEn": "Cod",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante",
+      "clareira-da-confianca",
+      "terras-esquecidas"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Docks",
+      "The Overlook",
+      "Everafter",
+      "Glamour Gulch"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "none",
+      "branco"
+    ],
+    "energia": 150,
+    "precoVenda": 35,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cod.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cod",
+      "revisao": 188628,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "coffee-bean",
@@ -221,7 +1121,76 @@
       "revisao": 177937,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "corn",
+    "nomeEn": "Corn",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Glittering Dunes"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "praia-deslumbrante"
+      }
+    ],
+    "lagos": [],
+    "energia": 30,
+    "precoVenda": 16,
+    "precoCompra": 24,
+    "semente": "Corn Seed",
+    "tempoCrescimentoMin": 12,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/corn.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Corn",
+      "revisao": 177975,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cotton",
+    "nomeEn": "Cotton",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "jardinagem"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 37,
+    "precoCompra": null,
+    "semente": "Cotton Seed",
+    "tempoCrescimentoMin": 25,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cotton.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cotton",
+      "revisao": 168311,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "crab",
@@ -257,7 +1226,73 @@
       "revisao": 170569,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "crystal",
+    "nomeEn": "Crystal",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/crystal.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Crystal",
+      "revisao": 153578,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "cucumber",
+    "nomeEn": "Cucumber",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 145,
+    "precoVenda": 159,
+    "precoCompra": 239,
+    "semente": "Cucumber Seed",
+    "tempoCrescimentoMin": 75,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/cucumber.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Cucumber",
+      "revisao": 177905,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "dandelion",
@@ -287,7 +1322,560 @@
       "revisao": 186778,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "dark-wood",
+    "nomeEn": "Dark Wood",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/dark-wood.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Dark_Wood",
+      "revisao": 175184,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "diamond",
+    "nomeEn": "Diamond",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 600,
+    "precoCompra": 720,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/diamond.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Diamond",
+      "revisao": 175189,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "dream-shard",
+    "nomeEn": "Dream Shard",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Dream_Shard",
+      "revisao": 186777,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "dreamlight-fruit",
+    "nomeEn": "Dreamlight Fruit",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "planalto-ensolarado",
+      "clareira-da-confianca",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": 40,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": 1440,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/dreamlight-fruit.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Dreamlight_Fruit",
+      "revisao": 177943,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "dry-wood",
+    "nomeEn": "Dry Wood",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "planalto-ensolarado",
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Wishing Alps"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": 25,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/dry-wood.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Dry_Wood",
+      "revisao": 175186,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "egg",
+    "nomeEn": "Egg",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 330,
+    "precoVenda": 220,
+    "precoCompra": 220,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/egg.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Egg",
+      "revisao": 192021,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "eggplant",
+    "nomeEn": "Eggplant",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "picos-gelados"
+      }
+    ],
+    "lagos": [],
+    "energia": 451,
+    "precoVenda": 308,
+    "precoCompra": 462,
+    "semente": "Eggplant Seed",
+    "tempoCrescimentoMin": 180,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/eggplant.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Eggplant",
+      "revisao": 177906,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "emerald",
+    "nomeEn": "Emerald",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "floresta-da-bravura",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 325,
+    "precoCompra": 390,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/emerald.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Emerald",
+      "revisao": 184091,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "festive-anglerfish",
+    "nomeEn": "Festive Anglerfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "_biomasForaDoJogoBase": [
+      "(6pm to 5am)"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 2000,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/festive-anglerfish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Festive_Anglerfish",
+      "revisao": 195848,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "festive-bass",
+    "nomeEn": "Festive Bass",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 150,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/festive-bass.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Festive_Bass",
+      "revisao": 195846,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "festive-cocoa-bean",
+    "nomeEn": "Festive Cocoa Bean",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": 100,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/festive-cocoa-bean.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Festive_Cocoa_Bean",
+      "revisao": 196563,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "festive-fugu",
+    "nomeEn": "Festive Fugu",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1700,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/festive-fugu.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Festive_Fugu",
+      "revisao": 195847,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "festive-salmon",
+    "nomeEn": "Festive Salmon",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 500,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/festive-salmon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Festive_Salmon",
+      "revisao": 195844,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "festive-squid",
+    "nomeEn": "Festive Squid",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1000,
+    "precoVenda": null,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/festive-squid.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Festive_Squid",
+      "revisao": 195841,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fishy-green-egg",
+    "nomeEn": "Fishy Green Egg",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": 100,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fishy_Green_Egg",
+      "revisao": 165265,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "flower-button",
+    "nomeEn": "Flower Button",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "praca",
+      "prado-pacifico"
+    ],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Flower_Button",
+      "revisao": 177182,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "fugu",
+    "nomeEn": "Fugu",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1700,
+    "precoVenda": 900,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/fugu.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Fugu",
+      "revisao": 188636,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "garlic",
+    "nomeEn": "Garlic",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Frozen Realm",
+      "The Grove",
+      "The Lagoon",
+      "Everafter",
+      "Drowsybloom Acre",
+      "Gloommeadow"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 135,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/garlic.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Garlic",
+      "revisao": 184844,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "garnet",
@@ -323,7 +1911,196 @@
       "revisao": 177452,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "ginger",
+    "nomeEn": "Ginger",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 175,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/ginger.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Ginger",
+      "revisao": 178006,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "gooseberry",
+    "nomeEn": "Gooseberry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 600,
+    "precoVenda": 50,
+    "precoCompra": 100,
+    "semente": null,
+    "tempoCrescimentoMin": 40,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/gooseberry.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Gooseberry",
+      "revisao": 177946,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "green-passion-lily",
+    "nomeEn": "Green Passion Lily",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 28,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/green-passion-lily.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Green_Passion_Lily",
+      "revisao": 160043,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "green-rising-penstemon",
+    "nomeEn": "Green Rising Penstemon",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 35,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 40,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/green-rising-penstemon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Green_Rising_Penstemon",
+      "revisao": 184655,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "hardwood",
+    "nomeEn": "Hardwood",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "floresta-da-bravura",
+      "clareira-da-confianca",
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Pixie Acres",
+      "Honeyglow Woods"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 10,
+    "precoCompra": 10,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/hardwood.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Hardwood",
+      "revisao": 189198,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "herring",
+    "nomeEn": "Herring",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 250,
+    "precoVenda": 65,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/herring.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Herring",
+      "revisao": 188638,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "iron-ore",
@@ -362,7 +2139,169 @@
       "revisao": 175187,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "jasmine-tea-leaves",
+    "nomeEn": "Jasmine Tea Leaves",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": 25,
+    "precoVenda": 25,
+    "precoCompra": 0,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/jasmine-tea-leaves.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Jasmine_Tea_Leaves",
+      "revisao": 178007,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "kingfish",
+    "nomeEn": "Kingfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 800,
+    "precoVenda": 450,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/kingfish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Kingfish",
+      "revisao": 188640,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "lancetfish",
+    "nomeEn": "Lancetfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "azul",
+      "branco"
+    ],
+    "energia": 1300,
+    "precoVenda": 650,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/lancetfish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Lancetfish",
+      "revisao": 188643,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "leek",
+    "nomeEn": "Leek",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "terras-esquecidas"
+      }
+    ],
+    "lagos": [],
+    "energia": 228,
+    "precoVenda": 309,
+    "precoCompra": 464,
+    "semente": "Leek Seed",
+    "tempoCrescimentoMin": 120,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/leek.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Leek",
+      "revisao": 178020,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "lemon",
+    "nomeEn": "Lemon",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "floresta-da-bravura",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "coleta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 400,
+    "precoVenda": 33,
+    "precoCompra": 67,
+    "semente": null,
+    "tempoCrescimentoMin": 27,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/lemon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Lemon",
+      "revisao": 182694,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "lettuce",
@@ -398,7 +2337,37 @@
       "revisao": 177910,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "lobster",
+    "nomeEn": "Lobster",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1600,
+    "precoVenda": 950,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/lobster.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Lobster",
+      "revisao": 170589,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "milk",
@@ -426,7 +2395,1292 @@
       "revisao": 196386,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mint",
+    "nomeEn": "Mint",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 155,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/mint.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mint",
+      "revisao": 182718,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "mushroom",
+    "nomeEn": "Mushroom",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 105,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/mushroom.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Mushroom",
+      "revisao": 184847,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "okra",
+    "nomeEn": "Okra",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "clareira-da-confianca"
+      }
+    ],
+    "lagos": [],
+    "energia": 31,
+    "precoVenda": 114,
+    "precoCompra": 171,
+    "semente": "Okra Seed",
+    "tempoCrescimentoMin": 120,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/okra.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Okra",
+      "revisao": 177911,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "onion",
+    "nomeEn": "Onion",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "floresta-da-bravura"
+      }
+    ],
+    "lagos": [],
+    "energia": 146,
+    "precoVenda": 170,
+    "precoCompra": 255,
+    "semente": "Onion Seed",
+    "tempoCrescimentoMin": 75,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/onion.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Onion",
+      "revisao": 177912,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "onyx",
+    "nomeEn": "Onyx",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [],
+    "_biomasForaDoJogoBase": [
+      "Anywhere"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 300,
+    "precoCompra": 360,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/onyx.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Onyx",
+      "revisao": 164341,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "oolong-tea-leaves",
+    "nomeEn": "Oolong Tea Leaves",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": 25,
+    "precoVenda": 25,
+    "precoCompra": 0,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/oolong-tea-leaves.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Oolong_Tea_Leaves",
+      "revisao": 178013,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "orange-and-red-marsh-milkweed",
+    "nomeEn": "Orange & Red Marsh Milkweed",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 66,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 60,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/orange-and-red-marsh-milkweed.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Orange_&_Red_Marsh_Milkweed",
+      "revisao": 140085,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "orange-houseleek",
+    "nomeEn": "Orange Houseleek",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 52,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 40,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/orange-houseleek.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Orange_Houseleek",
+      "revisao": 168146,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "orange-marsh-milkweed",
+    "nomeEn": "Orange Marsh Milkweed",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 33,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/orange-marsh-milkweed.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Orange_Marsh_Milkweed",
+      "revisao": 168320,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "orange-nasturtium",
+    "nomeEn": "Orange Nasturtium",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 60,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 40,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/orange-nasturtium.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Orange_Nasturtium",
+      "revisao": 152881,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "orange-star-lily",
+    "nomeEn": "Orange Star Lily",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 43,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 40,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/orange-star-lily.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Orange_Star_Lily",
+      "revisao": 184100,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "oregano",
+    "nomeEn": "Oregano",
+    "tipo": "ingredient",
+    "categoria": "especiaria",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 95,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/oregano.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Oregano",
+      "revisao": 178014,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "oyster",
+    "nomeEn": "Oyster",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 250,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/oyster.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Oyster",
+      "revisao": 196251,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "peanut",
+    "nomeEn": "Peanut",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 300,
+    "precoVenda": 200,
+    "precoCompra": 200,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/peanut.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Peanut",
+      "revisao": 177993,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pebbles",
+    "nomeEn": "Pebbles",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "praia-deslumbrante",
+      "floresta-da-bravura",
+      "planalto-ensolarado",
+      "terras-esquecidas"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Wishing Alps"
+    ],
+    "origens": [
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 10,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/pebbles.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pebbles",
+      "revisao": 184095,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "perch",
+    "nomeEn": "Perch",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "floresta-da-bravura",
+      "planalto-ensolarado"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Grove",
+      "The Lagoon"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco"
+    ],
+    "energia": 400,
+    "precoVenda": 80,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/perch.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Perch",
+      "revisao": 188646,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "peridot",
+    "nomeEn": "Peridot",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "prado-pacifico",
+      "praia-deslumbrante"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Grasslands",
+      "The Promenade"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 200,
+    "precoCompra": 240,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/peridot.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Peridot",
+      "revisao": 175599,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pike",
+    "nomeEn": "Pike",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1500,
+    "precoVenda": 800,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/pike.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pike",
+      "revisao": 188647,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pink-bromeliad",
+    "nomeEn": "Pink Bromeliad",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 27,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/pink-bromeliad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pink_Bromeliad",
+      "revisao": 184650,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pink-houseleek",
+    "nomeEn": "Pink Houseleek",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 35,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/pink-houseleek.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pink_Houseleek",
+      "revisao": 140426,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pink-hydrangea",
+    "nomeEn": "Pink Hydrangea",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 22,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/pink-hydrangea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pink_Hydrangea",
+      "revisao": 168143,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "potato",
+    "nomeEn": "Potato",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Wild Tangle"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "terras-esquecidas"
+      }
+    ],
+    "lagos": [],
+    "energia": 113,
+    "precoVenda": 126,
+    "precoCompra": 189,
+    "semente": "Potato Seed",
+    "tempoCrescimentoMin": 35,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/potato.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Potato",
+      "revisao": 177915,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "pumpkin",
+    "nomeEn": "Pumpkin",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "terras-esquecidas"
+      }
+    ],
+    "lagos": [],
+    "energia": 187,
+    "precoVenda": 664,
+    "precoCompra": 996,
+    "semente": "Pumpkin Seed",
+    "tempoCrescimentoMin": 240,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/pumpkin.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Pumpkin",
+      "revisao": 196385,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "purple-bell-flower",
+    "nomeEn": "Purple Bell Flower",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/purple-bell-flower.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Purple_Bell_Flower",
+      "revisao": 184099,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "purple-button",
+    "nomeEn": "Purple Button",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Purple_Button",
+      "revisao": 165067,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "purple-falling-penstemon",
+    "nomeEn": "Purple Falling Penstemon",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 23,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/purple-falling-penstemon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Purple_Falling_Penstemon",
+      "revisao": 177453,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "purple-hydrangea",
+    "nomeEn": "Purple Hydrangea",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 39,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 40,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/purple-hydrangea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Purple_Hydrangea",
+      "revisao": 144051,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "purple-impatiens",
+    "nomeEn": "Purple Impatiens",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 40,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/purple-impatiens.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Purple_Impatiens",
+      "revisao": 144150,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "purple-marsh-milkweed",
+    "nomeEn": "Purple Marsh Milkweed",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/purple-marsh-milkweed.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Purple_Marsh_Milkweed",
+      "revisao": 160041,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "purple-rising-penstemon",
+    "nomeEn": "Purple Rising Penstemon",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/purple-rising-penstemon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Purple_Rising_Penstemon",
+      "revisao": 174664,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "rainbow-trout",
+    "nomeEn": "Rainbow Trout",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "prado-pacifico",
+      "floresta-da-bravura"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Oasis",
+      "Everafter"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 300,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/rainbow-trout.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Rainbow_Trout",
+      "revisao": 188650,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "raspberry",
+    "nomeEn": "Raspberry",
+    "tipo": "ingredient",
+    "categoria": "fruta",
+    "biomas": [
+      "praca",
+      "prado-pacifico"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "coleta"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "praca"
+      }
+    ],
+    "lagos": [],
+    "energia": 275,
+    "precoVenda": 21,
+    "precoCompra": 42,
+    "semente": null,
+    "tempoCrescimentoMin": 17,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/raspberry.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Raspberry",
+      "revisao": 177957,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "red-bell-flower",
+    "nomeEn": "Red Bell Flower",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 23,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/red-bell-flower.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Red_Bell_Flower",
+      "revisao": 189972,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "red-bromeliad",
+    "nomeEn": "Red Bromeliad",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 27,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/red-bromeliad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Red_Bromeliad",
+      "revisao": 168147,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "red-daisy",
+    "nomeEn": "Red Daisy",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 48,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 60,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/red-daisy.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Red_Daisy",
+      "revisao": 174665,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "red-falling-penstemon",
+    "nomeEn": "Red Falling Penstemon",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 18,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/red-falling-penstemon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Red_Falling_Penstemon",
+      "revisao": 174661,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "red-nasturtium",
+    "nomeEn": "Red Nasturtium",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 40,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/red-nasturtium.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Red_Nasturtium",
+      "revisao": 184660,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "red-passion-lily",
+    "nomeEn": "Red Passion Lily",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 38,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/red-passion-lily.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Red_Passion_Lily",
+      "revisao": 140905,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "rice",
+    "nomeEn": "Rice",
+    "tipo": "ingredient",
+    "categoria": "grao",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "clareira-da-confianca"
+      }
+    ],
+    "lagos": [],
+    "energia": 59,
+    "precoVenda": 61,
+    "precoCompra": 92,
+    "semente": "Rice Seed",
+    "tempoCrescimentoMin": 50,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/rice.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Rice",
+      "revisao": 196602,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "rich-soil",
+    "nomeEn": "Rich Soil",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Rich_Soil",
+      "revisao": 180245,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "ruby",
+    "nomeEn": "Ruby",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [],
+    "_biomasForaDoJogoBase": [
+      "Vitalys Mine",
+      "Mythopia"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 350,
+    "precoCompra": 420,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Ruby",
+      "revisao": 159778,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "salmon",
@@ -464,7 +3718,467 @@
       "revisao": 188653,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sand",
+    "nomeEn": "Sand",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Glittering Dunes",
+      "Glamour Gulch"
+    ],
+    "origens": [
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 8,
+    "precoCompra": 8,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/sand.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sand",
+      "revisao": 175586,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sapphire",
+    "nomeEn": "Sapphire",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [],
+    "_biomasForaDoJogoBase": [
+      "Vitalys Mine"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 350,
+    "precoCompra": 420,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sapphire",
+      "revisao": 159775,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "scallop",
+    "nomeEn": "Scallop",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 125,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/scallop.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Scallop",
+      "revisao": 188382,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-amethyst",
+    "nomeEn": "Shiny Amethyst",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "picos-gelados",
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 2000,
+    "precoCompra": 2400,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Amethyst",
+      "revisao": 169698,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-aquamarine",
+    "nomeEn": "Shiny Aquamarine",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "praia-deslumbrante",
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 1000,
+    "precoCompra": 1200,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Aquamarine",
+      "revisao": 169699,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-citrine",
+    "nomeEn": "Shiny Citrine",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "clareira-da-confianca",
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 1520,
+    "precoCompra": 1820,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Citrine",
+      "revisao": 170425,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-diamond",
+    "nomeEn": "Shiny Diamond",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 2400,
+    "precoCompra": 2880,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Diamond",
+      "revisao": 169701,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-emerald",
+    "nomeEn": "Shiny Emerald",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "floresta-da-bravura",
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 1300,
+    "precoCompra": 1560,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Emerald",
+      "revisao": 169702,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-garnet",
+    "nomeEn": "Shiny Garnet",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "praca",
+      "prado-pacifico"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Plains",
+      "The Wastes"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 640,
+    "precoCompra": 770,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Garnet",
+      "revisao": 169703,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-peridot",
+    "nomeEn": "Shiny Peridot",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "prado-pacifico",
+      "praia-deslumbrante"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Grasslands",
+      "The Promenade"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 800,
+    "precoCompra": 960,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Peridot",
+      "revisao": 169704,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-ruby",
+    "nomeEn": "Shiny Ruby",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [],
+    "_biomasForaDoJogoBase": [
+      "Vitalys Mine",
+      "Mythopia"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 1400,
+    "precoCompra": 1680,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Ruby",
+      "revisao": 169705,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-sapphire",
+    "nomeEn": "Shiny Sapphire",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [],
+    "_biomasForaDoJogoBase": [
+      "Vitalys Mine"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 1400,
+    "precoCompra": 1680,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Sapphire",
+      "revisao": 169706,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-topaz",
+    "nomeEn": "Shiny Topaz",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "praca"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Docks",
+      "The Courtyard",
+      "The Bind"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 960,
+    "precoCompra": 1150,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Topaz",
+      "revisao": 186362,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "shiny-tourmaline",
+    "nomeEn": "Shiny Tourmaline",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 1680,
+    "precoCompra": 2020,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Shiny_Tourmaline",
+      "revisao": 169708,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "shrimp",
@@ -497,7 +4211,253 @@
       "revisao": 170611,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "slush-ice",
+    "nomeEn": "Slush Ice",
+    "tipo": "ingredient",
+    "categoria": "gelo",
+    "biomas": [],
+    "origens": [
+      "chez-remy"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 225,
+    "precoVenda": 150,
+    "precoCompra": 150,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/slush-ice.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Slush_Ice",
+      "revisao": 182724,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "snowball",
+    "nomeEn": "Snowball",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Wishing Alps"
+    ],
+    "origens": [
+      "escavacao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": 25,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/snowball.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Snowball",
+      "revisao": 168373,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "softwood",
+    "nomeEn": "Softwood",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [
+      "praca",
+      "prado-pacifico",
+      "floresta-da-bravura",
+      "clareira-da-confianca"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Ancient's Landing",
+      "Ancient's Landing",
+      "Ancient's Landing",
+      "Ancient's Landing"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 5,
+    "precoCompra": 5,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/softwood.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Softwood",
+      "revisao": 196757,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "sole",
+    "nomeEn": "Sole",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Docks",
+      "The Overlook"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 500,
+    "precoVenda": 200,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/sole.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Sole",
+      "revisao": 188659,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "soya",
+    "nomeEn": "Soya",
+    "tipo": "ingredient",
+    "categoria": "laticinio",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "planalto-ensolarado"
+      }
+    ],
+    "lagos": [],
+    "energia": 58,
+    "precoVenda": 69,
+    "precoCompra": 104,
+    "semente": "Soya Seed",
+    "tempoCrescimentoMin": 90,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/soya.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Soya",
+      "revisao": 192061,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "spinach",
+    "nomeEn": "Spinach",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "clareira-da-confianca"
+      }
+    ],
+    "lagos": [],
+    "energia": 60,
+    "precoVenda": 41,
+    "precoCompra": 62,
+    "semente": "Spinach Seed",
+    "tempoCrescimentoMin": 60,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/spinach.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Spinach",
+      "revisao": 177922,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "squid",
+    "nomeEn": "Squid",
+    "tipo": "ingredient",
+    "categoria": "fruto-do-mar",
+    "biomas": [
+      "clareira-da-confianca",
+      "terras-esquecidas"
+    ],
+    "_biomasForaDoJogoBase": [
+      "Mythopia"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "azul",
+      "branco"
+    ],
+    "energia": 1000,
+    "precoVenda": 500,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/squid.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Squid",
+      "revisao": 175804,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "sugarcane",
@@ -534,7 +4494,7 @@
       "revisao": 191024,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "sunflower",
@@ -564,7 +4524,37 @@
       "revisao": 184665,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "swordfish",
+    "nomeEn": "Swordfish",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1500,
+    "precoVenda": 700,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/swordfish.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Swordfish",
+      "revisao": 188661,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "tilapia",
@@ -601,7 +4591,7 @@
       "revisao": 188663,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "tomato",
@@ -640,7 +4630,177 @@
       "revisao": 192089,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "topaz",
+    "nomeEn": "Topaz",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "praca"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Docks",
+      "The Courtyard",
+      "The Bind"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 240,
+    "precoCompra": 290,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/topaz.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Topaz",
+      "revisao": 196758,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tourmaline",
+    "nomeEn": "Tourmaline",
+    "tipo": "gem",
+    "categoria": "gema",
+    "biomas": [
+      "planalto-ensolarado",
+      "picos-gelados"
+    ],
+    "origens": [
+      "barraca-gemas-aladdin",
+      "mineracao"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 420,
+    "precoCompra": 500,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/tourmaline.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tourmaline",
+      "revisao": 142109,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "tuna",
+    "nomeEn": "Tuna",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "clareira-da-confianca",
+      "terras-esquecidas"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Bind",
+      "Wishing Alps"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [
+      "branco",
+      "azul"
+    ],
+    "energia": 350,
+    "precoVenda": 95,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/tuna.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Tuna",
+      "revisao": 188664,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "vanilla",
+    "nomeEn": "Vanilla",
+    "tipo": "ingredient",
+    "categoria": "adocante",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "_biomasForaDoJogoBase": [
+      "The Lion King Realm",
+      "Mythopia"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 135,
+    "precoVenda": 50,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/vanilla.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Vanilla",
+      "revisao": 178018,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "walleye",
+    "nomeEn": "Walleye",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1700,
+    "precoVenda": 1100,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/walleye.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Walleye",
+      "revisao": 188665,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   },
   {
     "id": "wheat",
@@ -679,6 +4839,398 @@
       "revisao": 196310,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-05"
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "white-and-pink-falling-penstemon",
+    "nomeEn": "White & Pink Falling Penstemon",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "praca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 41,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 60,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/white-and-pink-falling-penstemon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/White_&_Pink_Falling_Penstemon",
+      "revisao": 174663,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "white-and-red-hydrangea",
+    "nomeEn": "White & Red Hydrangea",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "praia-deslumbrante"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 54,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 60,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/white-and-red-hydrangea.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/White_&_Red_Hydrangea",
+      "revisao": 161034,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "white-bell-flower",
+    "nomeEn": "White Bell Flower",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "floresta-da-bravura"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 60,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 60,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/white-bell-flower.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/White_Bell_Flower",
+      "revisao": 184101,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "white-daisy",
+    "nomeEn": "White Daisy",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 25,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/white-daisy.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/White_Daisy",
+      "revisao": 186991,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "white-impatiens",
+    "nomeEn": "White Impatiens",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 30,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/white-impatiens.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/White_Impatiens",
+      "revisao": 164335,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "white-marsh-milkweed",
+    "nomeEn": "White Marsh Milkweed",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "clareira-da-confianca"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 33,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/white-marsh-milkweed.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/White_Marsh_Milkweed",
+      "revisao": 184667,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "white-passion-lily",
+    "nomeEn": "White Passion Lily",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 38,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 30,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/white-passion-lily.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/White_Passion_Lily",
+      "revisao": 152887,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "white-sturgeon",
+    "nomeEn": "White Sturgeon",
+    "tipo": "ingredient",
+    "categoria": "peixe",
+    "biomas": [
+      "picos-gelados"
+    ],
+    "origens": [
+      "pesca"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": 1800,
+    "precoVenda": 1250,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/white-sturgeon.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/White_Sturgeon",
+      "revisao": 188666,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "wrought-iron",
+    "nomeEn": "Wrought Iron",
+    "tipo": "foraging",
+    "categoria": "material",
+    "biomas": [],
+    "origens": [],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 200,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": null,
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Wrought_Iron",
+      "revisao": 142485,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "yellow-bromeliad",
+    "nomeEn": "Yellow Bromeliad",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 73,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 60,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/yellow-bromeliad.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Yellow_Bromeliad",
+      "revisao": 184652,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "yellow-daisy",
+    "nomeEn": "Yellow Daisy",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "prado-pacifico"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 20,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 20,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/yellow-daisy.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Yellow_Daisy",
+      "revisao": 196756,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "yellow-nasturtium",
+    "nomeEn": "Yellow Nasturtium",
+    "tipo": "foraging",
+    "categoria": "flor",
+    "biomas": [
+      "terras-esquecidas"
+    ],
+    "origens": [
+      "coleta"
+    ],
+    "lojas": [],
+    "lagos": [],
+    "energia": null,
+    "precoVenda": 85,
+    "precoCompra": null,
+    "semente": null,
+    "tempoCrescimentoMin": null,
+    "tempoReaparecimentoMin": 60,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/yellow-nasturtium.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Yellow_Nasturtium",
+      "revisao": 184661,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
+  },
+  {
+    "id": "zucchini",
+    "nomeEn": "Zucchini",
+    "tipo": "ingredient",
+    "categoria": "vegetal",
+    "biomas": [
+      "planalto-ensolarado"
+    ],
+    "origens": [
+      "barraca-pateta",
+      "jardinagem"
+    ],
+    "lojas": [
+      {
+        "loja": "barraca-pateta",
+        "bioma": "planalto-ensolarado"
+      }
+    ],
+    "lagos": [],
+    "energia": 48,
+    "precoVenda": 52,
+    "precoCompra": 78,
+    "semente": "Zucchini Seed",
+    "tempoCrescimentoMin": 40,
+    "tempoReaparecimentoMin": null,
+    "horario": null,
+    "plataformas": null,
+    "imagem": "itens/zucchini.webp",
+    "fonte": {
+      "nome": "Dreamlight Valley Wiki",
+      "url": "https://dreamlightvalleywiki.com/Zucchini",
+      "revisao": 177926,
+      "licenca": "CC BY-NC-SA 4.0"
+    },
+    "verificadoEm": "2026-12-06"
   }
 ]

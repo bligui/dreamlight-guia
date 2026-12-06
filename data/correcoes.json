@@ -1,6 +1,16 @@
 {
   "_sobre": "Suas correções manuais. Cada campo aqui SUBSTITUI o valor vindo da wiki na hora de montar o site. Os scripts de importação nunca alteram este arquivo; a tarefa diária só acrescenta correções confirmadas de erros reportados. Exemplo: \"itens\": { \"tilapia\": { \"precoVenda\": 610, \"horario\": \"qualquer hora\" } }",
-  "itens": {},
+  "itens": {
+    "seaweed": {
+      "aConferir": [],
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Seaweed",
+        "licenca": "CC BY-NC-SA 4.0"
+      },
+      "verificadoEm": "2026-12-06"
+    }
+  },
   "receitas": {},
   "genericos": {}
 }

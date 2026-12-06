@@ -1,18 +1,19 @@
 ---
+import IconeCategoria from './IconeCategoria.astro';
 import Valor from './Valor.astro';
 import SeloTraducao from './SeloTraducao.astro';
 import { url, urlImagem } from '../lib/config.js';
-import { categoriaPt, biomaPorId, tipoItem } from '../lib/dados.js';
+import { categoriaPt, biomaPorId, tipoItem, rotaItem } from '../lib/dados.js';
 const { item } = Astro.props;
 const cat = categoriaPt(item.categoria);
 const tom = biomaPorId[item.biomas[0]]?.cor;
 const ondeTxt = item.biomas.length ? item.biomas.map((b) => biomaPorId[b].nome.pt).join(', ') : (item.compras[0] ? 'Compra' : '');
 ---
-<a class="card entrar" href={url(`itens/${item.id}/`)} style={tom ? `--tom:${tom}` : undefined}
+<a class="card entrar" href={url(rotaItem(item.id))} style={tom ? `--tom:${tom}` : undefined}
   data-filtravel data-tipo={tipoItem(item)} data-categoria={item.categoria} data-biomas={item.biomas.join(' ')} data-origens={item.origens.join(' ')}
   data-nome={item.nome.pt} data-venda={item.precoVenda ?? ''} data-energia={item.energia ?? ''}>
   <div class="card__foto">
-    {item.imagem ? <img src={urlImagem(item.imagem)} alt="" width="112" height="112" loading="lazy" decoding="async" /> : <span class="sem-foto" aria-hidden="true">{item.nome.pt.charAt(0)}</span>}
+    {item.imagem ? <img src={urlImagem(item.imagem)} alt="" width="112" height="112" loading="lazy" decoding="async" /> : <span class="sem-foto" aria-hidden="true"><IconeCategoria categoria={item.categoria} /></span>}
     <div class="card__cantos"><span class="selo selo--neutro selo--mini">{cat.pt}</span><SeloTraducao nome={item.nome} mini /></div>
   </div>
   <div class="card__corpo">

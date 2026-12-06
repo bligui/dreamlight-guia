@@ -1,7 +1,7 @@
 // Service worker do Guia do Vale: deixa o site funcionando sem internet.
 // Páginas: tenta a rede primeiro e guarda uma cópia; sem rede, usa a cópia.
 // Imagens, CSS e JS: usa a cópia na hora e atualiza em segundo plano.
-const VERSAO = 'guia-v2';
+const VERSAO = 'guia-v3';
 const BASE = '/dreamlight-guia/';
 const ESSENCIAIS = ['', 'receitas/', 'receitas/cozinhar/', 'itens/', 'bichinhos/', 'personagens/', 'meu-vale/', 'guia/', 'biomas/', 'offline/'].map((p) => BASE + p);
 
