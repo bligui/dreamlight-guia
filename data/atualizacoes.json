@@ -1,12 +1,33 @@
 {
   "_sobre": "Atualizações oficiais do jogo, resumidas com palavras próprias e SÓ com o que vale para o jogo base. Conteúdo de expansões e pacotes pagos fica de fora.",
-  "proxima": {
-    "titulo": "Atualização “'Ohana Holidays”",
-    "dataPrevista": "2026-12-09",
-    "resumo": "Atualização gratuita com notas oficiais publicadas em 7/12. Traz a Lilo (precisa de Stitch, Merlin e Dazzle Beach desbloqueados), com missões, recompensas de amizade e um aquário para o Pudge. Eventos: Festival Flutuante de Inverno (9 a 31/12), Presente de Dar (16 a 31/12), Festa Stitchmas (18/12 a 8/1) e Retrospectiva do Ano (9/12 a 10/1). Também renova o menu de missões (novas abas e lista de tarefas), o menu de Coleção (busca e ordenação), os filtros do mapa e os pontos de viagem rápida, além de várias correções de missões do jogo base. A nota não informa o número da versão.",
-    "fonte": { "nome": "Notas oficiais — ʻOhana Holidays", "url": "https://disneydreamlightvalley.com/en/news/update-dec-9-2026" }
-  },
+  "proxima": null,
   "lista": [
+    {
+      "id": "ohana-holidays-2026-12-09",
+      "versao": null,
+      "data": "2026-12-09",
+      "titulo": "Atualização ʻOhana Holidays",
+      "resumo": "Atualização gratuita de fim de ano. Traz a Lilo ao Vale, eventos de inverno e melhorias de menus. A nota oficial não informa o número da versão.",
+      "adicionado": [
+        "A Lilo chega ao Vale, com missões, recompensas de amizade e um aquário para o Pudge (precisa ter Stitch, Merlin e Dazzle Beach desbloqueados).",
+        "Eventos: Festival Flutuante de Inverno (9 a 31/12), Presente de Dar (16 a 31/12), Festa Stitchmas (18/12 a 8/1) e Retrospectiva do Ano (9/12 a 10/1).",
+        "O menu de Coleção ganhou busca e ordenação, e o mapa ganhou filtros novos."
+      ],
+      "mudou": [
+        "O menu de missões foi renovado, com novas abas e lista de tarefas.",
+        "Os pontos de viagem rápida foram renovados."
+      ],
+      "corrigido": [
+        "Várias correções de missões do jogo base, como uma em que o Milo não podia ser alcançado."
+      ],
+      "fontes": [
+        {
+          "nome": "Notas oficiais — ʻOhana Holidays",
+          "url": "https://disneydreamlightvalley.com/en/news/update-dec-9-2026"
+        }
+      ],
+      "verificadoEm": "2026-12-11"
+    },
     {
       "id": "1-26-2",
       "versao": "1.26.2",
@@ -15,8 +36,15 @@
       "resumo": "Pacote pequeno de correções logo depois da atualização de novembro.",
       "adicionado": [],
       "mudou": [],
-      "corrigido": ["Correções de bugs em geral. Não encontrei nota oficial detalhada desta versão; a lista entra aqui quando for publicada."],
-      "fontes": [{ "nome": "Dreamlight Valley Wiki — Version History", "url": "https://dreamlightvalleywiki.com/Version_History" }],
+      "corrigido": [
+        "Correções de bugs em geral. Não encontrei nota oficial detalhada desta versão; a lista entra aqui quando for publicada."
+      ],
+      "fontes": [
+        {
+          "nome": "Dreamlight Valley Wiki — Version History",
+          "url": "https://dreamlightvalleywiki.com/Version_History"
+        }
+      ],
       "verificadoEm": "2026-12-05"
     },
     {
@@ -47,8 +75,14 @@
         "Ajustes visuais em roupas, móveis e no farol da costa rochosa."
       ],
       "fontes": [
-        { "nome": "Notas oficiais da Gameloft (em inglês)", "url": "https://disneydreamlightvalley.com/news/update-nov-18-2026" },
-        { "nome": "Dreamlight Valley Wiki — Version History", "url": "https://dreamlightvalleywiki.com/Version_History" }
+        {
+          "nome": "Notas oficiais da Gameloft (em inglês)",
+          "url": "https://disneydreamlightvalley.com/news/update-nov-18-2026"
+        },
+        {
+          "nome": "Dreamlight Valley Wiki — Version History",
+          "url": "https://dreamlightvalleywiki.com/Version_History"
+        }
       ],
       "verificadoEm": "2026-12-05"
     }
