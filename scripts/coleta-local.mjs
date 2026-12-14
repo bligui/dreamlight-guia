@@ -1,7 +1,7 @@
 // Coleta automática da wiki, rodando neste computador (agendada pelo Windows).
 //   node scripts/coleta-local.mjs
-// Roda quando o computador está ligado. Busca só as páginas salvas há mais de 7 dias, uma requisição
-// por minuto (regras em scripts/lib/wiki-api.mjs). Se bater no limite da execução, para e continua na
+// Roda quando o computador está ligado. Confere a versão das páginas na wiki (pedido leve) e relê só
+// as que mudaram, como a wiki pediu (regras em scripts/lib/wiki-api.mjs). Se bater no limite da execução, para e continua na
 // próxima vez. Quando tudo estiver em dia, confere o site e publica os dados novos sozinha.
 // Registro de cada execução: .cache/coleta-local.log
 import { spawnSync } from 'node:child_process';
@@ -18,7 +18,7 @@ const log = (msg) => {
   console.log(linha);
   fs.appendFileSync(LOG, linha + '\n');
 };
-const env = { ...process.env, WIKI_VALIDADE_DIAS: '7', PATH: `${process.env.PATH};C:\\Program Files\\nodejs` };
+const env = { ...process.env, WIKI_CONFERIR: '1', PATH: `${process.env.PATH};C:\\Program Files\\nodejs` };
 const rodar = (cmd, args) => {
   const r = spawnSync(cmd, args, { env, encoding: 'utf8', shell: process.platform === 'win32' && cmd === 'npm' });
   const saida = `${r.stdout || ''}${r.stderr || ''}`.trim();
@@ -62,7 +62,15 @@ for (const [nome, args] of etapas) {
 
 // Compara como o Git compara ao salvar (ignora diferença só de fim de linha).
 rodar('git', ['add', '-A', 'data', 'public']);
-const mudou = spawnSync('git', ['diff', '--cached', '--quiet']).status === 1;
+// Mudança só na data "verificado em" não vale um commit por dia: publica a data nova no máximo
+// uma vez por semana. Qualquer outra mudança publica na hora.
+const diff = spawnSync('git', ['diff', '--cached', '-U0', '--', 'data', 'public'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).stdout;
+const linhas = diff.split('\n').filter((l) => /^[+-](?![+-])/.test(l));
+const houveMudanca = spawnSync('git', ['diff', '--cached', '--quiet']).status === 1; // inclui ícones (binários)
+const soData = !/^Binary files/m.test(diff) && linhas.length > 0 && linhas.every((l) => /"verificadoEm":/.test(l));
+const ultimaAuto = Number(spawnSync('git', ['log', '-1', '--format=%ct', '--grep=coleta automática'], { encoding: 'utf8' }).stdout.trim()) || 0;
+const semanaPassou = Date.now() / 1000 - ultimaAuto > 7 * 86400;
+const mudou = houveMudanca && (!soData || semanaPassou);
 if (!mudou) {
   rodar('git', ['reset', '-q']);
   rodar('git', ['checkout', '--', 'data', 'public']);

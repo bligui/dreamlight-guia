@@ -1,5 +1,15 @@
 [
   {
+    "data": "2026-12-14",
+    "titulo": "Licença dos dados e coleta da wiki nas regras combinadas",
+    "tipo": "site",
+    "itens": [
+      "Os arquivos de dados do site agora estão sob a licença CC BY-NC-SA 4.0, a mesma da Dreamlight Valley Wiki, como a equipe da wiki pediu.",
+      "A coleta automática segue as regras combinadas com a wiki: confere só a versão das páginas e baixa de novo apenas o que mudou."
+    ],
+    "fonte": null
+  },
+  {
     "data": "2026-12-11",
     "titulo": "Atualização ʻOhana Holidays já saiu",
     "tipo": "jogo",

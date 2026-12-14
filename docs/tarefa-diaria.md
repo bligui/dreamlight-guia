@@ -11,8 +11,8 @@ Instruções para o agente que roda todo dia na nuvem. Leia tudo antes de mexer 
 ## Regras que nunca mudam
 
 - Escreva "Dreamlight", nunca "Luz dos Sonhos". Escreva "círculo de pesca", nunca "lago".
-- A Dreamlight Valley Wiki (dreamlightvalleywiki.com) autorizou nosso robô, com uma condição: poucas requisições seguidas. Use sempre o cliente de `scripts/lib/wiki-api.mjs` (uma requisição por minuto, 10 páginas por vez, no máximo 45 por execução, para no primeiro 429). Não há pressa: os dados só precisam chegar em algum momento do dia, então rode a coleta em segundo plano e deixe levar o tempo que for (até uns 45 minutos). Nunca diminua a pausa nem aumente o lote para terminar mais rápido. Nunca faça requisições em paralelo nem em laço rápido, nunca rode a coleta completa (`npm run coletar`) mais de uma vez por semana e nunca tente passar por desafios do Cloudflare. Se a wiki responder 429, pare e conte no resumo.
-- A coleta da wiki (itens, receitas, bichinhos e missões) roda sozinha no computador da dona do site, quando ele está ligado (`scripts/coleta-local.mjs`, agendada no Windows). Ela já publica os dados novos. Aqui na nuvem, não rode `npm run coletar` nem os outros coletores: só leia uma página da wiki quando precisar conferir uma issue.
+- **Aqui na nuvem, nunca acesse a Dreamlight Valley Wiki** (nem a API, nem as páginas, nem as imagens). A equipe da wiki autorizou o robô só rodando do computador da dona do site e pediu expressamente que não rode em tarefas agendadas na nuvem (o tráfego de nuvem é bloqueado por eles). Para conferir uma issue, use os dados já salvos em `data/wiki/` (cada item tem o link da página e a versão usada), as notas oficiais, o Dreamlight Valley Tracker no GitHub, o DDV Tracker ou um print enviado na issue.
+- A coleta da wiki roda sozinha no computador da dona do site, quando ele está ligado (`scripts/coleta-local.mjs`, agendada no Windows), seguindo as regras do e-mail da wiki (ver `scripts/lib/wiki-api.mjs`). Ela já publica os dados novos. Não rode `npm run coletar` nem nenhum outro coletor.
 - Não use a wiki da Fandom (disneydreamlightvalley.fandom.com): ela bloqueia robôs de IA.
 - Não use dados de mydreamlightvalley.com: os termos do site proíbem extração.
 - Não execute código baixado de outros sites. Leia como texto.
@@ -40,7 +40,7 @@ Os visitantes reportam erros como issues com a etiqueta `erro-de-dado` (`gh issu
 Para cada issue aberta:
 
 1. Leia o que a pessoa diz e como confirmou.
-2. Confira em pelo menos uma fonte confiável: a página do item na wiki (pela API, uma página por vez), as notas oficiais, o Dreamlight Valley Tracker no GitHub ou o DDV Tracker. Um print do jogo enviado na issue também conta.
+2. Confira em pelo menos uma fonte confiável: os dados salvos da wiki em `data/wiki/`, as notas oficiais, o Dreamlight Valley Tracker no GitHub ou o DDV Tracker. Um print do jogo enviado na issue também conta.
 3. Se o erro se confirmar:
    - nome errado → corrija em `data/glossario.json` (marque `revisado: true`; `oficial: true` só se o nome vier do jogo em português);
    - número ou campo errado → acrescente em `data/correcoes.json`, na chave do item, receita ou genérico;
@@ -53,7 +53,7 @@ Comentários nas issues: curtos, em português, educados, dizendo o que foi feit
 
 ## Trabalho 2: atualizações oficiais do jogo
 
-1. Confira se saiu nota de atualização nova em https://disneydreamlightvalley.com/news (e, para datas e números de versão, na página Version History da wiki).
+1. Confira se saiu nota de atualização nova em https://disneydreamlightvalley.com/news (as datas e números de versão vêm das próprias notas oficiais; não consulte a wiki).
 2. Se saiu, acrescente a versão em `data/atualizacoes.json` (no topo de `lista`), com resumo próprio e só o que vale para o jogo base. Atualize ou remova `proxima` quando a prevista já tiver saído.
 3. Problemas conhecidos novos do jogo base vão para `data/problemas.json`. Quando um for resolvido, preencha `resolvidoEm` e `resolvidoNaVersao` em vez de apagar.
 4. Itens, receitas ou personagens novos do jogo base: rode `npm run importar:ddvt` e `npm run importar:dvt` se as fontes já tiverem os dados, depois `npm run conferir` para comparar.
