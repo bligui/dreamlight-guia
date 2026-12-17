@@ -26,10 +26,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Amethyst",
-      "revisao": 159777,
+      "revisao": 201371,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "anglerfish",
@@ -56,10 +56,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Anglerfish",
-      "revisao": 188623,
+      "revisao": 201110,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "apple",
@@ -91,7 +91,7 @@
       "revisao": 177928,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "aquamarine",
@@ -120,10 +120,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Aquamarine",
-      "revisao": 184090,
+      "revisao": 202400,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "asparagus",
@@ -159,7 +159,7 @@
       "revisao": 177893,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "banana",
@@ -199,7 +199,7 @@
       "revisao": 177929,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "basil",
@@ -229,7 +229,7 @@
       "revisao": 177997,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "bass",
@@ -267,10 +267,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Bass",
-      "revisao": 188624,
+      "revisao": 201111,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "bell-pepper",
@@ -306,7 +306,7 @@
       "revisao": 186546,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "black-passion-lily",
@@ -333,10 +333,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Black_Passion_Lily",
-      "revisao": 184666,
+      "revisao": 201202,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "blue-button",
@@ -365,7 +365,8 @@
       "revisao": 180416,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "blue-falling-penstemon",
@@ -392,10 +393,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Blue_Falling_Penstemon",
-      "revisao": 184651,
+      "revisao": 201205,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "blue-hydrangea",
@@ -422,10 +423,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Blue_Hydrangea",
-      "revisao": 176587,
+      "revisao": 201207,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "blue-marsh-milkweed",
@@ -452,10 +453,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Blue_Marsh_Milkweed",
-      "revisao": 184647,
+      "revisao": 201210,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "blue-passion-lily",
@@ -482,10 +483,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Blue_Passion_Lily",
-      "revisao": 184600,
+      "revisao": 201211,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "blue-star-lily",
@@ -512,10 +513,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Blue_Star_Lily",
-      "revisao": 184646,
+      "revisao": 201213,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "blueberry",
@@ -552,7 +553,7 @@
       "revisao": 177930,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "bream",
@@ -582,10 +583,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Bream",
-      "revisao": 188625,
+      "revisao": 201112,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "butter",
@@ -610,10 +611,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Butter",
-      "revisao": 196297,
+      "revisao": 201099,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "canola",
@@ -649,10 +650,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Canola",
-      "revisao": 177974,
+      "revisao": 201100,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "carp",
@@ -683,10 +684,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Carp",
-      "revisao": 188626,
+      "revisao": 201113,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "carrot",
@@ -722,7 +723,7 @@
       "revisao": 177901,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "catfish",
@@ -749,10 +750,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Catfish",
-      "revisao": 188627,
+      "revisao": 201114,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "cheese",
@@ -777,10 +778,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Cheese",
-      "revisao": 192068,
+      "revisao": 201101,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "cherry",
@@ -817,7 +818,7 @@
       "revisao": 177934,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "chili-pepper",
@@ -856,7 +857,7 @@
       "revisao": 177904,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "chrysanthemum-tea-leaves",
@@ -882,7 +883,7 @@
       "revisao": 178000,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "citrine",
@@ -911,10 +912,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Citrine",
-      "revisao": 186365,
+      "revisao": 201374,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "clam",
@@ -944,12 +945,12 @@
       "revisao": 177985,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "clay",
     "nomeEn": "Clay",
-    "tipo": "foraging",
+    "tipo": "materials",
     "categoria": "material",
     "biomas": [
       "clareira-da-confianca",
@@ -976,10 +977,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Clay",
-      "revisao": 185869,
+      "revisao": 201655,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "cocoa-bean",
@@ -1016,7 +1017,7 @@
       "revisao": 192029,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "coconut",
@@ -1050,7 +1051,7 @@
       "revisao": 177936,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "cod",
@@ -1088,10 +1089,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Cod",
-      "revisao": 188628,
+      "revisao": 201115,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "coffee-bean",
@@ -1121,7 +1122,7 @@
       "revisao": 177937,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "corn",
@@ -1157,10 +1158,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Corn",
-      "revisao": 177975,
+      "revisao": 202357,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "cotton",
@@ -1187,10 +1188,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Cotton",
-      "revisao": 168311,
+      "revisao": 201646,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "crab",
@@ -1223,15 +1224,15 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Crab",
-      "revisao": 170569,
+      "revisao": 201068,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "crystal",
     "nomeEn": "Crystal",
-    "tipo": "foraging",
+    "tipo": "materials",
     "categoria": "material",
     "biomas": [
       "terras-esquecidas"
@@ -1253,10 +1254,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Crystal",
-      "revisao": 153578,
+      "revisao": 201656,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "cucumber",
@@ -1292,7 +1293,7 @@
       "revisao": 177905,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "dandelion",
@@ -1319,10 +1320,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Dandelion",
-      "revisao": 186778,
+      "revisao": 201217,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "dark-wood",
@@ -1349,10 +1350,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Dark_Wood",
-      "revisao": 175184,
+      "revisao": 201647,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "diamond",
@@ -1380,15 +1381,15 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Diamond",
-      "revisao": 175189,
+      "revisao": 201376,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "dream-shard",
     "nomeEn": "Dream Shard",
-    "tipo": "foraging",
+    "tipo": "materials",
     "categoria": "material",
     "biomas": [],
     "origens": [],
@@ -1406,10 +1407,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Dream_Shard",
-      "revisao": 186777,
+      "revisao": 201663,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "dreamlight-fruit",
@@ -1442,7 +1443,7 @@
       "revisao": 177943,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "dry-wood",
@@ -1474,10 +1475,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Dry_Wood",
-      "revisao": 175186,
+      "revisao": 201648,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "egg",
@@ -1502,10 +1503,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Egg",
-      "revisao": 192021,
+      "revisao": 201102,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "eggplant",
@@ -1541,7 +1542,7 @@
       "revisao": 177906,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "emerald",
@@ -1570,10 +1571,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Emerald",
-      "revisao": 184091,
+      "revisao": 201377,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "festive-anglerfish",
@@ -1606,7 +1607,8 @@
       "revisao": 195848,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "festive-bass",
@@ -1636,7 +1638,8 @@
       "revisao": 195846,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "festive-cocoa-bean",
@@ -1662,7 +1665,8 @@
       "revisao": 196563,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "festive-fugu",
@@ -1692,7 +1696,8 @@
       "revisao": 195847,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "festive-salmon",
@@ -1722,7 +1727,8 @@
       "revisao": 195844,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "festive-squid",
@@ -1752,7 +1758,8 @@
       "revisao": 195841,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "fishy-green-egg",
@@ -1778,7 +1785,8 @@
       "revisao": 165265,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "flower-button",
@@ -1807,7 +1815,8 @@
       "revisao": 177182,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "fugu",
@@ -1834,10 +1843,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Fugu",
-      "revisao": 188636,
+      "revisao": 201119,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "garlic",
@@ -1875,7 +1884,7 @@
       "revisao": 184844,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "garnet",
@@ -1908,10 +1917,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Garnet",
-      "revisao": 177452,
+      "revisao": 201379,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "ginger",
@@ -1941,7 +1950,7 @@
       "revisao": 178006,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "gooseberry",
@@ -1972,7 +1981,7 @@
       "revisao": 177946,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "green-passion-lily",
@@ -1999,10 +2008,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Green_Passion_Lily",
-      "revisao": 160043,
+      "revisao": 201226,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "green-rising-penstemon",
@@ -2029,10 +2038,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Green_Rising_Penstemon",
-      "revisao": 184655,
+      "revisao": 201227,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "hardwood",
@@ -2066,10 +2075,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Hardwood",
-      "revisao": 189198,
+      "revisao": 201667,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "herring",
@@ -2097,15 +2106,15 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Herring",
-      "revisao": 188638,
+      "revisao": 201121,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "iron-ore",
     "nomeEn": "Iron Ore",
-    "tipo": "foraging",
+    "tipo": "materials",
     "categoria": "material",
     "biomas": [
       "floresta-da-bravura",
@@ -2136,10 +2145,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Iron_Ore",
-      "revisao": 175187,
+      "revisao": 201657,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "jasmine-tea-leaves",
@@ -2165,7 +2174,7 @@
       "revisao": 178007,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "kingfish",
@@ -2192,10 +2201,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Kingfish",
-      "revisao": 188640,
+      "revisao": 201125,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "lancetfish",
@@ -2225,10 +2234,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Lancetfish",
-      "revisao": 188643,
+      "revisao": 201128,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "leek",
@@ -2264,7 +2273,7 @@
       "revisao": 178020,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "lemon",
@@ -2301,7 +2310,7 @@
       "revisao": 182694,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "lettuce",
@@ -2337,7 +2346,7 @@
       "revisao": 177910,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "lobster",
@@ -2364,10 +2373,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Lobster",
-      "revisao": 170589,
+      "revisao": 201069,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "milk",
@@ -2392,10 +2401,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Milk",
-      "revisao": 196386,
+      "revisao": 201103,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "mint",
@@ -2425,7 +2434,7 @@
       "revisao": 182718,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "mushroom",
@@ -2452,10 +2461,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Mushroom",
-      "revisao": 184847,
+      "revisao": 202356,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "okra",
@@ -2491,7 +2500,7 @@
       "revisao": 177911,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "onion",
@@ -2527,7 +2536,7 @@
       "revisao": 177912,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "onyx",
@@ -2556,10 +2565,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Onyx",
-      "revisao": 164341,
+      "revisao": 201386,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "oolong-tea-leaves",
@@ -2585,7 +2594,7 @@
       "revisao": 178013,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "orange-and-red-marsh-milkweed",
@@ -2612,10 +2621,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Orange_&_Red_Marsh_Milkweed",
-      "revisao": 140085,
+      "revisao": 201232,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "orange-houseleek",
@@ -2642,10 +2651,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Orange_Houseleek",
-      "revisao": 168146,
+      "revisao": 201235,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "orange-marsh-milkweed",
@@ -2672,10 +2681,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Orange_Marsh_Milkweed",
-      "revisao": 168320,
+      "revisao": 201236,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "orange-nasturtium",
@@ -2702,10 +2711,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Orange_Nasturtium",
-      "revisao": 152881,
+      "revisao": 201237,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "orange-star-lily",
@@ -2732,10 +2741,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Orange_Star_Lily",
-      "revisao": 184100,
+      "revisao": 201239,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "oregano",
@@ -2765,7 +2774,7 @@
       "revisao": 178014,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "oyster",
@@ -2795,7 +2804,7 @@
       "revisao": 196251,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "peanut",
@@ -2820,10 +2829,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Peanut",
-      "revisao": 177993,
+      "revisao": 201104,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "pebbles",
@@ -2856,10 +2865,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Pebbles",
-      "revisao": 184095,
+      "revisao": 201665,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "perch",
@@ -2893,10 +2902,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Perch",
-      "revisao": 188646,
+      "revisao": 201132,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "peridot",
@@ -2929,10 +2938,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Peridot",
-      "revisao": 175599,
+      "revisao": 202346,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "pike",
@@ -2959,10 +2968,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Pike",
-      "revisao": 188647,
+      "revisao": 201133,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "pink-bromeliad",
@@ -2989,10 +2998,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Pink_Bromeliad",
-      "revisao": 184650,
+      "revisao": 201240,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "pink-houseleek",
@@ -3019,10 +3028,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Pink_Houseleek",
-      "revisao": 140426,
+      "revisao": 201243,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "pink-hydrangea",
@@ -3049,10 +3058,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Pink_Hydrangea",
-      "revisao": 168143,
+      "revisao": 201244,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "potato",
@@ -3091,7 +3100,7 @@
       "revisao": 177915,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "pumpkin",
@@ -3127,7 +3136,7 @@
       "revisao": 196385,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "purple-bell-flower",
@@ -3154,10 +3163,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Purple_Bell_Flower",
-      "revisao": 184099,
+      "revisao": 201249,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "purple-button",
@@ -3183,7 +3192,8 @@
       "revisao": 165067,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-12",
+    "removidoDaFonte": "2026-12-17"
   },
   {
     "id": "purple-falling-penstemon",
@@ -3210,10 +3220,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Purple_Falling_Penstemon",
-      "revisao": 177453,
+      "revisao": 201252,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "purple-hydrangea",
@@ -3240,10 +3250,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Purple_Hydrangea",
-      "revisao": 144051,
+      "revisao": 201254,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "purple-impatiens",
@@ -3270,10 +3280,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Purple_Impatiens",
-      "revisao": 144150,
+      "revisao": 201255,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "purple-marsh-milkweed",
@@ -3300,10 +3310,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Purple_Marsh_Milkweed",
-      "revisao": 160041,
+      "revisao": 201257,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "purple-rising-penstemon",
@@ -3330,10 +3340,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Purple_Rising_Penstemon",
-      "revisao": 174664,
+      "revisao": 201258,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "rainbow-trout",
@@ -3365,10 +3375,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Rainbow_Trout",
-      "revisao": 188650,
+      "revisao": 201137,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "raspberry",
@@ -3405,7 +3415,7 @@
       "revisao": 177957,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "red-bell-flower",
@@ -3432,10 +3442,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Red_Bell_Flower",
-      "revisao": 189972,
+      "revisao": 201260,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "red-bromeliad",
@@ -3462,10 +3472,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Red_Bromeliad",
-      "revisao": 168147,
+      "revisao": 201261,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "red-daisy",
@@ -3492,10 +3502,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Red_Daisy",
-      "revisao": 174665,
+      "revisao": 202401,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "red-falling-penstemon",
@@ -3522,10 +3532,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Red_Falling_Penstemon",
-      "revisao": 174661,
+      "revisao": 201264,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "red-nasturtium",
@@ -3552,10 +3562,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Red_Nasturtium",
-      "revisao": 184660,
+      "revisao": 201266,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "red-passion-lily",
@@ -3582,10 +3592,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Red_Passion_Lily",
-      "revisao": 140905,
+      "revisao": 201267,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "rice",
@@ -3621,7 +3631,7 @@
       "revisao": 196602,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "rich-soil",
@@ -3644,10 +3654,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Rich_Soil",
-      "revisao": 180245,
+      "revisao": 201651,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "ruby",
@@ -3677,10 +3687,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Ruby",
-      "revisao": 159778,
+      "revisao": 201392,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "salmon",
@@ -3715,15 +3725,15 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Salmon",
-      "revisao": 188653,
+      "revisao": 201140,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "sand",
     "nomeEn": "Sand",
-    "tipo": "foraging",
+    "tipo": "materials",
     "categoria": "material",
     "biomas": [
       "praia-deslumbrante"
@@ -3749,10 +3759,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Sand",
-      "revisao": 175586,
+      "revisao": 201669,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "sapphire",
@@ -3781,10 +3791,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Sapphire",
-      "revisao": 159775,
+      "revisao": 201393,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "scallop",
@@ -3814,7 +3824,7 @@
       "revisao": 188382,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-amethyst",
@@ -3843,10 +3853,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Amethyst",
-      "revisao": 169698,
+      "revisao": 201395,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-aquamarine",
@@ -3875,10 +3885,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Aquamarine",
-      "revisao": 169699,
+      "revisao": 201396,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-citrine",
@@ -3907,10 +3917,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Citrine",
-      "revisao": 170425,
+      "revisao": 201399,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-diamond",
@@ -3938,10 +3948,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Diamond",
-      "revisao": 169701,
+      "revisao": 201401,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-emerald",
@@ -3970,10 +3980,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Emerald",
-      "revisao": 169702,
+      "revisao": 202350,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-garnet",
@@ -4006,10 +4016,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Garnet",
-      "revisao": 169703,
+      "revisao": 201404,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-peridot",
@@ -4042,10 +4052,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Peridot",
-      "revisao": 169704,
+      "revisao": 201412,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-ruby",
@@ -4075,10 +4085,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Ruby",
-      "revisao": 169705,
+      "revisao": 202351,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-sapphire",
@@ -4107,10 +4117,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Sapphire",
-      "revisao": 169706,
+      "revisao": 201417,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-topaz",
@@ -4143,10 +4153,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Topaz",
-      "revisao": 186362,
+      "revisao": 201420,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shiny-tourmaline",
@@ -4175,10 +4185,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shiny_Tourmaline",
-      "revisao": 169708,
+      "revisao": 201421,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "shrimp",
@@ -4208,10 +4218,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Shrimp",
-      "revisao": 170611,
+      "revisao": 201070,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "slush-ice",
@@ -4239,7 +4249,7 @@
       "revisao": 182724,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "snowball",
@@ -4269,10 +4279,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Snowball",
-      "revisao": 168373,
+      "revisao": 201660,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "softwood",
@@ -4308,10 +4318,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Softwood",
-      "revisao": 196757,
+      "revisao": 201668,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "sole",
@@ -4345,10 +4355,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Sole",
-      "revisao": 188659,
+      "revisao": 201146,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "soya",
@@ -4381,10 +4391,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Soya",
-      "revisao": 192061,
+      "revisao": 201105,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "spinach",
@@ -4420,7 +4430,7 @@
       "revisao": 177922,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "squid",
@@ -4454,10 +4464,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Squid",
-      "revisao": 175804,
+      "revisao": 201067,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "sugarcane",
@@ -4491,10 +4501,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Sugarcane",
-      "revisao": 191024,
+      "revisao": 201083,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "sunflower",
@@ -4521,10 +4531,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Sunflower",
-      "revisao": 184665,
+      "revisao": 201277,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "swordfish",
@@ -4551,10 +4561,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Swordfish",
-      "revisao": 188661,
+      "revisao": 201148,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "tilapia",
@@ -4588,10 +4598,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Tilapia",
-      "revisao": 188663,
+      "revisao": 201150,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "tomato",
@@ -4627,10 +4637,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Tomato",
-      "revisao": 192089,
+      "revisao": 198084,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "topaz",
@@ -4663,10 +4673,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Topaz",
-      "revisao": 196758,
+      "revisao": 201424,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "tourmaline",
@@ -4695,10 +4705,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Tourmaline",
-      "revisao": 142109,
+      "revisao": 201425,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "tuna",
@@ -4733,10 +4743,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Tuna",
-      "revisao": 188664,
+      "revisao": 201151,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "vanilla",
@@ -4770,7 +4780,7 @@
       "revisao": 178018,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "walleye",
@@ -4797,10 +4807,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Walleye",
-      "revisao": 188665,
+      "revisao": 201153,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "wheat",
@@ -4836,10 +4846,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Wheat",
-      "revisao": 196310,
+      "revisao": 202427,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "white-and-pink-falling-penstemon",
@@ -4866,10 +4876,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/White_&_Pink_Falling_Penstemon",
-      "revisao": 174663,
+      "revisao": 201280,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "white-and-red-hydrangea",
@@ -4896,10 +4906,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/White_&_Red_Hydrangea",
-      "revisao": 161034,
+      "revisao": 201282,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "white-bell-flower",
@@ -4926,10 +4936,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/White_Bell_Flower",
-      "revisao": 184101,
+      "revisao": 201283,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "white-daisy",
@@ -4956,10 +4966,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/White_Daisy",
-      "revisao": 186991,
+      "revisao": 202338,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "white-impatiens",
@@ -4986,10 +4996,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/White_Impatiens",
-      "revisao": 164335,
+      "revisao": 201288,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "white-marsh-milkweed",
@@ -5016,10 +5026,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/White_Marsh_Milkweed",
-      "revisao": 184667,
+      "revisao": 201289,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "white-passion-lily",
@@ -5046,10 +5056,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/White_Passion_Lily",
-      "revisao": 152887,
+      "revisao": 201290,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "white-sturgeon",
@@ -5076,10 +5086,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/White_Sturgeon",
-      "revisao": 188666,
+      "revisao": 201154,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "wrought-iron",
@@ -5102,10 +5112,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Wrought_Iron",
-      "revisao": 142485,
+      "revisao": 201654,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "yellow-bromeliad",
@@ -5132,10 +5142,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Yellow_Bromeliad",
-      "revisao": 184652,
+      "revisao": 201295,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "yellow-daisy",
@@ -5162,10 +5172,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Yellow_Daisy",
-      "revisao": 196756,
+      "revisao": 201299,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "yellow-nasturtium",
@@ -5192,10 +5202,10 @@
     "fonte": {
       "nome": "Dreamlight Valley Wiki",
       "url": "https://dreamlightvalleywiki.com/Yellow_Nasturtium",
-      "revisao": 184661,
+      "revisao": 201301,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   },
   {
     "id": "zucchini",
@@ -5231,6 +5241,6 @@
       "revisao": 177926,
       "licenca": "CC BY-NC-SA 4.0"
     },
-    "verificadoEm": "2026-12-12"
+    "verificadoEm": "2026-12-17"
   }
 ]

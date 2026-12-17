@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-12",
+  "verificadoEm": "2026-12-17",
   "fonte": "https://dreamlightvalleywiki.com/Quests",
   "principais": [
     "Welcome to Dreamlight Valley",
@@ -638,7 +638,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Cinderella",
-        "revisao": 193687,
+        "revisao": 202581,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -785,7 +785,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Daisy",
-        "revisao": 195466,
+        "revisao": 202307,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -1163,7 +1163,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Goofy",
-        "revisao": 194917,
+        "revisao": 200980,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -1351,7 +1351,7 @@
           "ondeEn": "Chez Remy or Tiana's Palace eating inside the Restaurant."
         },
         {
-          "hora": "10:00 AM",
+          "hora": "10:00 PM",
           "ondeEn": "Wandering the Valley or visiting her home."
         }
       ],
@@ -1386,7 +1386,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Jasmine",
-        "revisao": 189250,
+        "revisao": 196945,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -1604,7 +1604,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Lady",
-        "revisao": 196759,
+        "revisao": 198207,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -1840,12 +1840,16 @@
         {
           "titulo": "A Tangled Web",
           "nivel": null
+        },
+        {
+          "titulo": "The Magic of Friendship!",
+          "nivel": null
         }
       ],
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Merlin",
-        "revisao": 196219,
+        "revisao": 202565,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -1919,7 +1923,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Mickey_Mouse",
-        "revisao": 190194,
+        "revisao": 202415,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -2067,7 +2071,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Minnie_Mouse",
-        "revisao": 187555,
+        "revisao": 202488,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -2583,7 +2587,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Olaf",
-        "revisao": 196085,
+        "revisao": 198114,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -2835,7 +2839,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Pocahontas",
-        "revisao": 187568,
+        "revisao": 198180,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -3333,7 +3337,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Scar",
-        "revisao": 187576,
+        "revisao": 200978,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -3396,7 +3400,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Scrooge_McDuck",
-        "revisao": 187577,
+        "revisao": 196774,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -3526,12 +3530,16 @@
         {
           "titulo": "Making Music",
           "nivel": 10
+        },
+        {
+          "titulo": "Stitching Memories",
+          "nivel": null
         }
       ],
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Stitch",
-        "revisao": 188154,
+        "revisao": 202398,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -4093,7 +4101,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Vanellope",
-        "revisao": 196659,
+        "revisao": 201944,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -4584,7 +4592,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Mickey's_Memories",
-        "revisao": 156462,
+        "revisao": 202294,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -7166,7 +7174,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/On_the_Path_of_Stars",
-        "revisao": 184710,
+        "revisao": 202331,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -18419,6 +18427,10 @@
         },
         {
           "nivel": 1,
+          "en": "Make sure you have the Horse Glamour Photo in your Inventory."
+        },
+        {
+          "nivel": 2,
           "en": "Bring the photo of your horse to Daisy."
         },
         {
@@ -18432,7 +18444,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Wishblossom_Fair:_Horse_Beauty_Contest",
-        "revisao": 150236,
+        "revisao": 202108,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -26009,7 +26021,7 @@
       "tituloEn": "A Tangled Web",
       "personagemEn": "Merlin",
       "categoriaEn": "Friendship Quest",
-      "requisitosEn": "A Raccoon's Return or A Real Godly Mess",
+      "requisitosEn": "A Raccoon's Return A Real Godly Mess or Stitching Memories",
       "recompensasEn": "",
       "objetivos": [
         {
@@ -26035,7 +26047,59 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/A_Tangled_Web",
-        "revisao": 173921,
+        "revisao": 198369,
+        "licenca": "CC BY-NC-SA 4.0"
+      }
+    },
+    "The Magic of Friendship!": {
+      "tituloEn": "The Magic of Friendship!",
+      "personagemEn": "Merlin",
+      "categoriaEn": "Friendship Quest",
+      "requisitosEn": "",
+      "recompensasEn": "",
+      "objetivos": [
+        {
+          "nivel": 1,
+          "en": "Talk to Merlin."
+        },
+        {
+          "nivel": 1,
+          "en": "Ask a Level-7 or higher Villager to collect an item for you."
+        },
+        {
+          "nivel": 1,
+          "en": "Return to your Villager friend tomorrow to collect your requested item."
+        },
+        {
+          "nivel": 1,
+          "en": "Ask Merlin what's next on your magical friendship journey."
+        },
+        {
+          "nivel": 1,
+          "en": "Reach a Level-10 Friendship with any Villager."
+        },
+        {
+          "nivel": 1,
+          "en": "Hang out with a Villager with Best Friend Glow activated."
+        },
+        {
+          "nivel": 1,
+          "en": "(To activate Best Friend Glow, fill up the bar by interacting with a Level-10 Villager."
+        },
+        {
+          "nivel": 1,
+          "en": "Try giving them their daily favorite gifts or having a daily discussion!)"
+        },
+        {
+          "nivel": 1,
+          "en": "Talk to Merlin in Dreamlight Valley."
+        }
+      ],
+      "dicasEn": [],
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/The_Magic_of_Friendship!",
+        "revisao": 202566,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -36971,7 +37035,7 @@
       "fonte": {
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Goodness_Level_Check",
-        "revisao": 170011,
+        "revisao": 202177,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
@@ -37270,6 +37334,144 @@
         "nome": "Dreamlight Valley Wiki",
         "url": "https://dreamlightvalleywiki.com/Making_Music",
         "revisao": 188481,
+        "licenca": "CC BY-NC-SA 4.0"
+      }
+    },
+    "Stitching Memories": {
+      "tituloEn": "Stitching Memories",
+      "personagemEn": "Stitch",
+      "categoriaEn": "Friendship Quest",
+      "requisitosEn": "Unlock Character :Stitch",
+      "recompensasEn": "Unlock Lilo",
+      "objetivos": [
+        {
+          "nivel": 1,
+          "en": "Go inside Stitch's House and check the Mysterious Portal."
+        },
+        {
+          "nivel": 1,
+          "en": "Talk to the Mysterious Portal (???)."
+        },
+        {
+          "nivel": 1,
+          "en": "Talk to Merlin."
+        },
+        {
+          "nivel": 1,
+          "en": "Gather Ingredients to make Lilo and Stitch's Pizza:"
+        },
+        {
+          "nivel": 2,
+          "en": "Wheat."
+        },
+        {
+          "nivel": 2,
+          "en": "Tomato."
+        },
+        {
+          "nivel": 2,
+          "en": "Cheese."
+        },
+        {
+          "nivel": 2,
+          "en": "Stitch's Best-Ever Pineapple."
+        },
+        {
+          "nivel": 2,
+          "en": "Any fruit."
+        },
+        {
+          "nivel": 1,
+          "en": "Cook Lilo and Stitch's Pizza."
+        },
+        {
+          "nivel": 1,
+          "en": "Make sure you have Lilo and Stitch's Pizza in your Inventory."
+        },
+        {
+          "nivel": 1,
+          "en": "Bring Lilo and Stitch's Pizza to Stitch."
+        },
+        {
+          "nivel": 1,
+          "en": "Glide or run along Dazzle Beach to:"
+        },
+        {
+          "nivel": 2,
+          "en": "(Make sure to stop and eat a snack if you run out of Energy!)"
+        },
+        {
+          "nivel": 2,
+          "en": "Cursed Cave entrance."
+        },
+        {
+          "nivel": 2,
+          "en": "The west part of Dazzle Beach."
+        },
+        {
+          "nivel": 2,
+          "en": "The Skull Rock Island."
+        },
+        {
+          "nivel": 2,
+          "en": "The stairs and bridge."
+        },
+        {
+          "nivel": 2,
+          "en": "The southern tip of Dazzle Beach."
+        },
+        {
+          "nivel": 1,
+          "en": "Talk to Stitch about gliding."
+        },
+        {
+          "nivel": 1,
+          "en": "Craft Scrump."
+        },
+        {
+          "nivel": 1,
+          "en": "Make sure you have Scrump in your Inventory."
+        },
+        {
+          "nivel": 1,
+          "en": "Bring Scrump to the Mysterious Portal in Stitch's House."
+        },
+        {
+          "nivel": 1,
+          "en": "Talk to Lilo."
+        },
+        {
+          "nivel": 1,
+          "en": "Explore the Memory Lilo shared. Maybe someone familiar left it behind..."
+        },
+        {
+          "nivel": 1,
+          "en": "Discuss the Memory with Lilo."
+        },
+        {
+          "nivel": 1,
+          "en": "It's finally time for Lilo to meet the Villagers!"
+        },
+        {
+          "nivel": 1,
+          "en": "Welcome Lilo back to Dreamlight Valley."
+        },
+        {
+          "nivel": 1,
+          "en": "Talk to other Villagers with Lilo!"
+        },
+        {
+          "nivel": 1,
+          "en": "Talk to Stitch."
+        }
+      ],
+      "dicasEn": [
+        "It is available after leveling unlocking Stitch and recieving a message from him about a strange portal in his home. Speaking to him after reading the mail message will automatically start the quest. This quest will unlock Lilo as a villager."
+      ],
+      "fonte": {
+        "nome": "Dreamlight Valley Wiki",
+        "url": "https://dreamlightvalleywiki.com/Stitching_Memories",
+        "revisao": 202079,
         "licenca": "CC BY-NC-SA 4.0"
       }
     },
