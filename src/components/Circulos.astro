@@ -1,0 +1,27 @@
+---
+// Cores do círculo de pesca de um peixe, com bolinha colorida. "às vezes" marca a cor menos comum.
+import { lagoPt } from '../lib/dados.js';
+const { lagos = [], asVezes = [] } = Astro.props;
+const curto = { 'sem-circulo': 'Água aberta' };
+---
+<span class="circulos">
+  {lagos.map((l) => (
+    <span class={`circulo circulo--${l}`} title={lagoPt(l)}>
+      <i aria-hidden="true"></i>{curto[l] || lagoPt(l)}{asVezes.includes(l) && <small> (às vezes)</small>}
+    </span>
+  ))}
+</span>
+
+<style>
+  .circulos { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+  .circulo { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px 2px 6px; border-radius: 999px; font-size: .85rem; font-weight: 750;
+    background: color-mix(in srgb, var(--cor) 16%, var(--surface)); border: 1px solid color-mix(in srgb, var(--cor) 45%, transparent); color: var(--ink); white-space: nowrap; }
+  .circulo small { font-weight: 600; color: var(--ink-3); }
+  .circulo i { width: 14px; height: 14px; border-radius: 50%; border: 3px solid var(--cor); box-shadow: 0 0 0 2px color-mix(in srgb, var(--cor) 30%, transparent); }
+  .circulo--branco { --cor: #b9bfd6; }
+  .circulo--azul { --cor: #3f8fe6; }
+  .circulo--dourado { --cor: #e2a72a; }
+  .circulo--verde { --cor: #3fb57a; }
+  .circulo--sem-circulo { --cor: #7f8bb5; }
+  .circulo--sem-circulo i { border-style: dashed; box-shadow: none; }
+</style>

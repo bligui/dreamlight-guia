@@ -43,6 +43,8 @@ export function ligarBotoes(raiz: ParentNode = document) {
     // Contadores "X de Y feitas": [data-contagem="chave1 chave2 ..."]
     for (const c of raiz.querySelectorAll<HTMLElement>('[data-contagem]')) {
       const chaves = c.dataset.contagem!.split(' ').filter(Boolean);
+      // Sem chaves é o contador de resultados dos filtros (receitas, itens): não mexe.
+      if (!chaves.length) continue;
       c.textContent = String(chaves.filter((k) => e.feito[k]).length);
     }
   };

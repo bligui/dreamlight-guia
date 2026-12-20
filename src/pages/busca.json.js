@@ -12,7 +12,7 @@ export function GET() {
         tipo: categoriaPt(i.categoria).pt,
         nome: i.nome.pt, nomeEn: i.nomeEn,
         url: url(rotaItem(i.id)), img: urlImagem(i.imagem),
-        resumo: [onde, i.precoVenda != null ? `${numero(i.precoVenda)} moedas` : null, usos ? `em ${usos} receita(s)` : null].filter(Boolean).join(' · '),
+        resumo: [onde, i.precoVenda != null ? `${numero(i.precoVenda)} moedas` : null, usos ? `em ${usos} ${usos === 1 ? 'receita' : 'receitas'}` : null].filter(Boolean).join(' · '),
       };
     }),
     ...receitas.map((r) => ({

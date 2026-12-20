@@ -25,7 +25,7 @@ const totais = {
 const contar = (g) => todasMissoes.filter((m) => m.grupo === g).length;
 const barrasMissoes = [
   { g: 'historia', rot: 'História principal', icone: 'livro', link: url('missoes/#historia'), total: contar('historia') },
-  { g: 'reino', rot: 'Missões dos reinos', icone: 'brilho', link: url('missoes/'), total: contar('reino') },
+  { g: 'reino', rot: 'Missões dos reinos', icone: 'brilho', link: url('missoes/#reinos'), total: contar('reino') },
   { g: 'amizade', rot: 'Missões de amizade', icone: 'coracao', link: url('personagens/'), total: contar('amizade') },
 ];
 const barras = [

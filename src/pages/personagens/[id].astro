@@ -9,6 +9,7 @@ import BotoesPessoais from '../../components/BotoesPessoais.astro';
 import { url } from '../../lib/config.js';
 import { fotoPersonagem } from '../../lib/fotos.js';
 import { filme } from '../../lib/filmes.js';
+import presentesData from '../../../data/presentes-favoritos.json';
 import { perfis, comLinks } from '../../lib/missoes.js';
 
 export function getStaticPaths() {
@@ -17,6 +18,7 @@ export function getStaticPaths() {
 const { p } = Astro.props;
 const foto = fotoPersonagem(p.id);
 const base = url();
+const presentes = presentesData[p.id] || [];
 const daqui = p.amizade.filter((a) => a.aqui);
 const deOutrasPaginas = p.amizade.filter((a) => !a.aqui);
 ---
@@ -39,6 +41,7 @@ const deOutrasPaginas = p.amizade.filter((a) => !a.aqui);
       <nav class="perfil__atalhos" aria-label="Nesta página">
         <a class="chip" href="#desbloquear">Como desbloquear</a>
         {p.rotina.length > 0 && <a class="chip" href="#rotina">Rotina</a>}
+        {presentes.length > 0 && <a class="chip" href="#presentes">Presentes</a>}
         {p.amizade.length > 0 && <a class="chip" href="#amizade">Missões de amizade</a>}
         {p.outras.length > 0 && <a class="chip" href="#outras">História e reino</a>}
       </nav>
@@ -63,6 +66,15 @@ const deOutrasPaginas = p.amizade.filter((a) => !a.aqui);
             </tbody>
           </table>
         </div>
+      </section>
+    )}
+
+    {presentes.length > 0 && (
+      <section class="bloco" id="presentes">
+        <h2><Icone nome="coracao" /> Presentes favoritos</h2>
+        <p class="perfil__nota">Os 3 favoritos do dia de {p.nome.pt} mudam todo dia, mas costumam sair destes grupos. Para ver os de hoje, fale com {p.nome.pt} e escolha a opção de dar um presente, ou abra Coleções › Personagens. Dá para trocar cada favorito uma vez por dia.</p>
+        <ul class="perfil__presentes">{presentes.map((x) => <li>{x}</li>)}</ul>
+        <p class="perfil__nota" style="margin:8px 0 0">Fonte: <a href={presentesData._fonte.url} target="_blank" rel="noopener">Dreamlight Valley Wiki: Gifts</a> (CC BY-NC-SA 4.0), resumo nosso.</p>
       </section>
     )}
 
@@ -132,4 +144,5 @@ const deOutrasPaginas = p.amizade.filter((a) => !a.aqui);
   .perfil__links { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
   .perfil__links small { color: var(--ink-3); }
   .perfil__rodape { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; margin: 22px 0 10px; font-size: .85rem; color: var(--ink-3); }
+  .perfil__presentes { margin: 10px 0 0; padding-left: 1.2em; display: grid; gap: 6px; }
 </style>

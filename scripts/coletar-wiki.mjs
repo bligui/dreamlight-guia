@@ -138,9 +138,18 @@ function minutosDe(valor) {
   return num(valor);
 }
 
+// Cor do círculo de pesca ("pool" no infobox). Vem como "Gold", "{{pool|Blue}}, can be {{pool|White}}"
+// ou "{{pool|None}} or {{pool|White}}". None = água aberta, fora dos círculos.
+const corDoCirculo = (c) => (/^none$/i.test(c) ? 'sem-circulo' : LAGOS[c[0].toUpperCase() + c.slice(1).toLowerCase()] || null);
+const CORES_POOL = /\b(White|Blue|Gold|Green|Purple|Rainbow|None)\b/gi;
 function lagosDe(valor) {
   if (!valor) return [];
-  return [...valor.matchAll(/\{\{pool\|([A-Za-z]+)\}\}/gi)].map((m) => LAGOS[m[1]] || m[1].toLowerCase());
+  return [...new Set([...valor.matchAll(CORES_POOL)].map((m) => corDoCirculo(m[1])).filter(Boolean))];
+}
+// Cores que a wiki marca como "can be" (aparece às vezes ali, não é o lugar de costume).
+function lagosAsVezesDe(valor) {
+  const i = (valor || '').search(/can be/i);
+  return i < 0 ? [] : lagosDe(valor.slice(i));
 }
 
 function ingredientesDe(valor) {
@@ -221,6 +230,7 @@ async function coletarItem(titulo) {
     origens,
     lojas,
     lagos: lagosDe(ib.pool),
+    lagosAsVezes: lagosAsVezesDe(ib.pool),
     energia: num(ib.energy),
     precoVenda: num(ib.sellprice),
     precoCompra: num(ib.buyprice),

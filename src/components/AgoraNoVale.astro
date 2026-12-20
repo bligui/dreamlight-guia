@@ -33,7 +33,7 @@ const lista = bichinhos.flatMap((b) => b.variantes.filter((v) => v.agenda).map((
       const agora = new Date(), dia = DIAS[agora.getDay()], h = agora.getHours();
       const ja = lista.filter((x) => dentro(x.a[dia], h));
       const hora = agora.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
-      raiz.querySelector('[data-agora-quando]').textContent = `${NOMES[agora.getDay()]}, ${hora}: ${ja.length} variante(s) de bichinho aparecendo agora.`;
+      raiz.querySelector('[data-agora-quando]').textContent = `${NOMES[agora.getDay()]}, ${hora}: ${ja.length === 1 ? '1 variante de bichinho aparecendo' : `${ja.length} variantes de bichinho aparecendo`} agora.`;
       raiz.querySelector('[data-agora-grade]').innerHTML = ja.length
         ? ja.map((x) => `<div class="agora__item">${x.i ? `<img src="${esc(x.i)}" alt="" width="48" height="48" loading="lazy">` : '<span class="sem-foto sem-foto--linha" aria-hidden="true">•</span>'}<div><strong>${esc(x.n)}</strong><span>${esc(x.b)}${x.c ? ` · gosta de ${esc(x.c)}` : ''}</span></div></div>`).join('')
         : '<p>Nenhuma variante rara neste horário. Volte mais tarde!</p>';

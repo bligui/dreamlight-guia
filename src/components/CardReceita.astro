@@ -5,6 +5,7 @@ import SeloTraducao from './SeloTraducao.astro';
 import { url, urlImagem } from '../lib/config.js';
 import { categoriaReceitaPt, lucroReceita, energiaPorIngrediente, rotaReceita } from '../lib/dados.js';
 const { receita } = Astro.props;
+const qtdIngredientes = receita.ingredientes.reduce((s, i) => s + i.qtd, 0);
 const tons = { entrada: '#7fa6e6', 'prato-principal': '#687cc8', sobremesa: '#d8a6c6' };
 ---
 <a class="card entrar" href={url(rotaReceita(receita.id))} style={`--tom:${tons[receita.categoria] || '#aeb3e3'}`}
@@ -17,7 +18,7 @@ const tons = { entrada: '#7fa6e6', 'prato-principal': '#687cc8', sobremesa: '#d8
   </div>
   <div class="card__corpo">
     <span class="card__nome">{receita.nome.pt}</span>
-    <span class="card__sub">{categoriaReceitaPt(receita.categoria).pt} · {receita.ingredientes.reduce((s, i) => s + i.qtd, 0)} ingrediente(s)</span>
+    <span class="card__sub">{categoriaReceitaPt(receita.categoria).pt} · {qtdIngredientes} {qtdIngredientes === 1 ? 'ingrediente' : 'ingredientes'}</span>
     <span class="card__numeros">
       <Valor tipo="moeda" valor={receita.precoVenda} minimo={receita.valoresMinimos} />
       <Valor tipo="energia" valor={receita.energia} minimo={receita.valoresMinimos} />

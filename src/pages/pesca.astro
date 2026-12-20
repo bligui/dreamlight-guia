@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import Valor from '../components/Valor.astro';
+import Circulos from '../components/Circulos.astro';
+import { url, urlImagem } from '../lib/config.js';
+import { itens, biomas, rotaItem } from '../lib/dados.js';
+
+// Peixes e frutos do mar do jogo base que saem de círculo de pesca (os de evento não têm cor fixa e ficam de fora).
+const pescados = itens.filter((i) => i.origens.includes('pesca') && i.lagos?.length).sort((a, b) => (b.precoVenda ?? 0) - (a.precoVenda ?? 0));
+const asVezes = (i, cor) => (i.lagosAsVezes || []).includes(cor);
+const cores = [
+  { id: 'dourado', titulo: 'Círculo dourado', texto: 'Os raros e mais caros. Alguns pedem que você fisgue mais de uma vez antes de sair da água.' },
+  { id: 'azul', titulo: 'Círculo azul', texto: 'Peixes de valor médio. Vários também aparecem às vezes no branco.' },
+  { id: 'branco', titulo: 'Círculo branco', texto: 'Os mais comuns de cada bioma. É o círculo que você mais vai encontrar.' },
+  { id: 'sem-circulo', titulo: 'Água aberta (fora dos círculos)', texto: 'Jogando a linha em qualquer lugar da água, sem círculo, só saem estes.' },
+].map((c) => ({ ...c, lista: pescados.filter((i) => i.lagos.includes(c.id)) }));
+// Tabela bioma × cor: só biomas com algum peixe.
+const tabela = biomas
+  .map((b) => ({ b, por: Object.fromEntries(['branco', 'azul', 'dourado'].map((cor) => [cor, pescados.filter((i) => i.biomas.includes(b.id) && i.lagos.includes(cor)).sort((x, y) => asVezes(x, cor) - asVezes(y, cor))])) }))
+  .filter((l) => Object.values(l.por).some((x) => x.length));
+---
+<Base titulo="Pesca por cor de círculo" descricao="Qual peixe sai em cada cor de círculo de pesca (branco, azul e dourado) em cada bioma de Disney Dreamlight Valley.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Pesca por cor de círculo</h1>
+      <p>Jogar a linha em qualquer lugar da água dá peixe comum. Os peixes que valem mais saem dos círculos de ondulação, e a cor do círculo diz o que pode vir: branco, azul ou dourado. Cada bioma tem os seus.</p>
+    </header>
+
+    <nav class="pesca-cores" aria-label="Ir para a cor">
+      {cores.map((c) => <a href={`#${c.id}`}><Circulos lagos={[c.id]} /> <span>{c.lista.length}</span></a>)}
+    </nav>
+
+    <div class="aviso aviso--info" style="margin:18px 0 8px"><Icone nome="info" />
+      <span><strong>Dicas:</strong> a isca milagrosa (Miracle Fishing Bait, feita com alga vermelha, que às vezes sai pescando) transforma o próximo círculo branco em dourado. O barco da Moana dá peixe de graça de tempos em tempos e, conforme você melhora o barco, pescar gasta menos energia.</span>
+    </div>
+
+    {cores.map((c) => (
+      <section class="secao" id={c.id}>
+        <div class="secao__topo"><h2><Circulos lagos={[c.id]} /> {c.titulo}</h2></div>
+        <p class="pesca-texto">{c.texto}</p>
+        <div class="pesca-grade">
+          {c.lista.map((i) => (
+            <a class="card pescado" href={url(rotaItem(i.id))}>
+              {i.imagem ? <img src={urlImagem(i.imagem)} alt="" width="56" height="56" loading="lazy" /> : <span class="sem-foto sem-foto--linha" aria-hidden="true">•</span>}
+              <div>
+                <strong>{i.nome.pt}{asVezes(i, c.id) && <small class="pescado__asvezes"> às vezes</small>}</strong>
+                <span>{i.biomas.map((b) => biomas.find((x) => x.id === b)?.nome.pt).filter(Boolean).join(', ')}{i.horario && ` · só ${i.horario}`}</span>
+                <Valor tipo="moeda" valor={i.precoVenda} />
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <section class="secao" id="por-bioma">
+      <div class="secao__topo"><h2><Icone nome="mapa" /> Por bioma</h2></div>
+      <p class="pesca-texto">O que procurar em cada círculo, bioma por bioma. Em itálico, o peixe que só aparece ali de vez em quando.</p>
+      <div class="tabela-rolagem">
+        <table class="pesca-tabela">
+          <thead><tr><th>Bioma</th><th><Circulos lagos={['branco']} /></th><th><Circulos lagos={['azul']} /></th><th><Circulos lagos={['dourado']} /></th></tr></thead>
+          <tbody>
+            {tabela.map(({ b, por }) => (
+              <tr>
+                <th scope="row"><a class="selo selo-bioma" style={`--tom:${b.cor}`} href={url(`biomas/${b.id}/`)}><i></i>{b.nome.pt}</a></th>
+                {['branco', 'azul', 'dourado'].map((cor) => (
+                  <td>{por[cor].length ? por[cor].map((i, n) => <>{n > 0 && ', '}<a href={url(rotaItem(i.id))}>{asVezes(i, cor) ? <em>{i.nome.pt}</em> : i.nome.pt}</a></>) : '—'}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="secao">
+      <p class="nota-conferir">O peixe chamado Dourado (Bream, em inglês) sai no círculo <strong>azul</strong>: o nome é do peixe, não da cor do círculo.</p>
+      <p class="nota-conferir">As fontes divergem em dois peixes: para o Dourado, o Dreamlight Valley Tracker indica só o círculo azul; para a Perca, indica branco ou azul. Aqui seguimos a página de cada peixe na Dreamlight Valley Wiki. Se você confirmar no jogo, use “Reportar erro” na página do peixe.</p>
+      <p class="nota-conferir">Fontes: <a href="https://dreamlightvalleywiki.com/Fishing" target="_blank" rel="noopener">Dreamlight Valley Wiki: Fishing</a> e a página de cada peixe (CC BY-NC-SA 4.0), conferidas com o <a href="https://github.com/marianaciaparini/dreamlight-valley-tracker" target="_blank" rel="noopener">Dreamlight Valley Tracker</a>. Peixes de evento e de expansões pagas não entram.</p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .pesca-cores { display: flex; flex-wrap: wrap; gap: 10px; }
+  .pesca-cores a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink-2); font-weight: 700; padding: 6px 10px 6px 6px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); }
+  .pesca-cores a:hover { border-color: var(--accent); }
+  .secao__topo h2 :global(svg) { width: 24px; height: 24px; }
+  .secao__topo h2 { display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pesca-texto { color: var(--ink-2); margin: 0 0 12px; max-width: 70ch; }
+  .pesca-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
+  .pescado { flex-direction: row; align-items: center; gap: 12px; padding: 10px 14px; }
+  .pescado img { width: 56px; height: 56px; object-fit: contain; flex-shrink: 0; }
+  .pescado div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .pescado span { font-size: .85rem; color: var(--ink-2); }
+  .pescado__asvezes { font-size: .72rem; font-weight: 700; color: var(--ink-3); }
+  .tabela-rolagem { overflow-x: auto; }
+  .pesca-tabela { width: 100%; border-collapse: collapse; min-width: 640px; }
+  .pesca-tabela th, .pesca-tabela td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .pesca-tabela td { font-size: .92rem; }
+  .pesca-tabela thead th { font-size: .85rem; }
+  .pesca-tabela em { color: var(--ink-3); }
+</style>

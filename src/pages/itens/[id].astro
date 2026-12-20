@@ -6,6 +6,7 @@ import Valor from '../../components/Valor.astro';
 import SeloTraducao from '../../components/SeloTraducao.astro';
 import SeloVerificado from '../../components/SeloVerificado.astro';
 import BotaoReportar from '../../components/BotaoReportar.astro';
+import Circulos from '../../components/Circulos.astro';
 import BotoesPessoais from '../../components/BotoesPessoais.astro';
 import { url, urlImagem } from '../../lib/config.js';
 import { itens, biomaPorId, receitasComItem, categoriaPt, origemPt, lagoPt, formatarTempo, genericoPorId, numero, rotaReceita, slugItem, rotaItem } from '../../lib/dados.js';
@@ -38,7 +39,7 @@ const nomeLoja = { 'barraca-pateta': 'Barraca do Pateta', 'chez-remy': 'Chez Rem
           <div class="fato"><dt>Energia{conferir('energia')}</dt><dd>{item.energia != null ? <Valor tipo="energia" valor={item.energia} /> : item.incompleto ? '—' : <span title="Não pode ser comido">não comestível</span>}</dd></div>
           {item.tempoCrescimentoMin != null && <div class="fato"><dt>Crescimento</dt><dd>{formatarTempo(item.tempoCrescimentoMin)}</dd></div>}
           {item.tempoReaparecimentoMin != null && <div class="fato"><dt>Reaparece em</dt><dd>{formatarTempo(item.tempoReaparecimentoMin)}</dd></div>}
-          {item.lagos.length > 0 && <div class="fato"><dt>Círculo de pesca</dt><dd>{item.lagos.map(lagoPt).join(' ou ')}</dd></div>}
+          {item.lagos.length > 0 && <div class="fato"><dt>Círculo de pesca</dt><dd><Circulos lagos={item.lagos} asVezes={item.lagosAsVezes} /> <a href={url('pesca/')} style="font-size:.82rem">o que é?</a></dd></div>}
           {item.horario && <div class="fato"><dt>Horário</dt><dd>{item.horario}</dd></div>}
         </dl>
         {item.aConferir?.length > 0 && <p class="nota-conferir">* Valor ainda não conferido no jogo. Se souber o número certo, use “Reportar erro”.</p>}

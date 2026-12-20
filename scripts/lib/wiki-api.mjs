@@ -44,6 +44,8 @@ let ultimoIcone = 0;
 const dormir = (ms) => (ms > 0 ? new Promise((r) => setTimeout(r, ms)) : null);
 
 async function esperar() {
+  // WIKI_SO_CACHE=1: refaz os arquivos só com o que já está salvo, sem nenhum pedido à wiki.
+  if (process.env.WIKI_SO_CACHE === '1') throw new LimiteWiki('Modo só cache: esta página não está salva; nada foi pedido à wiki.');
   if (feitas >= LIMITE) throw new LimiteWiki(`Limite de ${LIMITE} requisições desta execução atingido. O que já veio ficou salvo; rode de novo mais tarde para continuar.`);
   feitas++;
   await dormir(ultima + PAUSA_MS - Date.now());

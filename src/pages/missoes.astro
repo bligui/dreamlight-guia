@@ -25,7 +25,7 @@ import { historia, reinos } from '../lib/missoes.js';
       {historia.map((m, k) => <Missao m={m} numero={k + 1} mostrarPersonagem />)}
     </section>
 
-    <section class="grupo">
+    <section id="reinos" class="grupo">
       <h2><Icone nome="brilho" /> Reinos do Castelo dos Sonhos</h2>
       <p class="nota">Cada reino abre com Dreamlight, numa porta do Castelo dos Sonhos. As missões estão na ordem em que aparecem.</p>
       {reinos.map((r) => (

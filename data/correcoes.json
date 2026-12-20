@@ -91,7 +91,9 @@
         "url": "https://dreamlightvalleywiki.com/Here_and_There_Fish",
         "licenca": "CC BY-NC-SA 4.0"
       },
-      "horario": "6h–10h e 18h–22h"
+      "horario": "6h–10h e 18h–22h",
+      "lagos": ["sem-circulo", "branco"],
+      "lagosAsVezes": ["branco"]
     },
     "blue-marshmallow": {
       "aConferir": [],

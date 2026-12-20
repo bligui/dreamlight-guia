@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import { url } from '../lib/config.js';
+import { biomas, numero } from '../lib/dados.js';
+
+const custosBiomas = biomas.filter((b) => b.desbloqueio?.luzDosSonhos).sort((a, b) => a.desbloqueio.luzDosSonhos - b.desbloqueio.luzDosSonhos);
+const portas = [['1ª porta', 'grátis'], ['2ª e 3ª', '1.500'], ['4ª', '2.500'], ['5ª', '3.500'], ['6ª', '4.500'], ['7ª', '5.500'], ['8ª', '7.000'], ['9ª', '8.500'], ['10ª em diante', '10.000']];
+const poco = [[1, 10, 51], [2, 30, 154], [3, 50, 257], [4, 70, 359], [5, 90, 462]];
+---
+<Base titulo="Deveres Dreamlight" descricao="Como funcionam os Deveres Dreamlight em Disney Dreamlight Valley: onde ver, quanto custa abrir biomas e reinos e como cresce a árvore do poço.">
+  <div class="container">
+    <header class="cabecalho-pagina">
+      <h1>Deveres Dreamlight</h1>
+      <p>Os Deveres Dreamlight são pequenos objetivos do dia a dia no Vale: cozinhar, pescar, plantar, conversar, decorar. Cada um cumprido vale Dreamlight, a moeda que abre biomas novos no Vale e as portas dos reinos no Castelo dos Sonhos.</p>
+    </header>
+
+    <section class="bloco">
+      <h2><Icone nome="info" /> Como funciona</h2>
+      <ul class="passos">
+        <li><strong>Onde ver:</strong> no menu do jogo (aba Dreamlight) ou interagindo com o poço dos desejos em frente ao Castelo dos Sonhos, na Praça.</li>
+        <li><strong>Resgate a recompensa:</strong> cumprir o dever não basta. Abra o menu Dreamlight e toque no dever pronto para receber o Dreamlight.</li>
+        <li><strong>Muitos saem sem querer:</strong> boa parte é concluída só jogando normalmente. Vale abrir o menu de vez em quando para resgatar tudo.</li>
+        <li><strong>Deveres de temporada:</strong> na parte de Mistérios do menu ficam deveres temáticos (como os de Dia dos Namorados ou de verão). Eles dão itens em vez de Dreamlight, e alguns pedem ingredientes que só aparecem durante o evento.</li>
+      </ul>
+    </section>
+
+    <section class="bloco">
+      <h2><Icone nome="mapa" /> Quanto custa abrir cada bioma</h2>
+      <div class="tabela-wrap">
+        <table>
+          <thead><tr><th>Bioma</th><th>Dreamlight</th></tr></thead>
+          <tbody>{custosBiomas.map((b) => <tr><td><a href={url(`biomas/${b.id}/`)}>{b.nome.pt}</a></td><td>{numero(b.desbloqueio.luzDosSonhos)}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="nota-conferir">As Terras Esquecidas também pedem avanço na história principal.</p>
+    </section>
+
+    <section class="bloco">
+      <h2><Icone nome="brilho" /> Portas dos reinos</h2>
+      <p>No Castelo dos Sonhos, cada porta de reino aberta deixa a próxima mais cara. Não importa qual reino você escolhe: o preço depende de quantas portas já abriu. Os reinos e suas missões estão em <a href={url('missoes/#reinos')}>Missões</a>.</p>
+      <div class="tabela-wrap">
+        <table>
+          <thead><tr><th>Porta</th><th>Dreamlight</th></tr></thead>
+          <tbody>{portas.map(([p, c]) => <tr><td>{p}</td><td>{c}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2><Icone nome="semente" /> A árvore do poço dos desejos</h2>
+      <p>Conforme você cumpre os Deveres Dreamlight, uma árvore vai crescendo no poço dos desejos da Praça. São 513 deveres no total, e a árvore muda de fase nestes pontos:</p>
+      <div class="tabela-wrap">
+        <table>
+          <thead><tr><th>Fase</th><th>Deveres cumpridos</th></tr></thead>
+          <tbody>{poco.map(([f, pct, n]) => <tr><td>Fase {f}</td><td>{n} ({pct}%)</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="nota-conferir">Só o poço da Praça muda de aparência; os poços dos outros biomas continuam iguais.</p>
+    </section>
+
+    <p class="nota-conferir">A lista completa dos deveres ainda não está organizada em uma página só na wiki, então ela não aparece aqui por enquanto. Fonte: <a href="https://dreamlightvalleywiki.com/Dreamlight" target="_blank" rel="noopener">Dreamlight Valley Wiki: Dreamlight</a> (CC BY-NC-SA 4.0), resumo nosso. Mais sobre o começo do jogo no <a href={url('guia/#dreamlight')}>guia para iniciantes</a>.</p>
+  </div>
+</Base>
+
+<style>
+  .passos { padding-left: 20px; display: grid; gap: 8px; margin: 0; }
+</style>

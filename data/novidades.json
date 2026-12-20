@@ -1,5 +1,18 @@
 [
   {
+    "data": "2026-12-20",
+    "titulo": "Pesca por cor de círculo, presentes e Deveres Dreamlight",
+    "tipo": "site",
+    "itens": [
+      "Nova página Pesca: quais peixes saem no círculo dourado, azul e branco, e na água aberta, com uma tabela por bioma.",
+      "A página de cada peixe mostra a cor do círculo de pesca, indicando quando ele só aparece ali às vezes.",
+      "Os perfis de 25 personagens ganharam os presentes favoritos: de que grupos costumam sair os 3 favoritos do dia.",
+      "Nova página Deveres Dreamlight: como funcionam, quanto custa abrir biomas e portas dos reinos e como cresce a árvore do poço.",
+      "Correções: contador de receitas e itens voltou a mostrar o número certo, e textos como \"ingrediente(s)\" agora usam singular e plural."
+    ],
+    "fonte": null
+  },
+  {
     "data": "2026-12-14",
     "titulo": "Licença dos dados e coleta da wiki nas regras combinadas",
     "tipo": "site",

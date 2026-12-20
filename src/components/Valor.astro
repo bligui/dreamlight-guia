@@ -18,6 +18,6 @@ const { tipo, valor, minimo = false, rotulo = false } = Astro.props;
     )}
     {minimo && <small>a partir de</small>}
     {numero(valor)}
-    {rotulo && <small>{tipo === 'moeda' ? 'moedas' : 'energia'}</small>}
+    {rotulo ? <small>{tipo === 'moeda' ? 'moedas' : 'energia'}</small> : <span class="sr-only">{tipo === 'moeda' ? ' moedas' : ' de energia'}</span>}
   </span>
 )}
